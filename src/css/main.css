@@ -319,3 +319,21 @@ html.cart-lock { overflow: hidden; }
 .cart-continue { display: block; width: 100%; margin-top: .75rem; font-size: .9rem; font-weight: 600; color: var(--color-navy-800); text-decoration: underline; text-underline-offset: 3px; }
 [data-cart-empty][hidden], [data-cart-foot][hidden], [data-cart-list][hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .cart-scrim, .cart-panel { transition: none; } }
+
+/* Hero su mobile e tablet (07/12): controlli dello slider discreti, in basso a destra sulla foto */
+.hero-ctrl { pointer-events: auto; display: flex; align-items: center; gap: .15rem; padding: .25rem; border-radius: 9999px;
+  background: rgb(255 255 255 / .82); backdrop-filter: blur(6px); }
+@media (max-width: 1023.98px) {
+  .hero-chevron-sm { width: 2rem; height: 2rem; background: transparent; box-shadow: none; --tw-ring-shadow: 0 0 #0000; }
+  .hero-chevron-sm svg { width: 1.1rem; height: 1.1rem; }
+  .hero-ctrl .hero-dot { width: .45rem; height: .45rem; }
+  .hero-ctrl .hero-dot.is-active { width: 1.1rem; }
+}
+@media (min-width: 1024px) { .hero-ctrl { display: contents; } }
+
+/* Freccia "scorri" in fondo alla prima schermata (solo mobile) */
+.scroll-cue { display: none; }
+@media (max-width: 639.98px) { .scroll-cue { margin: auto auto 0; padding: .25rem 1rem 1rem; color: var(--color-navy-800); display: grid; place-items: center; } }
+.scroll-cue svg { animation: cue 1.8s ease-in-out infinite; }
+@keyframes cue { 0%, 100% { transform: translateY(0); opacity: .55; } 50% { transform: translateY(6px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .scroll-cue svg { animation: none; } }
