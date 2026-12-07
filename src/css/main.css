@@ -328,6 +328,9 @@ html.cart-lock { overflow: hidden; }
   .hero-chevron-sm svg { width: 1.15rem; height: 1.15rem; }
 }
 @media (min-width: 1024px) { .hero-ctrl { display: contents; } }
+/* chevron delle card categorie (mobile e tablet) */
+[data-cat-prev], [data-cat-next] { width: 2.5rem; height: 2.5rem; }
+[data-cat-prev]:disabled, [data-cat-next]:disabled { opacity: .35; pointer-events: none; }
 
 /* Freccia "scorri" in fondo alla prima schermata (solo mobile) */
 .scroll-cue { display: none; }

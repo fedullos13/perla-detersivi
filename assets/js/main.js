@@ -267,6 +267,23 @@
     img.addEventListener('load', done); img.addEventListener('error', done);
   });
 
+  /* ---------- Card delle categorie: chevron per scorrere (mobile e tablet) ---------- */
+  (function () {
+    var track = $('[data-cat-track]'), prev = $('[data-cat-prev]'), next = $('[data-cat-next]');
+    if (!track || !prev || !next) return;
+    var step = function () { var li = track.querySelector('li'); return li ? li.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 16) : track.clientWidth * .8; };
+    var update = function () {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max;
+    };
+    prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: reduced ? 'auto' : 'smooth' }); });
+    next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: reduced ? 'auto' : 'smooth' }); });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+
   /* ---------- Pillole delle categorie: su mobile la fila scorre fino alla pillola attiva ---------- */
   $$('.chip-row').forEach(function (row) {
     var on = $('[aria-current="page"]', row);
