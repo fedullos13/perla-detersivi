@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spray multiuso · Perla Detersivi</title>
+  <meta name="description" content="Spray multiuso Perla: sgrassatore, sapone multiuso, vetri e anticalcare.">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/img/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/img/logo-perla-pieno.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=0712d">
+  <!-- Preloader: una volta per sessione. Se è già stato visto, non si mostra. -->
+  <script>(function(d){try{if(sessionStorage.getItem('perla-intro')){d.classList.add('no-preloader');return;}}catch(e){}d.classList.add('is-loading');})(document.documentElement);</script>
+</head>
+<body class="overflow-x-clip">
+  <!-- Preloader: logo al centro, bolle di sapone in basso. A caricamento finito le bolle salgono e sfumano e compare il sito (main.js). -->
+  <div class="preloader" data-preloader aria-hidden="true">
+    <div class="preloader-mark">
+      <img src="assets/img/logo-perla-pieno.webp" alt="" width="256" height="256" class="preloader-logo">
+    </div>
+    <div class="preloader-bubbles">
+      <span class="pl-b" style="--x:4%;--s:3.25rem;--b:7%;--d:0ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:13%;--s:1.6rem;--b:18%;--d:120ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:21%;--s:4.5rem;--b:-1.5rem;--d:60ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:33%;--s:2.1rem;--b:12%;--d:200ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:44%;--s:1.2rem;--b:4%;--d:90ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:52%;--s:3.6rem;--b:-1rem;--d:160ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:63%;--s:1.8rem;--b:16%;--d:40ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:72%;--s:5rem;--b:2%;--d:220ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:84%;--s:2.4rem;--b:10%;--d:110ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:92%;--s:3.8rem;--b:-0.5rem;--d:180ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:39%;--s:2.8rem;--b:22%;--d:260ms"><span class="bubble bubble-bob"></span></span>
+      <span class="pl-b" style="--x:78%;--s:1.4rem;--b:25%;--d:300ms"><span class="bubble bubble-bob"></span></span>
+    </div>
+  </div>
+
+<a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold">Vai al contenuto</a>
+
+<!-- ============ TEMPLATE PART: header ============ -->
+<header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,color] duration-500" data-theme="light">
+  <div class="bg-perla-red text-white">
+    <p class="wrap py-2 text-center text-[0.8125rem] font-semibold">Spedizione gratuita sopra <span class="tbd !bg-white/20 !text-white">[SOGLIA €]</span> · Nuovo: abbonamento ai kit <span class="tbd !bg-white/20 !text-white">[FREQUENZA]</span></p>
+  </div>
+  <div class="wrap flex h-20 items-center gap-6">
+    <a href="index.html" class="shrink-0" aria-label="Perla, torna alla home">
+      <img src="assets/img/logo-perla.webp" alt="Perla" width="316" height="320" class="h-16 w-auto">
+    </a>
+    <nav aria-label="Principale" class="ml-4 hidden self-stretch xl:block">
+      <ul class="header-links flex h-full items-center gap-1 text-[0.95rem] font-semibold">
+        <li class="nav-sub" data-nav-sub>
+          <a class="nav-sub-trigger rounded-full px-3.5 py-2 transition-colors hover:bg-current/10" href="tutti-i-prodotti.html" aria-haspopup="true" aria-expanded="false" aria-controls="sub-prodotti">Prodotti <svg class="nav-caret size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <!-- WooCommerce: categorie prodotto (product_cat) -->
+          <ul id="sub-prodotti" class="nav-sub-panel" aria-label="Categorie prodotti">
+            <li><a class="nav-sub-link nav-sub-all" href="tutti-i-prodotti.html">Tutti i prodotti</a></li>
+            <li><a class="nav-sub-link" href="lavatrice.html">Lavatrice</a></li>
+            <li><a class="nav-sub-link" href="ammorbidenti.html">Ammorbidenti</a></li>
+            <li><a class="nav-sub-link" href="lady-perla-bucato.html">Lady Perla Bucato</a></li>
+            <li><a class="nav-sub-link" href="candeggine.html">Candeggine</a></li>
+            <li><a class="nav-sub-link" href="pavimenti.html">Pavimenti</a></li>
+            <li><a class="nav-sub-link" href="spray-multiuso.html">Spray multiuso</a></li>
+            <li><a class="nav-sub-link" href="cura-della-casa.html">Cura della casa</a></li>
+          </ul>
+        </li>
+        <li><a class="rounded-full px-3.5 py-2 transition-colors hover:bg-current/10" href="index.html#kit">Kit &amp; Novità</a></li>
+        <li><a class="rounded-full px-3.5 py-2 transition-colors hover:bg-current/10" href="index.html#scuola">Scuola del Pulito</a></li>
+        <li><a class="rounded-full px-3.5 py-2 transition-colors hover:bg-current/10" href="index.html#storia">La nostra storia</a></li>
+        <li><a class="rounded-full px-3.5 py-2 transition-colors hover:bg-current/10" href="#">Schede ingredienti</a></li>
+      </ul>
+    </nav>
+    <div class="ml-auto flex items-center gap-1.5">
+      <a href="#" class="grid size-11 place-items-center rounded-full transition-colors hover:bg-current/10" aria-label="Il mio account">
+        <svg class="size-[22px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a href="#carrello" class="relative grid size-11 place-items-center rounded-full transition-colors hover:bg-current/10" aria-label="Carrello, 0 prodotti" aria-haspopup="dialog" aria-controls="carrello" data-cart-open>
+        <svg class="size-[22px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span data-cart-count class="tabular absolute right-1 top-1 grid min-w-5 place-items-center rounded-full bg-perla-red px-1 text-[0.7rem] font-bold leading-5 text-white">0</span>
+      </a>
+      <a href="tutti-i-prodotti.html" class="btn btn-red ml-2 hidden !py-3 sm:inline-flex">Shop</a>
+      <button type="button" class="grid size-11 place-items-center rounded-full transition-colors hover:bg-current/10 xl:hidden" aria-controls="nav-mobile" aria-expanded="false" data-nav-toggle>
+        <span class="sr-only">Apri il menu</span>
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div id="nav-mobile" class="nav-panel invisible fixed inset-0 z-[60] translate-y-3 bg-catalogo text-white opacity-0 data-[open=true]:visible data-[open=true]:translate-y-0 data-[open=true]:opacity-100" data-open="false" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="wrap flex h-full flex-col pb-10 pt-6">
+    <div class="flex items-center justify-between">
+      <img src="assets/img/logo-perla.webp" alt="Perla" width="316" height="320" class="h-12 w-auto rounded-full bg-white p-1">
+      <button type="button" class="grid size-11 place-items-center rounded-full hover:bg-white/10" data-nav-close>
+        <span class="sr-only">Chiudi il menu</span>
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Menu mobile" class="mt-10">
+      <ul class="font-display text-[2rem] font-bold leading-tight">
+        <li>
+          <div class="flex items-center justify-between gap-4">
+            <a class="block py-2 hover:text-star" href="tutti-i-prodotti.html">Prodotti</a>
+            <button type="button" class="grid size-11 place-items-center rounded-full hover:bg-white/10" aria-expanded="false" aria-controls="sub-prodotti-m" data-sub-toggle>
+              <span class="sr-only">Mostra le categorie</span>
+              <svg class="size-6 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <ul id="sub-prodotti-m" class="mb-2 hidden border-l border-white/20 pl-4 font-sans text-lg font-medium text-white/85" data-sub-list>
+            <li><a class="block py-1.5 hover:text-star" href="tutti-i-prodotti.html">Tutti i prodotti</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="lavatrice.html">Lavatrice</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="ammorbidenti.html">Ammorbidenti</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="lady-perla-bucato.html">Lady Perla Bucato</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="candeggine.html">Candeggine</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="pavimenti.html">Pavimenti</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="spray-multiuso.html">Spray multiuso</a></li>
+            <li><a class="block py-1.5 hover:text-star" href="cura-della-casa.html">Cura della casa</a></li>
+          </ul>
+        </li>
+        <li><a class="block py-2 hover:text-star" href="index.html#kit">Kit &amp; Novità</a></li>
+        <li><a class="block py-2 hover:text-star" href="index.html#scuola">Scuola del Pulito</a></li>
+        <li><a class="block py-2 hover:text-star" href="index.html#storia">La nostra storia</a></li>
+        <li><a class="block py-2 hover:text-star" href="#">Schede ingredienti</a></li>
+      </ul>
+    </nav>
+    <a href="tutti-i-prodotti.html" class="btn btn-red mt-auto self-start">Shop</a>
+  </div>
+</div>
+
+<main id="contenuto" class="relative bg-pearl pt-[7.25rem]">
+
+  <div class="scent-layer z-[5]" data-scent-layer aria-hidden="true"></div>
+
+  <!-- ============ Intestazione della categoria (WooCommerce: archive-product, titolo + descrizione della categoria) ============ -->
+  <section class="relative overflow-hidden bg-catalogo pb-24 pt-14 text-center text-white sm:pb-28 sm:pt-20">
+    <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+      <span class="bubble bubble-bob absolute left-[6%] top-[22%] size-14 max-sm:hidden"></span>
+      <span class="bubble bubble-bob absolute left-[14%] bottom-[14%] size-7"></span>
+      <span class="bubble bubble-bob absolute right-[8%] top-[30%] size-20 max-sm:size-12"></span>
+      <span class="bubble bubble-bob absolute right-[18%] bottom-[12%] size-9 max-sm:hidden"></span>
+    </div>
+    <div class="wrap relative z-10">
+      <nav aria-label="Percorso" class="text-sm font-medium text-white/70"><a href="index.html" class="hover:text-white">Home</a> <span aria-hidden="true">/</span> <a href="tutti-i-prodotti.html" class="hover:text-white">Prodotti</a> <span aria-hidden="true">/</span> <span aria-current="page" class="text-white" data-hero-crumb>Spray multiuso</span></nav>
+      <h1 class="h-catalogo mt-5 text-[clamp(2.6rem,6vw,4.75rem)] font-semibold" data-hero-title>Spray multiuso</h1>
+      <p class="mx-auto mt-5 max-w-[42rem] text-lg leading-relaxed text-white/85" data-hero-intro>Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e igienizzano.</p>
+    </div>
+  </section>
+
+  <!-- ============ Griglia prodotti (WooCommerce: loop content-product) ============ -->
+  <section class="relative -mt-7 pb-20 sm:pb-24" data-scent-anchor="griglia">
+    <nav aria-label="Categorie prodotti" class="wrap relative z-10">
+      <ul class="chip-row">
+        <li><a class="chip" href="tutti-i-prodotti.html" data-filter="all" data-title="Tutti i prodotti" data-intro="Tutto il pulito Perla in un unico posto: bucato, ammorbidenti, candeggine, pavimenti e cura della casa. Prodotti italiani, dal 1950.">Tutti i prodotti <span class="chip-n">51</span></a></li>
+        <li><a class="chip" href="lavatrice.html" data-filter="lavatrice" data-title="Lavatrice" data-intro="Detersivi igienizzanti per la lavatrice, attivi già a freddo, in tante profumazioni: dal Classico al Marsiglia, fino ai formati convenienza da 60 lavaggi.">Lavatrice <span class="chip-n">15</span></a></li>
+        <li><a class="chip" href="ammorbidenti.html" data-filter="ammorbidenti" data-title="Ammorbidenti" data-intro="Morbidezza avvolgente e profumo intenso, dalle fragranze di sempre alle edizioni limitate come Incanto Stellato.">Ammorbidenti <span class="chip-n">6</span></a></li>
+        <li><a class="chip" href="lady-perla-bucato.html" data-filter="lady-perla" data-title="Lady Perla Bucato" data-intro="La linea Lady Perla per il bucato: il profumo con la scia e una morbidezza avvolgente.">Lady Perla Bucato <span class="chip-n">4</span></a></li>
+        <li><a class="chip" href="candeggine.html" data-filter="candeggine" data-title="Candeggine" data-intro="Candeggine e additivi per bucato e casa: igienizzano, smacchiano e sbiancano, anche in gel e in spray.">Candeggine <span class="chip-n">7</span></a></li>
+        <li><a class="chip" href="pavimenti.html" data-filter="pavimenti" data-title="Pavimenti" data-intro="Detergenti per pavimenti con alcol, per un pulito brillante senza risciacquo, in tante profumazioni e nei formati grandi.">Pavimenti <span class="chip-n">8</span></a></li>
+        <li><a class="chip" href="spray-multiuso.html" data-filter="spray" data-title="Spray multiuso" data-intro="Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e igienizzano." aria-current="page">Spray multiuso <span class="chip-n">5</span></a></li>
+        <li><a class="chip" href="cura-della-casa.html" data-filter="casa" data-title="Cura della casa" data-intro="Piatti, bagno, scarichi e ferro da stiro: i prodotti Perla per la cura di tutta la casa.">Cura della casa <span class="chip-n">6</span></a></li>
+      </ul>
+    </nav>
+    <div class="wrap relative z-10">
+      <p class="mt-8 text-sm font-medium text-ink-soft"><span data-count>5</span> prodotti</p>
+      <ul class="prod-grid mt-4" data-prod-grid>
+      <li class="prod-card group" data-cat="spray">
+        <a href="#" class="prod-media" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/spray-detergente-multiuso.webp" alt="" width="334" height="900" loading="lazy" class="prod-img">
+        </a>
+        <div class="prod-body">
+          <h3 class="prod-title"><a href="#">Detergente Multiuso Spray</a></h3>
+          <div class="prod-foot">
+            <p class="prod-price tabular"><span class="tbd">[PREZZO]</span> €</p>
+            <button type="button" class="prod-add" data-add-to-cart aria-label="Aggiungi al carrello: Detergente Multiuso Spray"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </li>
+      <li class="prod-card group" data-cat="spray">
+        <a href="#" class="prod-media" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/prodotti/sapone-multiuso-spray.webp" alt="" width="324" height="900" loading="lazy" class="prod-img">
+        </a>
+        <div class="prod-body">
+          <h3 class="prod-title"><a href="#">Sapone Multiuso Spray</a></h3>
+          <p class="prod-desc">Sgrassa e smacchia.</p>
+          <div class="prod-foot">
+            <p class="prod-price tabular"><span class="tbd">[PREZZO]</span> €</p>
+            <button type="button" class="prod-add" data-add-to-cart aria-label="Aggiungi al carrello: Sapone Multiuso Spray"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </li>
+      <li class="prod-card group" data-cat="spray">
+        <a href="#" class="prod-media" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/spray-sgrassatore-marsiglia.webp" alt="" width="358" height="900" loading="lazy" class="prod-img">
+        </a>
+        <div class="prod-body">
+          <h3 class="prod-title"><a href="#">Sgrassatore Marsiglia Spray</a></h3>
+          <div class="prod-foot">
+            <p class="prod-price tabular"><span class="tbd">[PREZZO]</span> €</p>
+            <button type="button" class="prod-add" data-add-to-cart aria-label="Aggiungi al carrello: Sgrassatore Marsiglia Spray"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </li>
+      <li class="prod-card group" data-cat="spray">
+        <a href="#" class="prod-media" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/spray-vetri.webp" alt="" width="369" height="900" loading="lazy" class="prod-img">
+        </a>
+        <div class="prod-body">
+          <h3 class="prod-title"><a href="#">Vetri e Multiuso Spray</a></h3>
+          <div class="prod-foot">
+            <p class="prod-price tabular"><span class="tbd">[PREZZO]</span> €</p>
+            <button type="button" class="prod-add" data-add-to-cart aria-label="Aggiungi al carrello: Vetri e Multiuso Spray"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </li>
+      <li class="prod-card group" data-cat="spray">
+        <a href="#" class="prod-media" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/prodotti/anticalcare-spray.webp" alt="" width="347" height="900" loading="lazy" class="prod-img">
+        </a>
+        <div class="prod-body">
+          <h3 class="prod-title"><a href="#">Deo+Perla Anticalcare Spray</a></h3>
+          <p class="prod-desc">Detergente igienizzante.</p>
+          <div class="prod-foot">
+            <p class="prod-price tabular"><span class="tbd">[PREZZO]</span> €</p>
+            <button type="button" class="prod-add" data-add-to-cart aria-label="Aggiungi al carrello: Deo+Perla Anticalcare Spray"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Testo SEO della categoria (come nel riferimento: testo lungo sotto la griglia) ============ -->
+  <section class="relative pb-20 pt-4" data-scent-anchor="seo">
+    <div class="wrap relative z-10 max-w-[60rem]">
+      <h2 class="h-catalogo text-[clamp(1.8rem,3.4vw,2.6rem)] font-semibold text-navy-800"><span class="tbd">[Titolo SEO: spray multiuso Perla]</span></h2>
+      <p class="mt-5 leading-relaxed text-ink-soft"><span class="tbd">[Testo SEO della categoria, a cura di Ilaria: 2-4 paragrafi con le parole chiave, i link alle altre categorie e ai prodotti]</span></p>
+      <h3 class="mt-10 font-sans text-xl font-semibold text-navy-800"><span class="tbd">[Sottotitolo]</span></h3>
+      <p class="mt-4 leading-relaxed text-ink-soft"><span class="tbd">[Paragrafo]</span></p>
+    </div>
+  </section>
+
+  <!-- ============ Domande frequenti (come nel riferimento) ============ -->
+  <section class="relative pb-24 sm:pb-28" data-scent-anchor="faq">
+    <div class="wrap relative z-10 max-w-[56rem]">
+      <h2 class="h-catalogo text-center text-[clamp(1.9rem,3.6vw,2.8rem)] font-semibold text-navy-800">Domande frequenti sugli spray</h2>
+      <div class="mt-10 space-y-3">
+        <details class="faq group">
+          <summary>Su quali superfici posso usare gli spray?<svg class="size-5 shrink-0 transition-transform duration-300 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="faq-a"><span class="tbd">[Risposta da scrivere]</span></p>
+        </details>
+        <details class="faq group">
+          <summary>Gli spray funzionano anche capovolti?<svg class="size-5 shrink-0 transition-transform duration-300 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="faq-a"><span class="tbd">[Risposta da scrivere]</span></p>
+        </details>
+        <details class="faq group">
+          <summary>Come si usa l’anticalcare?<svg class="size-5 shrink-0 transition-transform duration-300 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p class="faq-a"><span class="tbd">[Risposta da scrivere]</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Fatine del Pulito: iscrizione (come "Are you a Pizza lover?" nel riferimento; testi della homepage) ============ -->
+  <section class="relative overflow-hidden bg-catalogo py-20 text-center text-white sm:py-24">
+    <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+      <span class="bubble bubble-bob absolute left-[7%] top-[18%] size-16 max-sm:size-10"></span>
+      <span class="bubble bubble-bob absolute right-[9%] bottom-[16%] size-12 max-sm:hidden"></span>
+      <span class="bubble bubble-bob absolute right-[22%] top-[14%] size-6"></span>
+    </div>
+    <div class="wrap relative z-10 max-w-[44rem]">
+      <h2 class="h-catalogo text-[clamp(2.1rem,4.4vw,3.3rem)] font-semibold">Diventa una Fatina del Pulito</h2>
+      <p class="mx-auto mt-4 max-w-[34rem] text-lg text-white/85">Chi si prende cura della casa ogni giorno ha una piccola magia. Entra nella tribù: consigli pratici, anteprime dei lanci e le domande delle altre fatine.</p>
+      <form class="mx-auto mt-8 max-w-[30rem] text-left" novalidate data-newsletter>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <label for="nl-email" class="sr-only">La tua email</label>
+          <input id="nl-email" type="email" name="email" autocomplete="email" required placeholder="La tua email" class="input flex-1 !border-white/30 !bg-royal-900/60 !text-white placeholder:!text-white/80 focus:!border-white" aria-describedby="nl-msg">
+          <button type="submit" class="btn btn-red">Iscriviti</button>
+        </div>
+        <label class="mt-4 flex items-start gap-3 text-sm text-white/75">
+          <input type="checkbox" name="privacy" required class="mt-0.5 size-4 shrink-0 accent-perla-red">
+          <span>Ho letto l’<a href="#" class="underline hover:text-white">informativa privacy</a> e acconsento all’invio di comunicazioni.</span>
+        </label>
+        <p id="nl-msg" class="mt-3 min-h-6 text-sm font-semibold" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ TEMPLATE PART: footer ============ -->
+<footer class="relative overflow-hidden bg-catalogo pt-20 text-white/80">
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+    <span class="bubble bubble-bob absolute right-[4%] top-10 size-16" aria-hidden="true"></span>
+    <span class="bubble bubble-bob absolute right-[12%] top-28 size-7" aria-hidden="true"></span>
+    <span class="bubble bubble-bob absolute bottom-24 left-[3%] size-12" aria-hidden="true"></span>
+  </div>
+  <div class="wrap relative z-10">
+    <div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(3,1fr)]">
+      <div>
+        <img src="assets/img/logo-perla-pieno.webp" alt="Perla" width="256" height="256" loading="lazy" class="h-20 w-auto">
+        <!-- Social: stesse icone dell'ultima pagina del catalogo digitale -->
+        <ul class="-ml-1.5 mt-6 flex items-center gap-3" aria-label="Perla sui social">
+          <li><a class="social-ico" href="https://www.facebook.com/perladetersivi" target="_blank" rel="noopener" aria-label="Facebook"><svg class="size-6" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+          <li><a class="social-ico" href="https://www.instagram.com/perladetersivi/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="size-6" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></a></li>
+          <li><a class="social-ico" href="#" aria-label="WhatsApp"><!-- link WhatsApp da definire --><svg class="size-6" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></li>
+          <li><a class="social-ico" href="#" aria-label="TikTok"><!-- link TikTok da definire --><svg class="size-6" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+          <li><a class="social-ico" href="#" aria-label="YouTube"><!-- link YouTube da definire --><svg class="size-6" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Prodotti">
+        <h2 class="font-sans text-sm font-bold uppercase tracking-[0.12em] text-white">Prodotti</h2>
+        <ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="index.html#categorie">Categorie</a></li><li><a class="hover:text-white" href="index.html#kit">Kit e abbonamenti</a></li><li><a class="hover:text-white" href="#">Schede ingredienti</a></li></ul>
+      </nav>
+      <nav aria-label="Perla">
+        <h2 class="font-sans text-sm font-bold uppercase tracking-[0.12em] text-white">Perla</h2>
+        <ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="index.html#storia">La nostra storia</a></li><li><a class="hover:text-white" href="index.html#scuola">Scuola del Pulito</a></li><li><a class="hover:text-white" href="index.html#b2b">Contatti</a></li></ul>
+      </nav>
+      <div>
+        <h2 class="font-sans text-sm font-bold uppercase tracking-[0.12em] text-white">R&amp;B Progress S.r.l.</h2>
+        <address class="mt-4 not-italic leading-relaxed">Zona ind.le S. Maria a Vico<br>84095 Giffoni Valle Piana (SA)<br><a class="tabular hover:text-white" href="tel:+390899828000">Tel 089 982 8000</a> · <a class="hover:text-white" href="mailto:info@rbprogress.it">info@rbprogress.it</a><br>P.IVA 04177040658</address>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col gap-4 border-t border-white/10 py-8 text-sm sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Perla Detersivi · Proprietà di R&amp;B Progress S.r.l.</p>
+      <ul class="flex flex-wrap items-center gap-x-5 gap-y-2">
+        <li><a class="hover:text-white" href="#">Privacy Policy</a></li>
+        <li><a class="hover:text-white" href="#">Cookie Policy</a></li>
+        <li><button type="button" class="cursor-pointer hover:text-white" data-cookie-preferences>Preferenze cookie</button></li>
+        <li class="sm:ml-3"><a class="font-semibold text-white hover:text-white/70" href="https://www.qcore.it" target="_blank" rel="noopener">by Qcore Agency</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/gsap.min.js" defer></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/scent.js?v=0712d" defer></script>
+<script src="assets/js/main.js?v=0712d" defer></script>
+</body>
+</html>

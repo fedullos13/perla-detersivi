@@ -1,0 +1,8 @@
+# dipendenze (si reinstallano con npm ci)
+node_modules/
+# cache di strumenti locali
+.impeccable/
+.DS_Store
+# cartella pubblicata dal workflow
+_site/
+*.zip
