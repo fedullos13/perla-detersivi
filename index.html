@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=0712h">
+  <link rel="stylesheet" href="assets/css/style.css?v=0712j">
   <!-- Preloader: una volta per sessione. Se è già stato visto, non si mostra. -->
   <script>(function(d){try{if(sessionStorage.getItem('perla-intro')){d.classList.add('no-preloader');return;}}catch(e){}d.classList.add('is-loading');})(document.documentElement);</script>
 </head>
@@ -44,7 +44,7 @@
 <!-- ============ TEMPLATE PART: header ============ -->
 <header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,color] duration-500" data-theme="light">
   <div class="bg-perla-red text-white">
-    <p class="wrap py-2 text-center text-[0.8125rem] font-semibold">Spedizione gratuita sopra <span class="tbd !bg-white/20 !text-white">[SOGLIA €]</span> · Nuovo: abbonamento ai kit <span class="tbd !bg-white/20 !text-white">[FREQUENZA]</span></p>
+    <p class="wrap py-2 text-center text-[0.8125rem] font-semibold">Spedizione gratuita sopra <span class="tbd !bg-white/20 !text-white">[SOGLIA €]</span></p>
   </div>
   <div class="wrap flex h-20 items-center gap-6">
     <a href="index.html" class="shrink-0" aria-label="Perla, torna alla home">
@@ -143,15 +143,13 @@
         <div class="hero-slide is-active relative col-start-1 row-start-1 max-sm:flex max-sm:flex-col lg:h-full" role="group" aria-roledescription="slide" aria-label="1 di 3" data-hero-slide>
           <picture>
             <source media="(min-width: 1024px)" srcset="assets/img/banner-incanto-stellato.webp">
-            <img src="assets/img/banner-incanto-stellato-1200.webp" alt="Detersivo e ammorbidente Perla Incanto Stellato in un salotto natalizio, con la fatina e un cesto di asciugamani" width="2400" height="1200" fetchpriority="high" class="aspect-[2/1] w-full object-cover object-[80%_center] sm:object-[72%_center] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full" data-hero-banner>
+            <img src="assets/img/banner-incanto-stellato-1200.webp" alt="Detersivo e ammorbidente Perla Incanto Stellato in un salotto natalizio, con la fatina e un cesto di asciugamani" width="2400" height="1200" fetchpriority="high" class="aspect-[5/4] w-full object-cover object-[90%_center] sm:aspect-[2/1] sm:object-[72%_center] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full" data-hero-banner>
           </picture>
           <div class="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-white/92 via-white/70 via-35% to-transparent to-60% lg:block" aria-hidden="true"></div>
 
-          <div class="wrap relative z-10 pb-5 pt-4 max-sm:flex max-sm:flex-1 max-sm:flex-col max-sm:justify-center sm:py-10 lg:flex lg:h-full lg:items-center lg:py-0 lg:max-[1399px]:pl-[5.75rem]">
+          <div class="wrap relative z-10 pb-5 pt-9 max-sm:flex max-sm:flex-1 max-sm:flex-col max-sm:justify-center sm:py-10 lg:flex lg:h-full lg:items-center lg:py-0 lg:max-[1399px]:pl-[5.75rem]">
             <div class="mx-auto max-w-[36rem] text-center lg:mx-0 lg:text-left" data-hero-copy>
-              <p class="inline-flex items-center gap-2 text-[0.8rem] font-bold uppercase tracking-[0.16em] text-navy-800 sm:text-[0.85rem]" data-reveal>
-                <svg class="size-4 text-perla-red" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.6 6.4L21 9l-5 4.4L17.5 21 12 17.3 6.5 21 8 13.4 3 9l6.4-.6z"/></svg>
-                Edizione limitata
+              <p class="inline-flex items-center gap-2 text-[0.8rem] font-bold uppercase tracking-[0.16em] text-navy-800 sm:text-[0.85rem]" data-reveal>Edizione limitata
               </p>
               <h1 class="h-catalogo mt-3 text-[min(2.6rem,9.4vw)] font-semibold leading-[0.95] text-navy-800 sm:mt-5 sm:text-[clamp(3.2rem,6.4vw,6rem)]">
                 <span class="inline-block sm:block" data-split>Incanto</span>
@@ -190,13 +188,13 @@
         <span class="bubble bubble-bob absolute bottom-[5%] left-[2%] hidden size-20 lg:block" aria-hidden="true"></span>
       </div>
 
-      <div class="pointer-events-none absolute inset-x-0 top-0 z-20 flex aspect-[2/1] items-end justify-end p-3 sm:p-5 lg:static lg:block lg:aspect-auto lg:p-0">
-        <!-- mobile e tablet: chevron e pallini raccolti in una pillola in basso a destra sulla foto; desktop: chevron ai lati -->
+      <div class="pointer-events-none absolute inset-x-0 top-0 z-20 flex aspect-[5/4] items-end justify-end px-4 sm:aspect-[2/1] sm:px-6 lg:static lg:block lg:aspect-auto lg:p-0">
+        <!-- mobile e tablet: due chevron tondi in basso a destra, a cavallo del bordo della foto (come kestepizzago.com); desktop: chevron ai lati e pallini -->
         <div class="hero-ctrl">
         <button type="button" class="hero-chevron hero-chevron-sm lg:absolute lg:left-5 lg:top-1/2 lg:-translate-y-1/2" aria-label="Slide precedente" data-hero-prev>
           <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
         </button>
-        <div class="flex items-center gap-1.5 px-1 lg:absolute lg:bottom-7 lg:right-6 lg:z-20 lg:gap-2 lg:p-0" data-hero-dots>
+        <div class="hidden items-center gap-2 lg:absolute lg:bottom-7 lg:right-6 lg:z-20 lg:flex" data-hero-dots>
           <button type="button" class="hero-dot is-active" aria-label="Vai alla slide 1" aria-current="true"></button>
           <button type="button" class="hero-dot" aria-label="Vai alla slide 2"></button>
           <button type="button" class="hero-dot" aria-label="Vai alla slide 3"></button>
@@ -824,7 +822,7 @@
 
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/scent.js?v=0712h" defer></script>
-<script src="assets/js/main.js?v=0712h" defer></script>
+<script src="assets/js/scent.js?v=0712j" defer></script>
+<script src="assets/js/main.js?v=0712j" defer></script>
 </body>
 </html>
