@@ -352,10 +352,6 @@
       mainImg.style.opacity = 0;
       setTimeout(function () {
         mainImg.src = b.dataset.thumb; mainImg.alt = b.dataset.alt;
-        var cover = /fibre/.test(b.dataset.thumb);
-        mainImg.classList.toggle('object-cover', cover);
-        mainImg.classList.toggle('size-full', cover);
-        mainImg.classList.toggle('w-[86%]', !cover);
         mainImg.style.opacity = 1;
       }, 200);
     });
@@ -600,6 +596,10 @@
   });
 
   // Pagina prodotto: galleria e note olfattive
+  // fatina di Incanto Stellato: entra dal basso, poi fluttua piano
+  var fairy = $('[data-fairy]');
+  if (fairy) gsap.from(fairy, { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: fairy, start: 'top 85%' },
+    onComplete: function () { gsap.to(fairy, { y: -12, duration: 2.6, ease: 'sine.inOut', repeat: -1, yoyo: true }); } });
   $$('[data-notes] li').forEach(function (li, i) {
     gsap.from(li, { y: 40, opacity: 0, duration: 1, ease: 'expo.out', delay: i * .1, scrollTrigger: { trigger: li.parentElement, start: 'top 85%' } });
   });

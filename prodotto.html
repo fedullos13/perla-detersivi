@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=0712m">
+  <link rel="stylesheet" href="assets/css/style.css?v=0712o">
   <!-- Preloader: una volta per sessione. Se è già stato visto, non si mostra. -->
   <script>(function(d){try{if(sessionStorage.getItem('perla-intro')){d.classList.add('no-preloader');return;}}catch(e){}d.classList.add('is-loading');})(document.documentElement);</script>
 </head>
@@ -151,29 +151,23 @@
       <div class="mt-6 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
         <!-- Galleria -->
         <div class="lg:sticky lg:top-28 lg:self-start" data-gallery>
-          <div class="relative aspect-square overflow-hidden rounded-[var(--radius-blob)] bg-catalogo">
-            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_60%_40%,#2a4196_0%,#14215a_45%,#0d1640_80%)]" aria-hidden="true"></div>
-            <div class="absolute inset-0" data-stars aria-hidden="true"></div>
-            <span class="pearl absolute left-1/2 top-1/2 size-[70%] -translate-x-1/2 -translate-y-1/2 opacity-15 blur-[2px] [--c:#6f86d8]" aria-hidden="true"></span>
-            <img src="assets/img/incanto-stellato-duo.webp" alt="Ammorbidente Perla Incanto Stellato, busta e flacone" width="800" height="590" class="absolute inset-0 m-auto w-[86%] drop-shadow-[0_40px_50px_rgba(0,0,0,.45)] transition-opacity duration-300" data-gallery-main fetchpriority="high">
-            <p class="sticker absolute left-5 top-5 bg-forest text-white">Edizione limitata</p>
+          <!-- Foto dei singoli prodotti su fondo bianco (Francesco, 07/12) -->
+          <div class="relative aspect-square overflow-hidden rounded-[var(--radius-blob)] bg-white ring-1 ring-navy-800/[0.06]">
+            <span class="bubble absolute right-[8%] top-[12%] size-10" aria-hidden="true"></span>
+            <span class="bubble absolute left-[9%] bottom-[14%] size-6" aria-hidden="true"></span>
+            <img src="assets/img/prodotti/amm-incanto-stellato-flacone.webp" alt="Ammorbidente Perla Incanto Stellato, flacone 1,850 L" width="521" height="1000" class="absolute inset-0 m-auto h-[84%] w-auto object-contain transition-opacity duration-300" data-gallery-main fetchpriority="high">
           </div>
           <ul class="mt-4 grid grid-cols-4 gap-3" role="list" aria-label="Altre immagini">
-            <li><button type="button" class="aspect-square w-full overflow-hidden rounded-2xl bg-catalogo p-2 ring-2 ring-navy-800 transition-[box-shadow] aria-pressed:ring-navy-800" aria-pressed="true" data-thumb="assets/img/incanto-stellato-duo.webp" data-alt="Ammorbidente Perla Incanto Stellato, busta e flacone"><img src="assets/img/incanto-stellato-duo.webp" alt="" class="size-full object-contain"><span class="sr-only">Busta e flacone</span></button></li>
-            <li><button type="button" class="aspect-square w-full overflow-hidden rounded-2xl bg-catalogo p-2 ring-2 ring-transparent transition-[box-shadow] hover:ring-navy-800/40" aria-pressed="false" data-thumb="assets/img/fatina-incanto-stellato.webp" data-alt="La fatina di Incanto Stellato"><img src="assets/img/fatina-incanto-stellato.webp" alt="" class="size-full object-contain"><span class="sr-only">La fatina</span></button></li>
-            <li><button type="button" class="aspect-square w-full overflow-hidden rounded-2xl bg-white p-0 ring-2 ring-transparent transition-[box-shadow] hover:ring-navy-800/40" aria-pressed="false" data-thumb="assets/img/fibre.webp" data-alt="Le perle attive di profumo tra le fibre del tessuto"><img src="assets/img/fibre.webp" alt="" class="size-full object-cover"><span class="sr-only">Perle attive</span></button></li>
-            <li><div class="grid aspect-square w-full place-items-center rounded-2xl border-2 border-dashed border-navy-800/25 p-2 text-center text-[0.7rem] font-semibold text-ink-soft">[Foto flacone 1,850 L]</div></li>
+            <li><button type="button" class="aspect-square w-full overflow-hidden rounded-2xl bg-white p-3 ring-2 ring-navy-800 transition-[box-shadow] hover:ring-navy-800/40" aria-pressed="true" data-thumb="assets/img/prodotti/amm-incanto-stellato-flacone.webp" data-alt="Ammorbidente Perla Incanto Stellato, flacone 1,850 L"><img src="assets/img/prodotti/amm-incanto-stellato-flacone.webp" alt="" class="size-full object-contain"><span class="sr-only">Flacone</span></button></li>
+            <li><button type="button" class="aspect-square w-full overflow-hidden rounded-2xl bg-white p-3 ring-2 ring-transparent transition-[box-shadow] hover:ring-navy-800/40" aria-pressed="false" data-thumb="assets/img/prodotti/amm-incanto-stellato-busta.webp" data-alt="Ammorbidente Perla Incanto Stellato, busta"><img src="assets/img/prodotti/amm-incanto-stellato-busta.webp" alt="" class="size-full object-contain"><span class="sr-only">Busta</span></button></li>
           </ul>
         </div>
 
         <!-- Riepilogo e acquisto -->
         <div>
-          <p class="sticker bg-forest text-white" data-reveal>
-            <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.6 6.4L21 9l-5 4.4L17.5 21 12 17.3 6.5 21 8 13.4 3 9l6.4-.6z"/></svg>
-            Novità · Edizione limitata
-          </p>
+          <p class="text-[0.8rem] font-bold uppercase tracking-[0.16em] text-navy-800 sm:text-[0.85rem]" data-reveal>Edizione limitata</p>
           <h1 class="h-catalogo mt-5 text-[clamp(2.6rem,5.5vw,4.5rem)] font-semibold leading-[0.92] text-navy-800">
-            <span class="block text-[0.45em] font-bold text-ink-soft" data-split>Ammorbidente</span>
+            <span class="block text-[0.45em] font-bold" data-split>Ammorbidente</span>
             <span class="block" data-split>Incanto Stellato</span>
           </h1>
           <p class="mt-4 text-lg text-ink-soft" data-reveal>Anice e fiori di sambuco · Linea Infusioni</p>
@@ -190,7 +184,7 @@
             <li class="flex flex-col items-start gap-2 rounded-2xl bg-white p-4 text-sm font-semibold leading-snug"><svg class="size-6 text-lav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="13" r="4.5"/><path d="M8 6.5h2"/></svg>37 lavaggi</li>
           </ul>
 
-          <form class="mt-9 border-t border-navy-800/10 pt-8" data-product-form data-cart-name="Ammorbidente Incanto Stellato" data-cart-cat="Ammorbidenti" data-cart-img="assets/img/incanto-stellato-duo.webp">
+          <form class="mt-9 border-t border-navy-800/10 pt-8" data-product-form data-cart-name="Ammorbidente Incanto Stellato" data-cart-cat="Ammorbidenti" data-cart-img="assets/img/prodotti/amm-incanto-stellato-flacone.webp">
             <fieldset>
               <legend class="font-semibold">Come vuoi riceverlo?</legend>
               <div class="mt-3 grid gap-3">
@@ -214,7 +208,7 @@
                 <input id="qty" type="number" min="1" max="99" value="1" inputmode="numeric" class="tabular w-10 bg-transparent text-center font-bold [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none" data-qty-input>
                 <button type="button" class="grid size-12 place-items-center rounded-full text-navy-800 hover:bg-pearl-200" data-step="1" aria-label="Aumenta quantità"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
               </div>
-              <button type="submit" class="btn btn-red flex-1" data-add-to-cart>
+              <button type="submit" class="btn btn-red flex-1 whitespace-nowrap max-sm:px-4 max-sm:text-[0.95rem]" data-add-to-cart>
                 <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
                 <span data-label>Aggiungi al carrello</span>
               </button>
@@ -241,20 +235,9 @@
           <p>Una fragranza speciale che veste il bucato di eleganza, trasformando ogni lavaggio in un momento di magia natalizia.</p>
         </div>
       </div>
-      <ul class="grid grid-cols-2 gap-5" data-notes aria-label="Note olfattive">
-        <li class="relative flex aspect-[0.8] flex-col items-center justify-end overflow-hidden rounded-[2rem] bg-white/[.06] p-6 text-center ring-1 ring-white/10">
-          <span class="pearl absolute left-1/2 top-[14%] size-[58%] -translate-x-1/2 [--c:#C9864A]" aria-hidden="true"></span>
-          <svg class="absolute left-1/2 top-[26%] size-[30%] -translate-x-1/2 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 14 9l6.5-1.5L16 12l4.5 4.5L14 15l-2 6.5L10 15l-6.5 1.5L8 12 3.5 7.5 10 9z"/><circle cx="12" cy="12" r="1.6"/></svg>
-          <p class="font-display text-2xl font-semibold">Anice</p>
-          <p class="text-sm text-white/70">Nota speziata</p>
-        </li>
-        <li class="relative mt-10 flex aspect-[0.8] flex-col items-center justify-end overflow-hidden rounded-[2rem] bg-white/[.06] p-6 text-center ring-1 ring-white/10">
-          <span class="pearl absolute left-1/2 top-[14%] size-[58%] -translate-x-1/2 [--c:#EFE6C8]" aria-hidden="true"></span>
-          <svg class="absolute left-1/2 top-[26%] size-[30%] -translate-x-1/2 text-navy-800/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="7" r="2.2"/><circle cx="7" cy="12" r="2.2"/><circle cx="17" cy="12" r="2.2"/><circle cx="12" cy="17" r="2.2"/><circle cx="12" cy="12" r="1.2"/></svg>
-          <p class="font-display text-2xl font-semibold">Fiori di sambuco</p>
-          <p class="text-sm text-white/70">Nota floreale</p>
-        </li>
-      </ul>
+      <div class="relative mx-auto w-full max-w-[26rem] text-center">
+        <img src="assets/img/fatina-incanto-stellato.webp" alt="La fatina di Incanto Stellato" width="740" height="734" loading="lazy" class="relative z-10 mx-auto h-auto w-[86%]" data-fairy>
+      </div>
     </div>
   </section>
 
@@ -300,10 +283,10 @@
       </div>
       <ul class="mt-10 grid gap-x-5 gap-y-10 sm:grid-cols-3">
         <li class="group">
-          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#E3EFE6]">
-            <span class="pearl absolute left-1/2 top-[58%] size-[70%] -translate-x-1/2 -translate-y-1/2 opacity-60 [--c:#5BAF72] transition-transform duration-700 ease-(--ease-out-expo) group-hover:scale-110" aria-hidden="true"></span>
-            <img src="assets/img/amm-bosco-incantato.webp" alt="Ammorbidente Perla Bosco Incantato" width="574" height="900" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 drop-shadow-[0_18px_18px_rgba(13,22,64,.25)] transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
-            <span class="sticker absolute left-4 top-4 bg-white text-navy-800">Novità</span>
+          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-white ring-1 ring-navy-800/[0.06]">
+            <span class="bubble absolute right-[8%] top-[24%] size-8" aria-hidden="true"></span><span class="bubble absolute left-[8%] bottom-[18%] size-5" aria-hidden="true"></span>
+            <img src="assets/img/amm-bosco-incantato.webp" alt="Ammorbidente Perla Bosco Incantato" width="574" height="900" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
+            <span class="sticker absolute left-4 top-4 z-10 bg-pearl text-navy-800">Novità</span>
           </a>
           <div class="mt-4 flex items-start justify-between gap-3">
             <div><h3 class="font-sans text-lg font-bold leading-snug tracking-normal"><a href="#" class="hover:text-perla-red">Ammorbidente Bosco Incantato</a></h3><p class="tabular mt-1 font-semibold text-navy-800">2,10 €</p></div>
@@ -311,9 +294,9 @@
           </div>
         </li>
         <li class="group">
-          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#F7E3EA]">
-            <span class="pearl absolute left-1/2 top-[58%] size-[70%] -translate-x-1/2 -translate-y-1/2 opacity-60 [--c:#f39ab8] transition-transform duration-700 ease-(--ease-out-expo) group-hover:scale-110" aria-hidden="true"></span>
-            <img src="assets/img/amm-magico-fior-di-loto.webp" alt="Ammorbidente Perla Magico Fior di Loto" width="554" height="900" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 drop-shadow-[0_18px_18px_rgba(13,22,64,.25)] transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
+          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-white ring-1 ring-navy-800/[0.06]">
+            <span class="bubble absolute right-[8%] top-[24%] size-8" aria-hidden="true"></span><span class="bubble absolute left-[8%] bottom-[18%] size-5" aria-hidden="true"></span>
+            <img src="assets/img/amm-magico-fior-di-loto.webp" alt="Ammorbidente Perla Magico Fior di Loto" width="554" height="900" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
           </a>
           <div class="mt-4 flex items-start justify-between gap-3">
             <div><h3 class="font-sans text-lg font-bold leading-snug tracking-normal"><a href="#" class="hover:text-perla-red">Ammorbidente Magico Fior di Loto</a></h3><p class="tabular mt-1 font-semibold text-navy-800">2,10 €</p></div>
@@ -321,9 +304,9 @@
           </div>
         </li>
         <li class="group">
-          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-lav-tint">
-            <span class="pearl absolute left-1/2 top-[58%] size-[70%] -translate-x-1/2 -translate-y-1/2 opacity-60 [--c:var(--color-lav)] transition-transform duration-700 ease-(--ease-out-expo) group-hover:scale-110" aria-hidden="true"></span>
-            <img src="assets/img/lavatrice-classico-flacone.webp" alt="Perla Lavatrice Igienizzante Classico" width="291" height="566" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 drop-shadow-[0_18px_18px_rgba(13,22,64,.25)] transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
+          <a href="#" class="relative block aspect-[4/5] overflow-hidden rounded-[2rem] bg-white ring-1 ring-navy-800/[0.06]">
+            <span class="bubble absolute right-[8%] top-[24%] size-8" aria-hidden="true"></span><span class="bubble absolute left-[8%] bottom-[18%] size-5" aria-hidden="true"></span>
+            <img src="assets/img/lavatrice-classico-flacone.webp" alt="Perla Lavatrice Igienizzante Classico" width="291" height="566" loading="lazy" class="absolute bottom-[7%] left-1/2 h-[80%] w-auto -translate-x-1/2 transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2">
           </a>
           <div class="mt-4 flex items-start justify-between gap-3">
             <div><h3 class="font-sans text-lg font-bold leading-snug tracking-normal"><a href="#" class="hover:text-perla-red">Detersivo Lavatrice Igienizzante Classico</a></h3><p class="tabular mt-1 font-semibold text-navy-800"><span class="tbd">[PREZZO]</span> €</p></div>
@@ -337,7 +320,7 @@
   <!-- Barra acquisto fissa su mobile -->
   <div class="fixed inset-x-0 bottom-0 z-40 translate-y-full border-t border-navy-800/10 bg-white/95 px-5 py-3 backdrop-blur-md transition-transform duration-500 ease-(--ease-out-expo) data-[show=true]:translate-y-0 lg:hidden" data-sticky-buy data-show="false">
     <div class="flex items-center gap-4">
-      <img src="assets/img/incanto-stellato-duo.webp" alt="" class="h-11 w-auto">
+      <img src="assets/img/prodotti/amm-incanto-stellato-flacone.webp" alt="" class="h-11 w-auto">
       <div class="min-w-0 flex-1"><p class="truncate text-sm font-bold">Incanto Stellato</p><p class="tabular text-sm text-ink-soft">2,10 €</p></div>
       <button type="button" class="btn btn-red !px-5 !py-3" data-add-to-cart><span data-label>Aggiungi</span></button>
     </div>
@@ -391,7 +374,7 @@
 
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/scent.js?v=0712m" defer></script>
-<script src="assets/js/main.js?v=0712m" defer></script>
+<script src="assets/js/scent.js?v=0712o" defer></script>
+<script src="assets/js/main.js?v=0712o" defer></script>
 </body>
 </html>
