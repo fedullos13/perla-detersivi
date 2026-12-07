@@ -523,7 +523,8 @@
   // Hero: il banner entra con un leggero zoom e scorre più lento del contenuto
   $$('[data-hero-banner]').forEach(function (banner, i) {
     if (i === 0) intro(gsap.from(banner, { scale: 1.08, duration: 2.2, ease: 'expo.out' }));
-    gsap.to(banner, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: banner, start: 'top top', end: 'bottom top', scrub: true } });
+    // parallax solo su desktop: su mobile e tablet la foto e la sua sfumatura restano ferme (Francesco, 07/12)
+    if (window.matchMedia('(min-width: 1024px)').matches) gsap.to(banner, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: banner, start: 'top top', end: 'bottom top', scrub: true } });
   });
 
   // Hero: pack e fatina
