@@ -1,0 +1,19 @@
+# Credenziali e chiavi (il repo è pubblico)
+wp-config.php
+local-xdebuginfo.php
+.env*
+
+# Contenuti caricati e file generati da WordPress
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+*.log
+
+# Dipendenze
+node_modules/
+vendor/
+
+# Varie
+.DS_Store
+*.zip
