@@ -1,11 +1,128 @@
 /**
- * Custom styles to immediately follow Tailwind’s `base` layer
+ * Stili base
  */
 
-/**
- * This uses the background and foreground colors declared in the `theme.json`
- * file and is applied both to the front end and in the block editor.
- */
+:root {
+	--ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+	--radius-blob: 2.5rem;
+	--header-h: 5rem;
+}
+
+.has-barra {
+	--header-h: 7.25rem;
+}
+
+html {
+	overflow-x: clip;
+	-webkit-tap-highlight-color: transparent;
+	scrollbar-color: var(--color-navy-700) var(--color-pearl-200);
+}
+
 body {
-	@apply bg-background text-foreground font-sans;
+	@apply bg-pearl font-sans text-ink antialiased;
+	font-size: 1.0625rem;
+	line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: var(--font-headline);
+	text-wrap: balance;
+	letter-spacing: -0.015em;
+	line-height: 1.05;
+}
+
+p {
+	text-wrap: pretty;
+}
+
+::selection {
+	background: var(--color-perla-red);
+	color: #fff;
+}
+
+:focus-visible {
+	outline: 3px solid var(--color-perla-red);
+	outline-offset: 3px;
+	border-radius: 6px;
+}
+
+a {
+	text-underline-offset: 0.22em;
+	text-decoration-thickness: 1.5px;
+}
+
+input,
+textarea,
+select {
+	caret-color: var(--color-perla-red);
+}
+
+.tabular {
+	font-variant-numeric: tabular-nums;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+	height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+	overflow: clip;
+}
+
+.lenis [data-lenis-prevent] {
+	overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+	pointer-events: none;
+}
+
+/* con lo zoom la larghezza scritta da GSAP crea una barra orizzontale */
+.pin-spacer {
+	max-width: 100%;
+}
+
+/* Transizione di pagina (View Transitions) */
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation-duration: 0.6s;
+	animation-timing-function: var(--ease-out-expo);
+}
+
+::view-transition-old(root) {
+	animation-name: pt-vt-out;
+}
+
+::view-transition-new(root) {
+	animation-name: pt-vt-in;
+}
+
+@keyframes pt-vt-out {
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes pt-vt-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+	}
 }

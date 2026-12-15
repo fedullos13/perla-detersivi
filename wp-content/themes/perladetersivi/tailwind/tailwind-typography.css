@@ -21,48 +21,27 @@
 }
 
 /**
- * By default, _tw uses Tailwind Typography's Neutral gray scale. If you are
- * adapting an existing design and you need to set specific colors throughout,
- * you can do so here. In your `./theme/functions.php file, you will need to
- * replace `-neutral` with `-perladetersivi`.
+ * Colori del testo lungo (pagine legali, editor classico).
  */
 @utility prose-perladetersivi {
-	--tw-prose-body: --theme(--color-foreground, initial);
-	--tw-prose-headings: --theme(--color-foreground, initial);
-	--tw-prose-lead: --theme(--color-foreground, initial);
-	--tw-prose-links: --theme(--color-primary, initial);
-	--tw-prose-bold: --theme(--color-foreground, initial);
-	--tw-prose-counters: --theme(--color-foreground, initial);
-	--tw-prose-bullets: --theme(--color-foreground, initial);
-	--tw-prose-hr: --theme(--color-foreground, initial);
-	--tw-prose-quotes: --theme(--color-foreground, initial);
-	--tw-prose-quote-borders: --theme(--color-primary, initial);
-	--tw-prose-captions: --theme(--color-foreground, initial);
-	--tw-prose-kbd: --theme(--color-foreground, initial);
-	--tw-prose-kbd-shadows: --theme(--color-foreground, initial);
-	--tw-prose-code: --theme(--color-foreground, initial);
-	--tw-prose-pre-code: --theme(--color-background, initial);
-	--tw-prose-pre-bg: --theme(--color-foreground, initial);
-	--tw-prose-th-borders: --theme(--color-foreground, initial);
-	--tw-prose-td-borders: --theme(--color-foreground, initial);
-	--tw-prose-invert-body: --theme(--color-background, initial);
-	--tw-prose-invert-headings: --theme(--color-background, initial);
-	--tw-prose-invert-lead: --theme(--color-background, initial);
-	--tw-prose-invert-links: --theme(--color-primary, initial);
-	--tw-prose-invert-bold: --theme(--color-background, initial);
-	--tw-prose-invert-counters: --theme(--color-background, initial);
-	--tw-prose-invert-bullets: --theme(--color-background, initial);
-	--tw-prose-invert-hr: --theme(--color-background, initial);
-	--tw-prose-invert-quotes: --theme(--color-background, initial);
-	--tw-prose-invert-quote-borders: --theme(--color-primary, initial);
-	--tw-prose-invert-captions: --theme(--color-background, initial);
-	--tw-prose-invert-kbd: --theme(--color-background, initial);
-	--tw-prose-invert-kbd-shadows: --theme(--color-background, initial);
-	--tw-prose-invert-code: --theme(--color-background, initial);
-	--tw-prose-invert-pre-code: --theme(--color-foreground, initial);
-	--tw-prose-invert-pre-bg: --theme(--color-background, initial);
-	--tw-prose-invert-th-borders: --theme(--color-background, initial);
-	--tw-prose-invert-td-borders: --theme(--color-background, initial);
+	--tw-prose-body: --theme(--color-ink-soft, initial);
+	--tw-prose-headings: --theme(--color-navy-800, initial);
+	--tw-prose-lead: --theme(--color-ink-soft, initial);
+	--tw-prose-links: --theme(--color-navy-800, initial);
+	--tw-prose-bold: --theme(--color-ink, initial);
+	--tw-prose-counters: --theme(--color-ink-soft, initial);
+	--tw-prose-bullets: --theme(--color-perla-red, initial);
+	--tw-prose-hr: --theme(--color-pearl-200, initial);
+	--tw-prose-quotes: --theme(--color-navy-800, initial);
+	--tw-prose-quote-borders: --theme(--color-perla-red, initial);
+	--tw-prose-captions: --theme(--color-ink-soft, initial);
+	--tw-prose-kbd: --theme(--color-ink, initial);
+	--tw-prose-kbd-shadows: --theme(--color-ink, initial);
+	--tw-prose-code: --theme(--color-ink, initial);
+	--tw-prose-pre-code: --theme(--color-pearl, initial);
+	--tw-prose-pre-bg: --theme(--color-navy-950, initial);
+	--tw-prose-th-borders: --theme(--color-navy-100, initial);
+	--tw-prose-td-borders: --theme(--color-pearl-200, initial);
 }
 
 /**

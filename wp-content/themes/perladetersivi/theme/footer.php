@@ -1,21 +1,19 @@
 <?php
 /**
- * The template for displaying the footer
- *
- * Contains the closing of the `#content` element and all content thereafter.
- *
- * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
+ * Footer: chiusura del contenuto, footer globale, pannello carrello.
  *
  * @package perladetersivi
  */
 
 ?>
 
-	</div><!-- #content -->
+	</main><!-- #content -->
 
 	<?php get_template_part( 'template-parts/layout/footer', 'content' ); ?>
 
 </div><!-- #page -->
+
+<?php get_template_part( 'template-parts/components/cart-panel' ); ?>
 
 <?php wp_footer(); ?>
 

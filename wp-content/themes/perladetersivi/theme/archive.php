@@ -10,8 +10,8 @@
 get_header();
 ?>
 
-	<section id="primary">
-		<main id="main">
+	<section id="primary" class="wrap pt-32 pb-24" data-barba="container" data-barba-namespace="default">
+		<div id="main">
 
 		<?php if ( have_posts() ) : ?>
 
@@ -38,7 +38,7 @@ get_header();
 
 		endif;
 		?>
-		</main><!-- #main -->
+		</div><!-- #main -->
 	</section><!-- #primary -->
 
 <?php

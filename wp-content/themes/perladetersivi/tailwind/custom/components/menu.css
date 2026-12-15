@@ -1,0 +1,66 @@
+/**
+ * Tendina "Prodotti" e menu mobile.
+ */
+
+.nav-sub {
+	@apply relative flex h-full items-center;
+}
+
+.nav-sub-trigger {
+	@apply inline-flex items-center gap-1.5;
+}
+
+.nav-caret {
+	@apply transition-transform duration-300;
+}
+
+.nav-sub.is-open .nav-caret,
+.nav-sub:hover .nav-caret {
+	transform: rotate(180deg);
+}
+
+.nav-sub.is-open .nav-sub-trigger,
+.nav-sub:hover .nav-sub-trigger {
+	background-color: color-mix(in oklab, currentColor 10%, transparent);
+}
+
+.nav-sub-panel {
+	@apply invisible absolute top-full left-0 z-10 min-w-[16rem] -translate-y-1.5 rounded-b-2xl bg-white py-3 text-navy-800 opacity-0 shadow-[0_24px_40px_-24px_rgba(13,22,64,.35)] ring-1 ring-navy-800/[0.06];
+	transition:
+		opacity 0.25s ease,
+		transform 0.3s var(--ease-out-expo),
+		visibility 0s linear 0.3s;
+}
+
+.nav-sub:hover .nav-sub-panel,
+.nav-sub.is-open .nav-sub-panel {
+	@apply visible translate-y-0 opacity-100;
+	transition:
+		opacity 0.25s ease,
+		transform 0.3s var(--ease-out-expo),
+		visibility 0s;
+}
+
+.nav-sub.is-closed .nav-sub-panel {
+	@apply invisible -translate-y-1.5 opacity-0;
+}
+
+.nav-sub-link {
+	@apply block px-5 py-2.5 text-[0.95rem] font-medium whitespace-nowrap transition-colors hover:bg-pearl hover:text-navy-800 focus-visible:bg-pearl;
+}
+
+.nav-sub-all {
+	@apply mb-1 border-b border-navy-800/10 pb-3 font-semibold;
+}
+
+/* Menu mobile */
+.nav-panel {
+	transition:
+		opacity 0.35s var(--ease-out-expo),
+		transform 0.5s var(--ease-out-expo),
+		visibility 0s linear 0.5s;
+}
+
+.nav-panel[data-open="true"] {
+	transition-delay: 0s;
+}

@@ -3,37 +3,171 @@
 	"version": 3,
 	"settings": {
 		"color": {
+			"custom": false,
+			"customGradient": false,
+			"defaultPalette": false,
+			"defaultGradients": false,
 			"palette": [
 				{
-					"slug": "background",
-					"color": "#ffffff",
-					"name": "Background"
+					"slug": "navy-950",
+					"color": "#0D1640",
+					"name": "Navy 950"
 				},
 				{
-					"slug": "foreground",
-					"color": "#404040",
-					"name": "Foreground"
+					"slug": "navy-900",
+					"color": "#14215A",
+					"name": "Navy 900"
 				},
 				{
-					"slug": "primary",
-					"color": "#b91c1c",
-					"name": "Primary"
+					"slug": "navy-800",
+					"color": "#1B2C6B",
+					"name": "Navy 800"
 				},
 				{
-					"slug": "secondary",
-					"color": "#15803d",
-					"name": "Secondary"
+					"slug": "navy-700",
+					"color": "#253B86",
+					"name": "Navy 700"
 				},
 				{
-					"slug": "tertiary",
-					"color": "#0369a1",
-					"name": "Tertiary"
+					"slug": "navy-100",
+					"color": "#E3E8F7",
+					"name": "Navy 100"
+				},
+				{
+					"slug": "royal-500",
+					"color": "#2F5DB0",
+					"name": "Royal 500"
+				},
+				{
+					"slug": "royal-700",
+					"color": "#244C93",
+					"name": "Royal 700"
+				},
+				{
+					"slug": "royal-900",
+					"color": "#1B3A72",
+					"name": "Royal 900"
+				},
+				{
+					"slug": "perla-red",
+					"color": "#EB5C9C",
+					"name": "Magenta Perla"
+				},
+				{
+					"slug": "perla-red-dark",
+					"color": "#E52A7E",
+					"name": "Magenta Perla scuro"
+				},
+				{
+					"slug": "pearl",
+					"color": "#F4F6FC",
+					"name": "Bianco perla"
+				},
+				{
+					"slug": "pearl-200",
+					"color": "#E8ECF7",
+					"name": "Bianco perla 200"
+				},
+				{
+					"slug": "ink",
+					"color": "#121A3D",
+					"name": "Testo"
+				},
+				{
+					"slug": "ink-soft",
+					"color": "#4A5378",
+					"name": "Testo secondario"
+				},
+				{
+					"slug": "amm",
+					"color": "#C8346F",
+					"name": "Ammorbidenti"
+				},
+				{
+					"slug": "amm-tint",
+					"color": "#FCE6F0",
+					"name": "Ammorbidenti chiaro"
+				},
+				{
+					"slug": "lav",
+					"color": "#2D5BD6",
+					"name": "Lavatrice"
+				},
+				{
+					"slug": "lav-tint",
+					"color": "#E2EAFC",
+					"name": "Lavatrice chiaro"
+				},
+				{
+					"slug": "det",
+					"color": "#B3197A",
+					"name": "Detergenti"
+				},
+				{
+					"slug": "det-tint",
+					"color": "#F8E1EF",
+					"name": "Detergenti chiaro"
+				},
+				{
+					"slug": "casa",
+					"color": "#E3B505",
+					"name": "Casa"
+				},
+				{
+					"slug": "casa-tint",
+					"color": "#FDF5D6",
+					"name": "Casa chiaro"
+				},
+				{
+					"slug": "cand",
+					"color": "#1FB08E",
+					"name": "Candeggine"
+				},
+				{
+					"slug": "cand-tint",
+					"color": "#DBF5EE",
+					"name": "Candeggine chiaro"
+				},
+				{
+					"slug": "piatti",
+					"color": "#4FA52A",
+					"name": "Piatti"
+				},
+				{
+					"slug": "piatti-tint",
+					"color": "#E4F4DA",
+					"name": "Piatti chiaro"
+				},
+				{
+					"slug": "star",
+					"color": "#F6D58A",
+					"name": "Incanto Stellato"
+				},
+				{
+					"slug": "forest",
+					"color": "#1F6B3C",
+					"name": "Foresta"
+				},
+				{
+					"slug": "white",
+					"color": "#FFFFFF",
+					"name": "Bianco"
+				}
+			]
+		},
+		"typography": {
+			"customFontSize": false,
+			"fontFamilies": [
+				{
+					"slug": "poppins",
+					"name": "Poppins",
+					"fontFamily": "\"Poppins\", ui-sans-serif, system-ui, sans-serif"
 				}
 			]
 		},
 		"layout": {
-			"contentSize": "40rem",
-			"wideSize": "60rem"
+			"contentSize": "48rem",
+			"wideSize": "84rem"
 		}
 	}
 }

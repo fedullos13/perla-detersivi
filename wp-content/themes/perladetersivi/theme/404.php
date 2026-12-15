@@ -10,8 +10,8 @@
 get_header();
 ?>
 
-	<section id="primary">
-		<main id="main">
+	<section id="primary" class="wrap pt-32 pb-24" data-barba="container" data-barba-namespace="default">
+		<div id="main">
 
 			<div>
 				<header class="page-header">
@@ -24,7 +24,7 @@ get_header();
 				</div><!-- .page-content -->
 			</div>
 
-		</main><!-- #main -->
+		</div><!-- #main -->
 	</section><!-- #primary -->
 
 <?php

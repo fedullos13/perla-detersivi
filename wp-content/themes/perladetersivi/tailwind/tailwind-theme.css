@@ -1,50 +1,50 @@
 /**
- * Add your design tokens as Tailwind theme variables.
- *
- * https://tailwindcss.com/docs/theme
- */
-
-/**
- * Your theme variables are merged with Tailwind’s defaults, either extending
- * the default theme with new variables or overriding the values of existing
- * variables.
+ * Token del tema: SOLO colori e font-family (nomi identici al mockup).
+ * Deve restare importato subito dopo `tailwindcss/theme`.
  */
 @theme {
-	/**
-	 * These theme variables use CSS variables set by WordPress using values
-	 * from your `theme.json` file.
-	 *
-	 * If you are using the classic editor, you should use hardcoded color
-	 * values instead of the `var()` functions below.
-     */
-	--color-background: var(--wp--preset--color--background);
-	--color-foreground: var(--wp--preset--color--foreground);
-	--color-primary: var(--wp--preset--color--primary);
-	--color-secondary: var(--wp--preset--color--secondary);
-	--color-tertiary: var(--wp--preset--color--tertiary);
-	--container-content: var(--wp--style--global--content-size);
-	--container-wide: var(--wp--style--global--wide-size);
+	/* Blu del logo */
+	--color-navy-950: #0d1640;
+	--color-navy-900: #14215a;
+	--color-navy-800: #1b2c6b;
+	--color-navy-700: #253b86;
+	--color-navy-100: #e3e8f7;
 
-	/**
-	 * These are the default `font-family` theme variables included with
-     * Tailwind. You can update them below by adding custom fonts at the
-	 * beginning of each value.
-	 *
-	 * Default theme variables can be found in their entirety at the links
-	 * below, on GitHub or in Tailwind’s documentation, respectively:
-	 *
-	 * https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/theme.css
-	 * https://tailwindcss.com/docs/theme#default-theme-variable-reference
-	 */
-	--font-sans:
-		ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
-		"Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-	--font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-	--font-mono:
-		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
-		"Liberation Mono", "Courier New", monospace;
+	/* Blu dei cataloghi */
+	--color-royal-500: #2f5db0;
+	--color-royal-700: #244c93;
+	--color-royal-900: #1b3a72;
 
-	/**
-	 * Add your theme below:
-	 */
+	/* Accento magenta */
+	--color-perla-red: #eb5c9c;
+	--color-perla-red-dark: #e52a7e;
+
+	/* Fondo e testo */
+	--color-pearl: #f4f6fc;
+	--color-pearl-200: #e8ecf7;
+	--color-ink: #121a3d;
+	--color-ink-soft: #4a5378;
+
+	/* Colori di categoria (dai pack) */
+	--color-amm: #c8346f;
+	--color-amm-tint: #fce6f0;
+	--color-lav: #2d5bd6;
+	--color-lav-tint: #e2eafc;
+	--color-det: #b3197a;
+	--color-det-tint: #f8e1ef;
+	--color-casa: #e3b505;
+	--color-casa-tint: #fdf5d6;
+	--color-cand: #1fb08e;
+	--color-cand-tint: #dbf5ee;
+	--color-piatti: #4fa52a;
+	--color-piatti-tint: #e4f4da;
+
+	/* Incanto Stellato */
+	--color-star: #f6d58a;
+	--color-forest: #1f6b3c;
+
+	--font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+	--font-headline: "Poppins", ui-sans-serif, system-ui, sans-serif;
+	/* alias del mockup (`font-display`) */
+	--font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
 }

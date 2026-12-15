@@ -204,3 +204,685 @@ function perladetersivi_html5_comment( $comment, $args, $depth ) {
 		</article><!-- .comment-body -->
 	<?php
 }
+
+/**
+ * Link assoluto per gli elementi fuori dal container Barba.
+ * `#ancora` → home + ancora, `/percorso/` → home_url (lingua corrente), URL completi invariati.
+ *
+ * @param string $href Link.
+ * @return string
+ */
+function perladetersivi_url( $href ) {
+	$href = trim( (string) $href );
+
+	if ( '' === $href || '#' === $href ) {
+		return '#';
+	}
+	if ( '#' === $href[0] ) {
+		return home_url( '/' . $href );
+	}
+	if ( '/' === $href[0] && ! str_starts_with( $href, '//' ) ) {
+		return home_url( $href );
+	}
+
+	return $href;
+}
+
+/**
+ * URL di un file di theme/assets/media/.
+ *
+ * @param string $file Nome del file.
+ * @return string
+ */
+function perladetersivi_media_url( $file ) {
+	return get_template_directory_uri() . '/assets/media/' . ltrim( $file, '/' );
+}
+
+/**
+ * Icona dello sprite (components/icon-sprite.php).
+ *
+ * @param string $name  Nome del symbol senza prefisso `i-`.
+ * @param string $class Classi.
+ * @param array  $attrs Attributi in più (es. stroke-width).
+ * @return string
+ */
+function perladetersivi_icon( $name, $class = 'size-6', $attrs = array() ) {
+	$filled = array( 'facebook', 'instagram', 'whatsapp', 'tiktok', 'youtube', 'play' );
+	$base   = in_array( $name, $filled, true )
+		? array( 'fill' => 'currentColor' )
+		: array(
+			'fill'            => 'none',
+			'stroke'          => 'currentColor',
+			'stroke-width'    => '2',
+			'stroke-linecap'  => 'round',
+			'stroke-linejoin' => 'round',
+		);
+
+	$html = '';
+	foreach ( array_merge( $base, $attrs ) as $key => $value ) {
+		$html .= ' ' . esc_attr( $key ) . '="' . esc_attr( $value ) . '"';
+	}
+
+	return '<svg class="' . esc_attr( $class ) . '" viewBox="0 0 24 24" aria-hidden="true" focusable="false"' . $html . '><use href="#i-' . esc_attr( $name ) . '"></use></svg>';
+}
+
+/**
+ * Albero di un menu WP (Aspetto > Menu) o, se la posizione è vuota, quello di partenza.
+ * Voci: array( 'title', 'url', 'target', 'children' ).
+ *
+ * @param string $location Posizione del menu.
+ * @param array  $fallback Albero di partenza.
+ * @return array
+ */
+function perladetersivi_menu_tree( $location, $fallback ) {
+	$locations = get_nav_menu_locations();
+	$items     = empty( $locations[ $location ] ) ? array() : wp_get_nav_menu_items( $locations[ $location ] );
+
+	if ( empty( $items ) ) {
+		return $fallback;
+	}
+
+	$nodes = array();
+	foreach ( $items as $item ) {
+		$nodes[ $item->ID ] = array(
+			'title'    => $item->title,
+			'url'      => perladetersivi_url( $item->url ),
+			'target'   => $item->target,
+			'parent'   => (int) $item->menu_item_parent,
+			'children' => array(),
+		);
+	}
+
+	$tree = array();
+	foreach ( array_reverse( $nodes, true ) as $id => $node ) {
+		if ( $node['parent'] && isset( $nodes[ $node['parent'] ] ) ) {
+			array_unshift( $nodes[ $node['parent'] ]['children'], $nodes[ $id ] );
+		}
+	}
+	foreach ( $nodes as $node ) {
+		if ( ! $node['parent'] ) {
+			$tree[] = $node;
+		}
+	}
+
+	return $tree;
+}
+
+/**
+ * Categorie prodotto per il menu: da WooCommerce se c'è, altrimenti le 7 del mockup.
+ *
+ * @return array
+ */
+function perladetersivi_categorie_menu() {
+	if ( taxonomy_exists( 'product_cat' ) ) {
+		$terms = get_terms(
+			array(
+				'taxonomy'   => 'product_cat',
+				'hide_empty' => false,
+				'parent'     => 0,
+				'exclude'    => array( (int) get_option( 'default_product_cat' ) ),
+			)
+		);
+
+		$terms = is_wp_error( $terms ) ? array() : wp_list_filter( $terms, array( 'slug' => 'kit' ), 'NOT' );
+		if ( $terms ) {
+			return array_map(
+				static function ( $term ) {
+					return array(
+						'title' => $term->name,
+						'url'   => get_term_link( $term ),
+					);
+				},
+				$terms
+			);
+		}
+	}
+
+	$categorie = array(
+		'lavatrice'         => __( 'Lavatrice', 'perladetersivi' ),
+		'ammorbidenti'      => __( 'Ammorbidenti', 'perladetersivi' ),
+		'lady-perla-bucato' => __( 'Lady Perla Bucato', 'perladetersivi' ),
+		'candeggine'        => __( 'Candeggine', 'perladetersivi' ),
+		'pavimenti'         => __( 'Pavimenti', 'perladetersivi' ),
+		'spray-multiuso'    => __( 'Spray multiuso', 'perladetersivi' ),
+		'cura-della-casa'   => __( 'Cura della casa', 'perladetersivi' ),
+	);
+
+	$items = array();
+	foreach ( $categorie as $slug => $title ) {
+		$items[] = array(
+			'title' => $title,
+			'url'   => perladetersivi_url( '/negozio/' . $slug . '/' ),
+		);
+	}
+
+	return $items;
+}
+
+/**
+ * Menu principale (posizione menu-1). "Prodotti" ha come figlie le categorie;
+ * una figlia con lo stesso link del genitore è "Tutti i prodotti".
+ *
+ * @return array
+ */
+function perladetersivi_menu_principale() {
+	$negozio = perladetersivi_url( '/negozio/' );
+
+	return perladetersivi_menu_tree(
+		'menu-1',
+		array(
+			array(
+				'title'    => __( 'Prodotti', 'perladetersivi' ),
+				'url'      => $negozio,
+				'children' => array_merge(
+					array(
+						array(
+							'title' => __( 'Tutti i prodotti', 'perladetersivi' ),
+							'url'   => $negozio,
+						),
+					),
+					perladetersivi_categorie_menu()
+				),
+			),
+			array(
+				'title' => __( 'Kit & Novità', 'perladetersivi' ),
+				'url'   => perladetersivi_url( '/kit/' ),
+			),
+			array(
+				'title' => __( 'Scuola del Pulito', 'perladetersivi' ),
+				'url'   => perladetersivi_url( '/scuola-del-pulito/' ),
+			),
+			array(
+				'title' => __( 'La nostra storia', 'perladetersivi' ),
+				'url'   => perladetersivi_url( '/la-nostra-storia/' ),
+			),
+			array(
+				'title' => __( 'Schede ingredienti', 'perladetersivi' ),
+				'url'   => perladetersivi_url( '/schede-ingredienti/' ),
+			),
+		)
+	);
+}
+
+/**
+ * Menu del footer (posizione menu-2): voci di primo livello = titoli delle colonne.
+ *
+ * @return array
+ */
+function perladetersivi_menu_footer() {
+	return perladetersivi_menu_tree(
+		'menu-2',
+		array(
+			array(
+				'title'    => __( 'Prodotti', 'perladetersivi' ),
+				'url'      => '#',
+				'children' => array(
+					array(
+						'title' => __( 'Categorie', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '#categorie' ),
+					),
+					array(
+						'title' => __( 'Kit e novità', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/kit/' ),
+					),
+					array(
+						'title' => __( 'Schede ingredienti', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/schede-ingredienti/' ),
+					),
+				),
+			),
+			array(
+				'title'    => __( 'Perla', 'perladetersivi' ),
+				'url'      => '#',
+				'children' => array(
+					array(
+						'title' => __( 'La nostra storia', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/la-nostra-storia/' ),
+					),
+					array(
+						'title' => __( 'Scuola del Pulito', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/scuola-del-pulito/' ),
+					),
+					array(
+						'title' => __( 'Contatti', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '#b2b' ),
+					),
+				),
+			),
+		)
+	);
+}
+
+/**
+ * Attributo target/rel di una voce di menu.
+ *
+ * @param array $item Voce.
+ * @return string
+ */
+function perladetersivi_menu_target( $item ) {
+	return empty( $item['target'] ) ? '' : ' target="' . esc_attr( $item['target'] ) . '" rel="noopener"';
+}
+
+/**
+ * Testo "Spedizione gratuita sopra [soglia]": finché la soglia è vuota resta il segnaposto.
+ *
+ * @param string $tbd_class Classi in più per il segnaposto.
+ */
+function perladetersivi_the_spedizione() {
+	echo esc_html( perladetersivi_globale( 'globale_spedizione_testo' ) . ' ' . perladetersivi_globale( 'globale_spedizione_soglia' ) );
+}
+
+/**
+ * C'è una soglia di spedizione gratuita (barra in cima all'header e nel carrello)?
+ *
+ * @return bool
+ */
+function perladetersivi_has_spedizione() {
+	return '' !== trim( perladetersivi_globale( 'globale_spedizione_soglia' ) );
+}
+
+/**
+ * Classe has-barra sul body: l'header è più alto (--header-h in base.css).
+ *
+ * @param string[] $classes Classi.
+ * @return string[]
+ */
+function perladetersivi_barra_body_class( $classes ) {
+	if ( perladetersivi_has_spedizione() ) {
+		$classes[] = 'has-barra';
+	}
+	return $classes;
+}
+add_filter( 'body_class', 'perladetersivi_barra_body_class' );
+
+/**
+ * Numero di prodotti nel carrello (0 senza WooCommerce).
+ *
+ * @return int
+ */
+function perladetersivi_cart_count() {
+	return function_exists( 'WC' ) && WC()->cart ? (int) WC()->cart->get_cart_contents_count() : 0;
+}
+
+/**
+ * Etichetta accessibile dell'icona carrello.
+ *
+ * @param int $count Prodotti.
+ * @return string
+ */
+function perladetersivi_cart_label( $count ) {
+	/* translators: %d: numero di prodotti nel carrello */
+	return sprintf( _n( 'Carrello, %d prodotto', 'Carrello, %d prodotti', $count, 'perladetersivi' ), $count );
+}
+
+/**
+ * Conteggio dell'icona carrello (frammento WooCommerce `span[data-cart-count]`).
+ */
+function perladetersivi_cart_count_badge() {
+	$count = perladetersivi_cart_count();
+	?>
+	<span class="contents" data-cart-count>
+		<span class="sr-only"><?php echo esc_html( perladetersivi_cart_label( $count ) ); ?></span>
+		<span class="tabular absolute top-1 right-1 grid min-w-5 place-items-center rounded-full bg-perla-red px-1 text-[0.7rem] leading-5 font-bold text-white" aria-hidden="true" data-cart-badge><?php echo (int) $count; ?></span>
+	</span>
+	<?php
+}
+
+/**
+ * Numero tra parentesi nel titolo del pannello carrello (frammento `span[data-cart-n]`).
+ */
+function perladetersivi_cart_n() {
+	$count = perladetersivi_cart_count();
+	echo '<span class="cart-n" data-cart-n>' . ( $count ? '(' . (int) $count . ')' : '' ) . '</span>';
+}
+
+/**
+ * Categorie del mockup: etichetta a pillola e 3 pack per la card in home.
+ * Valgono come fallback per le categorie WooCommerce con lo stesso slug.
+ *
+ * @return array slug => array( 'nome', 'etichetta', 'packs' ).
+ */
+function perladetersivi_categorie_default() {
+	return array(
+		'lavatrice'         => array(
+			'nome'      => __( 'Lavatrice', 'perladetersivi' ),
+			'etichetta' => __( '<b>Lavatrice</b>', 'perladetersivi' ),
+			'packs'     => array( 'lavatrice-deofresh.webp', 'lavatrice-fior-di-loto.webp', 'lavatrice-tropical.webp' ),
+			'intro'     => __( 'Detersivi igienizzanti per la lavatrice, attivi già a freddo, in tante profumazioni: dal Classico al Marsiglia, fino ai formati convenienza da 60 lavaggi.', 'perladetersivi' ),
+			'colore'    => 'var(--color-lav)',
+			'tinta'     => 'var(--color-lav-tint)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sui detersivi lavatrice', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Il detersivo Perla funziona anche a freddo?', 'perladetersivi' ),
+					2 => __( 'Quanto detersivo devo usare per ogni lavaggio?', 'perladetersivi' ),
+					3 => __( 'Qual è la differenza tra le profumazioni?', 'perladetersivi' ),
+				),
+			),
+		),
+		'ammorbidenti'      => array(
+			'nome'      => __( 'Ammorbidenti', 'perladetersivi' ),
+			'etichetta' => __( '<b>Ammorbidenti</b>', 'perladetersivi' ),
+			'packs'     => array( 'amm-bianco-latte.webp', 'amm-magico-fior-di-loto.webp', 'amm-bosco-incantato.webp' ),
+			'intro'     => __( 'Morbidezza avvolgente e profumo intenso, dalle fragranze di sempre alle edizioni limitate come Incanto Stellato.', 'perladetersivi' ),
+			'colore'    => 'var(--color-amm)',
+			'tinta'     => 'var(--color-amm-tint)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sugli ammorbidenti', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Quanto ammorbidente devo usare?', 'perladetersivi' ),
+					2 => __( 'Qual è la differenza tra le fragranze?', 'perladetersivi' ),
+					3 => __( 'Le edizioni limitate restano disponibili?', 'perladetersivi' ),
+				),
+			),
+		),
+		'lady-perla-bucato' => array(
+			'nome'      => __( 'Lady Perla Bucato', 'perladetersivi' ),
+			'etichetta' => __( '<b>Lady Perla</b> Bucato', 'perladetersivi' ),
+			'packs'     => array( 'lady-perla-blu-oceano.webp', 'lady-perla-lavatrice.webp', 'lady-perla-polvere-di-stelle.webp' ),
+			'intro'     => __( 'La linea Lady Perla per il bucato: il profumo con la scia e una morbidezza avvolgente.', 'perladetersivi' ),
+			'colore'    => 'var(--color-navy-800)',
+			'tinta'     => 'var(--color-navy-100)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti su Lady Perla', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Che differenza c’è tra Lady Perla e gli ammorbidenti Perla?', 'perladetersivi' ),
+					2 => __( 'Quanto prodotto devo usare?', 'perladetersivi' ),
+					3 => __( 'Qual è la differenza tra le fragranze?', 'perladetersivi' ),
+				),
+			),
+		),
+		'candeggine'        => array(
+			'nome'      => __( 'Candeggine', 'perladetersivi' ),
+			'etichetta' => __( '<b>Candeggine</b>', 'perladetersivi' ),
+			'packs'     => array( 'super-candeggina.webp', 'candeggina-delicata.webp', 'candeggina-gel.webp' ),
+			'intro'     => __( 'Candeggine e additivi per bucato e casa: igienizzano, smacchiano e sbiancano, anche in gel e in spray.', 'perladetersivi' ),
+			'colore'    => '#137A62',
+			'tinta'     => 'var(--color-cand-tint)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sulle candeggine', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Posso usare la candeggina sui capi colorati?', 'perladetersivi' ),
+					2 => __( 'Che differenza c’è tra candeggina e additivo igienizzante?', 'perladetersivi' ),
+					3 => __( 'Come si usa la candeggina in gel?', 'perladetersivi' ),
+				),
+			),
+		),
+		'pavimenti'         => array(
+			'nome'      => __( 'Pavimenti', 'perladetersivi' ),
+			'etichetta' => __( '<b>Pavimenti</b>', 'perladetersivi' ),
+			'packs'     => array( 'pavimenti-lavanda.webp', 'pavimenti-agrumi.webp', 'pavimenti-tramonto.webp' ),
+			'intro'     => __( 'Detergenti per pavimenti con alcol, per un pulito brillante senza risciacquo, in tante profumazioni e nei formati grandi.', 'perladetersivi' ),
+			'colore'    => '#0B7A8C',
+			'tinta'     => '#DDF2F5',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sui detergenti pavimenti', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Bisogna risciacquare dopo il lavaggio?', 'perladetersivi' ),
+					2 => __( 'Su quali pavimenti posso usarli?', 'perladetersivi' ),
+					3 => __( 'Quanto prodotto devo usare?', 'perladetersivi' ),
+				),
+			),
+		),
+		'spray-multiuso'    => array(
+			'nome'      => __( 'Spray multiuso', 'perladetersivi' ),
+			'etichetta' => __( 'Spray <b>multiuso</b>', 'perladetersivi' ),
+			'packs'     => array( 'spray-detergente-multiuso.webp', 'spray-sgrassatore-marsiglia.webp', 'spray-vetri.webp' ),
+			'intro'     => __( 'Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e igienizzano.', 'perladetersivi' ),
+			'colore'    => 'var(--color-det)',
+			'tinta'     => 'var(--color-det-tint)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sugli spray', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Su quali superfici posso usare gli spray?', 'perladetersivi' ),
+					2 => __( 'Gli spray funzionano anche capovolti?', 'perladetersivi' ),
+					3 => __( 'Come si usa l’anticalcare?', 'perladetersivi' ),
+				),
+			),
+		),
+		'cura-della-casa'   => array(
+			'nome'      => __( 'Cura della casa', 'perladetersivi' ),
+			'etichetta' => __( 'Cura della <b>casa</b>', 'perladetersivi' ),
+			'packs'     => array( 'wc-gel.webp', 'piatti-limone.webp', 'anticalcare.webp' ),
+			'intro'     => __( 'Piatti, bagno, scarichi e ferro da stiro: i prodotti Perla per la cura di tutta la casa.', 'perladetersivi' ),
+			'colore'    => '#8A6A00',
+			'tinta'     => 'var(--color-casa-tint)',
+			'faq'       => array(
+				'titolo'   => __( 'Domande frequenti sulla cura della casa', 'perladetersivi' ),
+				'domande'  => array(
+					1 => __( 'Come si usa il disgorgante gel?', 'perladetersivi' ),
+					2 => __( 'Posso usare l’acqua demineralizzata nel ferro da stiro?', 'perladetersivi' ),
+					3 => __( 'Ogni quanto devo usare l’anticalcare?', 'perladetersivi' ),
+				),
+			),
+		),
+	);
+}
+
+/**
+ * Card delle categorie in home: categorie WooCommerce (con i campi ACF della
+ * categoria) o, senza categorie, quelle del mockup.
+ *
+ * @return array Voci: array( 'url', 'etichetta', 'packs' => array( array( 'src', 'field' ) ) ).
+ */
+function perladetersivi_categorie_home() {
+	$defaults = perladetersivi_categorie_default();
+	$cards    = array();
+
+	if ( taxonomy_exists( 'product_cat' ) ) {
+		$terms = get_terms(
+			array(
+				'taxonomy'   => 'product_cat',
+				'hide_empty' => false,
+				'parent'     => 0,
+				'exclude'    => array( (int) get_option( 'default_product_cat' ) ),
+			)
+		);
+
+		foreach ( is_wp_error( $terms ) ? array() : $terms as $term ) {
+			if ( 'kit' === $term->slug ) {
+				continue;
+			}
+			$default = $defaults[ $term->slug ] ?? array(
+				'etichetta' => '<b>' . esc_html( $term->name ) . '</b>',
+				'packs'     => array( '', '', '' ),
+			);
+			$post_id = 'product_cat_' . $term->term_id;
+			$packs   = array();
+
+			foreach ( $default['packs'] as $n => $file ) {
+				$value = perladetersivi_field( 'cat_pack_' . ( $n + 1 ), '', $post_id );
+				$packs[] = array(
+					'src' => $file,
+					'url' => $value,
+				);
+			}
+
+			$cards[] = array(
+				'url'       => get_term_link( $term ),
+				'etichetta' => perladetersivi_field( 'cat_etichetta', $default['etichetta'], $post_id ),
+				'packs'     => $packs,
+			);
+		}
+	}
+
+	if ( ! $cards ) {
+		foreach ( $defaults as $slug => $default ) {
+			$cards[] = array(
+				'url'       => perladetersivi_url( '/negozio/' . $slug . '/' ),
+				'etichetta' => $default['etichetta'],
+				'packs'     => array_map(
+					static function ( $file ) {
+						return array( 'src' => $file );
+					},
+					$default['packs']
+				),
+			);
+		}
+	}
+
+	return $cards;
+}
+
+/**
+ * Slug della pagina nella lingua principale (con WPML lo slug tradotto cambia).
+ *
+ * @param int|WP_Post|null $post Pagina (default: quella corrente).
+ * @return string
+ */
+function perladetersivi_slug_originale( $post = null ) {
+	$post = get_post( $post );
+	if ( ! $post ) {
+		return '';
+	}
+	$default = apply_filters( 'wpml_default_language', null );
+	if ( $default ) {
+		$id   = apply_filters( 'wpml_object_id', $post->ID, $post->post_type, true, $default );
+		$post = get_post( $id ) ? get_post( $id ) : $post;
+	}
+	return $post->post_name;
+}
+
+/**
+ * La pagina corrente è quella con questo slug nella lingua principale?
+ *
+ * @param string $slug Slug della lingua principale.
+ * @return bool
+ */
+function perladetersivi_is_pagina( $slug ) {
+	return is_page() && perladetersivi_slug_originale( get_queried_object_id() ) === $slug;
+}
+
+/**
+ * Dati dell'azienda per i testi legali (dalle impostazioni globali del footer).
+ *
+ * @return array nome, indirizzo (una riga), piva, email, telefono, sito.
+ */
+function perladetersivi_azienda() {
+	$indirizzo = wp_strip_all_tags( str_replace( array( '<br />', '<br>', "\n" ), ', ', perladetersivi_globale( 'globale_footer_indirizzo' ) ) );
+
+	return array(
+		'nome'      => perladetersivi_globale( 'globale_footer_azienda' ),
+		'indirizzo' => trim( preg_replace( '/(,\s*)+/', ', ', $indirizzo ), ', ' ),
+		'piva'      => trim( preg_replace( '/^\s*P\.?\s*IVA\s*/i', '', perladetersivi_globale( 'globale_footer_piva' ) ) ),
+		'email'     => perladetersivi_globale( 'globale_footer_email' ),
+		'telefono'  => trim( preg_replace( '/^\s*Tel\.?\s*/i', '', perladetersivi_globale( 'globale_footer_telefono' ) ) ),
+		'sito'      => wp_parse_url( home_url(), PHP_URL_HOST ),
+	);
+}
+
+/**
+ * Pagine di testo (legali): slug => testo di partenza in template-parts/testi/{slug}.php,
+ * data di quel testo, modulo.
+ * Il template è page-testo.php (namespace Barba `testo`).
+ *
+ * @return array
+ */
+function perladetersivi_pagine_testo() {
+	$pagine = array(
+		'informativa-privacy'            => array(),
+		'cookie-policy'                  => array(),
+		'condizioni-di-vendita'          => array(),
+		'recesso'                        => array( 'modulo' => 'recesso' ),
+		'dichiarazione-di-accessibilita' => array(),
+	);
+	foreach ( $pagine as $slug => $pagina ) {
+		$pagine[ $slug ] += array(
+			'testo'      => $slug,
+			'aggiornato' => '2026-12-15',
+		);
+	}
+	return $pagine;
+}
+
+/**
+ * Le pagine di testo usano page-testo.php (prima di page.php).
+ *
+ * @param string[] $templates Gerarchia dei template della pagina.
+ * @return string[]
+ */
+function perladetersivi_page_testo_template( $templates ) {
+	$page = get_queried_object();
+	if ( $page instanceof WP_Post && isset( perladetersivi_pagine_testo()[ perladetersivi_slug_originale( $page ) ] ) ) {
+		array_splice( $templates, -1, 0, array( 'page-testo.php' ) );
+	}
+	return $templates;
+}
+add_filter( 'page_template_hierarchy', 'perladetersivi_page_testo_template' );
+
+/**
+ * Abbonamento visibile (Impostazioni globali > Negozio).
+ *
+ * @return bool
+ */
+function perladetersivi_abbonamento_attivo() {
+	return 'si' === perladetersivi_globale( 'globale_abbonamento_attivo' );
+}
+
+/**
+ * Schede ingredienti (PDF in assets/schede/): categoria => voci array( nome, file, codice del prodotto ).
+ *
+ * @return array
+ */
+function perladetersivi_schede() {
+	return array(
+		__( 'Ammorbidenti', 'perladetersivi' )    => array(
+			array( __( 'Lady Perla Ammorbidente Blu Oceano', 'perladetersivi' ), 'scheda-lady-perla-blu-oceano.pdf', '501120' ),
+			array( __( 'Lady Perla Ammorbidente Fresco Polare', 'perladetersivi' ), 'scheda-lady-perla-fresco-polare.pdf', '501113' ),
+			array( __( 'Lady Perla Ammorbidente Polvere di Stelle', 'perladetersivi' ), 'scheda-lady-perla-polvere-di-stelle.pdf', '501106' ),
+			array( __( 'Perla Ammorbidente Bianco Latte', 'perladetersivi' ), 'scheda-ammorbidente-bianco-latte.pdf', '800049' ),
+			array( __( 'Perla Ammorbidente Bosco Incantato', 'perladetersivi' ), 'scheda-ammorbidente-bosco-incantato.pdf', '800018' ),
+			array( __( 'Perla Ammorbidente Magico Fior di Loto', 'perladetersivi' ), 'scheda-ammorbidente-magico-fior-di-loto.pdf', '800025' ),
+		),
+		__( 'Candeggine', 'perladetersivi' )      => array(
+			array( __( 'Candeggina Delicata Alpina', 'perladetersivi' ), 'scheda-candeggina-delicata-alpina.pdf', '001415' ),
+			array( __( 'Candeggina Delicata', 'perladetersivi' ), 'scheda-candeggina-delicata.pdf', '001446' ),
+			array( __( 'Candeggina Gel', 'perladetersivi' ), 'scheda-candeggina-gel.pdf', '001989' ),
+		),
+		__( 'Lavatrice', 'perladetersivi' )       => array(
+			array( __( 'Lavatrice More e Muschio – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-muschio-bianco-more.pdf', '007172' ),
+			array( __( 'Lavatrice Multicolor – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-multicolor.pdf', '007202' ),
+			array( __( 'Lavatrice Nero Vivo – 33 dosi', 'perladetersivi' ), 'scheda-lavatrice-nero-vivo.pdf', '007196' ),
+			array( __( 'Lavatrice Sapone Gel', 'perladetersivi' ), 'scheda-lavatrice-sapone-gel.pdf', '008520' ),
+		),
+		__( 'Altri prodotti', 'perladetersivi' ) => array(
+			array( __( 'Ammoniaca Professionale', 'perladetersivi' ), 'scheda-ammoniaca.pdf', '007073' ),
+			array( __( 'Additivo Igienizzante Bucato', 'perladetersivi' ), 'scheda-additivo-igienizzante.pdf', '001606' ),
+		),
+	);
+}
+
+/**
+ * URL di una scheda ingredienti.
+ *
+ * @param string $file File in assets/schede/.
+ * @return string
+ */
+function perladetersivi_scheda_url( $file ) {
+	return get_template_directory_uri() . '/assets/schede/' . rawurlencode( $file );
+}
+
+/**
+ * Scheda ingredienti di un prodotto: campo prod_scheda o PDF del tema con lo stesso codice articolo.
+ *
+ * @param WC_Product $product Prodotto.
+ * @return string URL o ''.
+ */
+function perladetersivi_scheda_prodotto( $product ) {
+	$campo = (string) perladetersivi_field( 'prod_scheda', '', $product->get_id() );
+	if ( '' !== $campo ) {
+		return $campo;
+	}
+	$sku = $product->get_sku();
+	if ( '' === $sku ) {
+		return '';
+	}
+	foreach ( perladetersivi_schede() as $voci ) {
+		foreach ( $voci as $voce ) {
+			if ( $voce[2] === $sku ) {
+				return perladetersivi_scheda_url( $voce[1] );
+			}
+		}
+	}
+	return '';
+}

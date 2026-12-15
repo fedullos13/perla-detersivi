@@ -10,8 +10,8 @@
 get_header();
 ?>
 
-	<section id="primary">
-		<main id="main">
+	<section id="primary" class="wrap pt-32 pb-24" data-barba="container" data-barba-namespace="default">
+		<div id="main">
 
 			<?php
 			/* Start the Loop */
@@ -43,7 +43,7 @@ get_header();
 			endwhile;
 			?>
 
-		</main><!-- #main -->
+		</div><!-- #main -->
 	</section><!-- #primary -->
 
 <?php

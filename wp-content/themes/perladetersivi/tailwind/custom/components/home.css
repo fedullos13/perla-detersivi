@@ -1,0 +1,269 @@
+/**
+ * Componenti della homepage (dal mockup).
+ */
+
+/* Hero: controlli dello slider */
+.hero-chevron {
+	@apply pointer-events-auto z-20 grid size-12 place-items-center rounded-full bg-white text-navy-800 shadow-[0_10px_30px_-12px_rgba(13,22,64,.45)] ring-1 ring-navy-800/10 transition-[transform,background-color,color] duration-300 hover:bg-navy-800 hover:text-white active:scale-95;
+}
+
+.hero-dot {
+	@apply pointer-events-auto h-2.5 w-2.5 rounded-full bg-navy-800/25 transition-[width,background-color] duration-300 hover:bg-navy-800/50;
+}
+
+.hero-dot.is-active {
+	@apply w-7 bg-navy-800;
+}
+
+/* mobile e tablet: due chevron tondi in basso a destra, a cavallo del bordo della foto */
+.hero-ctrl {
+	pointer-events: auto;
+	display: flex;
+	gap: 0.5rem;
+	transform: translateY(50%);
+}
+
+@media (max-width: 1023.98px) {
+	.hero-chevron-sm {
+		width: 2.5rem;
+		height: 2.5rem;
+	}
+
+	.hero-chevron-sm svg {
+		width: 1.15rem;
+		height: 1.15rem;
+	}
+}
+
+@media (min-width: 1024px) {
+	.hero-ctrl {
+		display: contents;
+	}
+}
+
+/* Freccia "scorri" in fondo alla prima schermata (solo mobile) */
+.scroll-cue {
+	display: none;
+}
+
+@media (max-width: 639.98px) {
+	.scroll-cue {
+		margin: auto auto 0;
+		padding: 0.25rem 1rem 1rem;
+		color: var(--color-navy-800);
+		display: grid;
+		place-items: center;
+	}
+}
+
+.scroll-cue svg {
+	animation: cue 1.8s ease-in-out infinite;
+}
+
+@keyframes cue {
+	0%,
+	100% {
+		transform: translateY(0);
+		opacity: 0.55;
+	}
+	50% {
+		transform: translateY(6px);
+		opacity: 1;
+	}
+}
+
+/* Categorie: card bianca con bolle, etichetta a pillola, pack allineati */
+.cat-card {
+	@apply relative flex h-full flex-col items-center overflow-hidden rounded-[2rem] bg-white px-6 pt-7 pb-6 text-center ring-1 ring-navy-800/[0.06] transition-transform duration-500 ease-(--ease-out-expo) hover:-translate-y-1.5;
+}
+
+.cat-pill {
+	@apply relative z-10 inline-block rounded-full bg-perla-red px-5 py-2 text-[0.8rem] leading-none font-medium tracking-[0.06em] text-white uppercase shadow-[0_8px_18px_-10px_rgba(235,92,156,.8)];
+}
+
+.cat-pill b {
+	font-weight: 800;
+}
+
+.cat-packs {
+	@apply relative z-10 mt-6 flex h-56 w-full items-end justify-center sm:h-60;
+}
+
+.cat-pack {
+	@apply max-w-[35%] shrink-0 object-contain transition-transform duration-500 ease-(--ease-out-expo) group-hover:-translate-y-1.5;
+}
+
+/* tre pack come nel catalogo: il centrale più grande e davanti, i laterali accostati dietro */
+.cat-packs .cat-pack:nth-child(2) {
+	transition-delay: 40ms;
+	position: relative;
+	z-index: 1;
+	max-width: 42%;
+}
+
+.cat-packs .cat-pack:first-child:not(:only-child) {
+	margin-right: -4%;
+}
+
+.cat-packs .cat-pack:last-child:not(:only-child) {
+	margin-left: -4%;
+}
+
+.cat-packs .cat-pack:nth-child(3) {
+	transition-delay: 80ms;
+}
+
+.cat-card-all {
+	@apply justify-between text-white ring-0;
+	background: radial-gradient(120% 90% at 30% 20%, var(--color-royal-500), var(--color-royal-700) 55%, var(--color-royal-900));
+}
+
+.cat-more {
+	@apply relative z-10 mt-6 inline-flex items-center gap-1.5 text-[0.95rem] font-semibold text-navy-800;
+}
+
+/* Collana categorie: scorrimento orizzontale su mobile */
+.necklace {
+	scrollbar-width: none;
+}
+
+.necklace::-webkit-scrollbar {
+	display: none;
+}
+
+[data-cat-prev],
+[data-cat-next] {
+	width: 2.5rem;
+	height: 2.5rem;
+}
+
+[data-cat-prev]:disabled,
+[data-cat-next]:disabled {
+	opacity: 0.35;
+	pointer-events: none;
+}
+
+/* Respira: titoli dei due box su una riga, la misura segue la larghezza del box */
+.respira-h {
+	@apply leading-tight font-semibold whitespace-nowrap;
+	font-size: min(1.25rem, calc((100vw - 5.75rem) / 15.8));
+}
+
+@media (min-width: 48rem) {
+	.respira-h {
+		font-size: clamp(1rem, calc((50vw - 7.25rem) / 15.8), 1.7rem);
+	}
+}
+
+/* Kit: 3 pack con i +, e le due modalità di acquisto */
+.kit-stage {
+	@apply relative aspect-[1/1.05] overflow-hidden rounded-[var(--radius-blob)] sm:aspect-[1/0.9] lg:aspect-[1/1.02];
+}
+
+.kit-packs {
+	@apply absolute inset-x-[4%] top-[24%] bottom-[10%] flex items-end justify-center;
+}
+
+.kit-pack {
+	@apply w-auto max-w-[34%] object-contain;
+}
+
+.kit-plus {
+	@apply z-10 mx-[-0.6rem] mb-[18%] grid size-9 shrink-0 place-items-center rounded-full bg-white text-2xl leading-none font-bold text-perla-red sm:size-11 sm:text-3xl;
+}
+
+.kit-items {
+	@apply mt-7 grid grid-cols-3 gap-3;
+}
+
+.kit-items li {
+	@apply flex flex-col items-center gap-2 rounded-2xl bg-white px-2 pt-4 pb-3 text-center text-[0.8rem] leading-snug font-semibold text-navy-800 ring-1 ring-navy-800/[0.06] sm:text-[0.85rem];
+}
+
+.kit-items img {
+	@apply h-20 w-auto object-contain;
+}
+
+/* Sezione Perla: valori ai lati */
+.perla-val-title {
+	@apply text-[0.8rem] font-semibold tracking-[0.14em] text-navy-800 uppercase;
+}
+
+.perla-val-text {
+	@apply mx-auto mt-2.5 max-w-[22rem] text-[0.94rem] leading-[1.6] text-ink-soft lg:mx-0 lg:inline-block;
+}
+
+.perla-floor {
+	position: absolute;
+	left: 18%;
+	right: 18%;
+	bottom: 0;
+	height: 9%;
+	border-radius: 50%;
+	background: radial-gradient(closest-side, rgba(27, 44, 107, 0.12), transparent);
+}
+
+.kit-track {
+	@apply -mx-5 mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 sm:-mx-8 sm:px-8 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0;
+	scrollbar-width: thin;
+}
+
+.kit-track > li {
+	@apply w-[84%] max-w-[24rem] shrink-0 snap-start sm:w-[46%] lg:w-auto lg:max-w-none;
+}
+
+.kit-card {
+	@apply flex flex-col overflow-hidden rounded-[2rem] bg-white ring-1 ring-navy-800/[0.06];
+}
+
+.kit-card-media {
+	@apply relative block aspect-[4/3] overflow-hidden;
+}
+
+.kit-card-img {
+	@apply absolute inset-0 m-auto h-[84%] w-auto max-w-[90%] object-contain transition-transform duration-700 ease-(--ease-out-expo) group-hover:-translate-y-2;
+}
+
+.kit-card-media > div.kit-card-img {
+	@apply size-full max-w-none;
+}
+
+.kit-card-body {
+	@apply flex flex-1 flex-col p-6 sm:p-7;
+}
+
+.kit-card-title {
+	@apply font-display text-2xl leading-tight font-bold text-navy-800;
+}
+
+.kit-card-title a:hover {
+	@apply text-perla-red;
+}
+
+.kit-card-list {
+	@apply mt-4 grid gap-1.5 text-[0.95rem] leading-snug text-ink-soft;
+}
+
+.kit-card-meta {
+	@apply mt-4 text-sm font-semibold text-ink-soft;
+}
+
+.kit-card-foot {
+	@apply mt-auto flex flex-wrap items-center justify-between gap-4 pt-6;
+}
+
+.kit-card-price {
+	@apply font-display text-3xl font-semibold text-navy-800;
+}
+
+.storia-timeline {
+	@apply relative ml-4 border-l-2 border-dashed border-navy-800/20 pl-10 sm:ml-8 lg:ml-0 lg:grid lg:grid-cols-4 lg:gap-8 lg:border-t-2 lg:border-l-0 lg:pt-12 lg:pl-0;
+}
+
+.storia-tappa {
+	@apply relative pb-14 last:pb-0 lg:pb-0;
+}
+
+.storia-perla {
+	@apply absolute top-1 -left-[3.05rem] size-8 lg:-top-[4.05rem] lg:left-0;
+}

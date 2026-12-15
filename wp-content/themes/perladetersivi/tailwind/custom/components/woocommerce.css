@@ -1,0 +1,444 @@
+/**
+ * WooCommerce: il CSS del plugin è disattivato, qui c'è tutto quello che serve
+ * (negozio fuori da Barba, avvisi, carrello, pagamento, account) con i token del mockup.
+ */
+
+/* Pagine del negozio: si caricano per intero, entrano in dissolvenza */
+@keyframes pt-in {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+.is-negozio #content,
+.is-negozio #page > footer {
+	animation: pt-in 0.8s ease backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.is-negozio #content,
+	.is-negozio #page > footer {
+		animation: none;
+	}
+}
+
+.screen-reader-text {
+	@apply sr-only;
+}
+
+/* Avvisi */
+.woocommerce-notices-wrapper:empty {
+	display: none;
+}
+
+.woocommerce-message,
+.woocommerce-info,
+.woocommerce-error {
+	@apply my-6 flex list-none flex-wrap items-center justify-between gap-4 rounded-2xl bg-white px-5 py-4 text-[0.95rem] font-medium text-ink ring-1 ring-navy-800/10;
+}
+
+.woocommerce-message {
+	@apply ring-cand/40;
+}
+
+.woocommerce-error {
+	@apply flex-col items-start gap-1 ring-perla-red/50;
+}
+
+.woocommerce-message a,
+.woocommerce-info a,
+.woocommerce-error a {
+	@apply font-semibold text-navy-800 underline underline-offset-3 hover:text-perla-red;
+}
+
+.woocommerce-message .button,
+.woocommerce-info .button {
+	@apply order-2 no-underline;
+}
+
+/* Bottoni di WooCommerce come .btn del mockup */
+.perladetersivi-woo .button,
+.woocommerce-message .button,
+.woocommerce-info .button,
+.perladetersivi-woo button[type="submit"]:not(.btn) {
+	@apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-full bg-navy-800 px-6 py-3.5 leading-none font-semibold text-white no-underline transition-[background-color,transform] duration-300 hover:bg-navy-900 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-45;
+}
+
+.perladetersivi-woo .button.alt,
+.perladetersivi-woo .checkout-button,
+.perladetersivi-woo #place_order {
+	@apply bg-perla-red shadow-[0_10px_24px_-10px_rgba(235,92,156,.7)] hover:bg-perla-red-dark;
+}
+
+/* Moduli */
+.perladetersivi-woo .form-row {
+	@apply mb-4 flex flex-col gap-1.5;
+}
+
+.perladetersivi-woo .form-row label {
+	@apply text-sm font-semibold text-ink;
+}
+
+.perladetersivi-woo .form-row label.checkbox,
+.perladetersivi-woo .woocommerce-form__label-for-checkbox {
+	@apply flex items-start gap-3 font-medium;
+}
+
+.perladetersivi-woo .required {
+	@apply text-perla-red-dark no-underline;
+}
+
+.perladetersivi-woo .optional {
+	@apply font-normal text-ink-soft;
+}
+
+.perladetersivi-woo input.input-text,
+.perladetersivi-woo textarea,
+.perladetersivi-woo select {
+	@apply w-full rounded-2xl border border-navy-800/15 bg-white px-4 py-3 text-ink transition-[border-color,box-shadow] focus:border-navy-800 focus:outline-none;
+}
+
+.perladetersivi-woo input[type="checkbox"],
+.perladetersivi-woo input[type="radio"] {
+	@apply mt-0.5 size-4 shrink-0 accent-navy-800;
+}
+
+.perladetersivi-woo .form-row.woocommerce-invalid input.input-text {
+	@apply border-perla-red-dark;
+}
+
+.perladetersivi-woo fieldset {
+	@apply mt-4;
+}
+
+.perladetersivi-woo legend {
+	@apply mb-2 font-semibold;
+}
+
+/* Tendine paese / provincia: select2.css di WooCommerce resta (posizione della tendina), qui bordi e colori */
+.perladetersivi-woo .select2-container--default .select2-selection--single {
+	@apply flex h-auto items-center rounded-2xl border border-navy-800/15 bg-white px-4 py-3;
+}
+
+.perladetersivi-woo .select2-container--default.select2-container--focus .select2-selection--single,
+.perladetersivi-woo .select2-container--default.select2-container--open .select2-selection--single {
+	@apply border-navy-800;
+}
+
+.perladetersivi-woo .select2-container--default .select2-selection--single .select2-selection__rendered {
+	@apply flex-1 truncate p-0 leading-normal text-ink;
+}
+
+.perladetersivi-woo .select2-container--default .select2-selection--single .select2-selection__arrow {
+	@apply static size-4 shrink-0;
+	background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B2C6B' stroke-width='2'><path d='m6 9 6 6 6-6'/></svg>") center / contain no-repeat;
+}
+
+.perladetersivi-woo .select2-container--default .select2-selection--single .select2-selection__arrow b {
+	display: none;
+}
+
+.select2-container--default .select2-dropdown {
+	@apply overflow-hidden rounded-2xl border-navy-800/15;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+	@apply rounded-xl border-navy-800/15 px-3 py-2;
+}
+
+.select2-container--default .select2-results__option {
+	@apply px-4 py-2;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected],
+.select2-container--default .select2-results__option--highlighted[data-selected] {
+	@apply bg-navy-800 text-white;
+}
+
+/* Tabelle (carrello, riepilogo, ordini) */
+.perladetersivi-woo table.shop_table {
+	@apply w-full border-collapse overflow-hidden rounded-[2rem] bg-white text-left ring-1 ring-navy-800/[0.06];
+}
+
+.perladetersivi-woo table.shop_table th,
+.perladetersivi-woo table.shop_table td {
+	@apply border-b border-navy-800/[0.07] px-4 py-4 align-middle sm:px-6;
+}
+
+.perladetersivi-woo table.shop_table thead th {
+	@apply text-sm font-semibold tracking-[0.06em] text-ink-soft uppercase;
+}
+
+.perladetersivi-woo table.shop_table tr:last-child > * {
+	@apply border-b-0;
+}
+
+.perladetersivi-woo .product-name a {
+	@apply font-semibold text-navy-800 hover:text-perla-red;
+}
+
+.perladetersivi-woo .product-thumbnail img {
+	@apply h-20 w-auto max-w-20 object-contain;
+}
+
+.perladetersivi-woo a.remove {
+	@apply grid size-8 place-items-center rounded-full text-xl leading-none text-ink-soft no-underline hover:bg-pearl hover:text-perla-red-dark;
+}
+
+.perladetersivi-woo .quantity .qty {
+	@apply w-20 rounded-full border border-navy-800/15 px-3 py-2 text-center font-semibold;
+}
+
+.perladetersivi-woo .actions .coupon {
+	@apply mb-3 flex flex-wrap items-center gap-3 sm:float-left sm:mb-0;
+}
+
+.perladetersivi-woo .actions .coupon .input-text {
+	@apply w-48;
+}
+
+.perladetersivi-woo td.actions {
+	@apply text-right;
+}
+
+/* il carrello si aggiorna da solo: il bottone serve solo senza JS */
+.perladetersivi-woo button[name="update_cart"] {
+	@apply ml-auto;
+}
+
+@media (max-width: 767.98px) {
+	.perladetersivi-woo table.shop_table_responsive thead {
+		display: none;
+	}
+
+	.perladetersivi-woo table.shop_table_responsive tr {
+		@apply block border-b border-navy-800/[0.07];
+	}
+
+	.perladetersivi-woo table.shop_table_responsive td {
+		@apply flex items-center justify-between gap-4 border-0 py-2 text-right;
+	}
+
+	.perladetersivi-woo table.shop_table_responsive td::before {
+		content: attr(data-title);
+		@apply text-sm font-semibold text-ink-soft;
+	}
+
+	.perladetersivi-woo table.shop_table_responsive td.product-remove::before,
+	.perladetersivi-woo table.shop_table_responsive td.product-thumbnail::before,
+	.perladetersivi-woo table.shop_table_responsive td.actions::before {
+		content: none;
+	}
+
+	.perladetersivi-woo td.product-thumbnail {
+		@apply justify-center;
+	}
+
+	.perladetersivi-woo td.actions {
+		@apply block;
+	}
+}
+
+/* Totali del carrello */
+.perladetersivi-woo .cart-collaterals {
+	@apply mt-10 flex justify-end;
+}
+
+.perladetersivi-woo .cart_totals {
+	@apply w-full max-w-[28rem];
+}
+
+.perladetersivi-woo .cart_totals h2,
+.perladetersivi-woo #order_review_heading,
+.perladetersivi-woo .woocommerce-billing-fields h3,
+.perladetersivi-woo .woocommerce-shipping-fields h3,
+.perladetersivi-woo .woocommerce-additional-fields h3,
+.perladetersivi-woo .woocommerce-order-details__title,
+.perladetersivi-woo .woocommerce-column__title,
+.perladetersivi-woo .woocommerce-MyAccount-content h2,
+.perladetersivi-woo .u-column1 h2,
+.perladetersivi-woo .u-column2 h2 {
+	@apply mb-4 font-display text-2xl font-semibold text-navy-800;
+}
+
+.perladetersivi-woo .cart_totals .order-total,
+.perladetersivi-woo .shop_table .order-total {
+	@apply text-lg font-semibold text-navy-800;
+}
+
+.perladetersivi-woo .wc-proceed-to-checkout {
+	@apply mt-5;
+}
+
+.perladetersivi-woo .wc-proceed-to-checkout .checkout-button {
+	@apply w-full;
+}
+
+.perladetersivi-woo .checkout-button[aria-disabled="true"] {
+	@apply pointer-events-none opacity-45;
+}
+
+.perladetersivi-woo ul#shipping_method {
+	@apply m-0 list-none space-y-1 p-0;
+}
+
+.perladetersivi-woo .cart-empty.woocommerce-info {
+	@apply justify-center text-center;
+}
+
+.perladetersivi-woo .return-to-shop {
+	@apply mt-6 text-center;
+}
+
+/* Pagamento in due colonne (aperte e chiuse dagli hook in inc/woocommerce.php) */
+.perladetersivi-woo .checkout-grid {
+	@apply grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16;
+}
+
+.perladetersivi-woo .checkout-col {
+	@apply min-w-0;
+}
+
+.perladetersivi-woo .checkout-review {
+	@apply rounded-[2rem] bg-white p-6 ring-1 ring-navy-800/[0.06] sm:p-8 lg:self-start;
+}
+
+.perladetersivi-woo .checkout-review table.shop_table {
+	@apply rounded-none ring-0;
+}
+
+.perladetersivi-woo .checkout-review table.shop_table th,
+.perladetersivi-woo .checkout-review table.shop_table td {
+	@apply px-0;
+}
+
+.perladetersivi-woo .col2-set .col-1,
+.perladetersivi-woo .col2-set .col-2 {
+	@apply mb-8;
+}
+
+.perladetersivi-woo #payment ul.payment_methods {
+	@apply mt-6 list-none space-y-3 p-0;
+}
+
+.perladetersivi-woo #payment li.wc_payment_method {
+	@apply rounded-2xl bg-pearl px-4 py-3;
+}
+
+.perladetersivi-woo #payment li.wc_payment_method > label {
+	@apply ml-2 font-semibold;
+}
+
+.perladetersivi-woo #payment .payment_box {
+	@apply mt-3 text-sm text-ink-soft;
+}
+
+.perladetersivi-woo #payment .place-order {
+	@apply mt-6 flex flex-col gap-4;
+}
+
+.perladetersivi-woo #place_order {
+	@apply w-full;
+}
+
+.perladetersivi-woo .woocommerce-privacy-policy-text,
+.perladetersivi-woo .woocommerce-terms-and-conditions-wrapper {
+	@apply text-sm text-ink-soft;
+}
+
+.perladetersivi-woo .woocommerce-privacy-policy-text a,
+.perladetersivi-woo .woocommerce-terms-and-conditions-wrapper a {
+	@apply underline hover:text-perla-red;
+}
+
+.perladetersivi-woo .woocommerce-form-coupon-toggle .woocommerce-info,
+.perladetersivi-woo .woocommerce-form-login-toggle .woocommerce-info {
+	@apply mt-0;
+}
+
+.perladetersivi-woo form.checkout_coupon,
+.perladetersivi-woo form.woocommerce-form-login {
+	@apply mb-8 rounded-[2rem] bg-white p-6 ring-1 ring-navy-800/[0.06];
+}
+
+/* Ordine ricevuto */
+.perladetersivi-woo ul.woocommerce-order-overview {
+	@apply my-8 grid list-none gap-4 rounded-[2rem] bg-white p-6 ring-1 ring-navy-800/[0.06] sm:grid-cols-2 lg:grid-cols-5;
+}
+
+.perladetersivi-woo ul.woocommerce-order-overview strong {
+	@apply mt-1 block text-navy-800;
+}
+
+.perladetersivi-woo .woocommerce-customer-details address {
+	@apply rounded-2xl bg-white p-5 not-italic ring-1 ring-navy-800/[0.06];
+}
+
+/* Account */
+.perladetersivi-woo .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+	@apply grid gap-8 lg:grid-cols-[15rem_minmax(0,1fr)] lg:items-start;
+}
+
+.perladetersivi-woo .woocommerce-MyAccount-navigation ul {
+	@apply m-0 flex list-none flex-wrap gap-2 p-0 lg:flex-col;
+}
+
+.perladetersivi-woo .woocommerce-MyAccount-navigation a {
+	@apply block rounded-full bg-white px-4 py-2.5 text-[0.95rem] font-semibold text-navy-800 ring-1 ring-navy-800/10 hover:bg-navy-100;
+}
+
+.perladetersivi-woo .woocommerce-MyAccount-navigation .is-active a {
+	@apply bg-navy-800 text-white ring-navy-800;
+}
+
+.perladetersivi-woo .woocommerce-MyAccount-content {
+	@apply min-w-0 rounded-[2rem] bg-white p-6 ring-1 ring-navy-800/[0.06] sm:p-8;
+}
+
+.perladetersivi-woo .woocommerce-MyAccount-content a:not(.button) {
+	@apply font-semibold text-navy-800 underline underline-offset-3 hover:text-perla-red;
+}
+
+.perladetersivi-woo .u-columns {
+	@apply grid gap-8 md:grid-cols-2;
+}
+
+.perladetersivi-woo .u-column1,
+.perladetersivi-woo .u-column2,
+.perladetersivi-woo > .woocommerce-form-login {
+	@apply rounded-[2rem] bg-white p-6 ring-1 ring-navy-800/[0.06] sm:p-8;
+}
+
+.perladetersivi-woo .lost_password a {
+	@apply text-sm text-ink-soft underline hover:text-perla-red;
+}
+
+/* Paginazione del negozio */
+.woocommerce-pagination ul.page-numbers {
+	@apply mt-12 flex list-none flex-wrap justify-center gap-2 p-0;
+}
+
+.woocommerce-pagination .page-numbers a,
+.woocommerce-pagination .page-numbers span {
+	@apply grid size-11 place-items-center rounded-full bg-white font-semibold text-navy-800 ring-1 ring-navy-800/10 hover:bg-navy-100;
+}
+
+.woocommerce-pagination .page-numbers .current {
+	@apply bg-navy-800 text-white ring-navy-800;
+}
+
+/* Disponibilità nella pagina prodotto */
+.stock {
+	@apply mt-3 text-sm font-semibold;
+}
+
+.stock.out-of-stock {
+	@apply text-perla-red-dark;
+}
+
+.stock.in-stock {
+	display: none;
+}

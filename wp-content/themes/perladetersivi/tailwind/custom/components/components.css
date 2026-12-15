@@ -1,69 +1,393 @@
 /**
- * Custom styles to immediately follow Tailwind’s `components` layer
- *
- * “Use the `components` layer for any more complicated classes you want to add
- *  to your project that you'd still like to be able to override with utility
- *  classes.”
- *
- *  — from https://tailwindcss.com/docs/adding-custom-styles#adding-component-classes
+ * Componenti generici (dal mockup). Vengono prima delle utility:
+ * uno stile che deve battere una utility va reso più specifico.
  */
 
-/**
- * Post title styles
- *
- * These will be applied to all headings with a `page-title` or `entry-title`
- * class on the frontend and to the post title in the block editor.
- *
- * The supplied styles are meant to match the default `h1` classes from
- * Tailwind Typography.
- */
+/* Contenitore */
+.wrap {
+	@apply mx-auto w-full max-w-[84rem] px-5 sm:px-8 lg:px-12;
+}
+
+/* Contenuti generici di WordPress (template di _tw) */
 .page-title,
 .entry-title {
-	@apply max-w-content mx-auto mb-6 text-3xl font-extrabold;
+	@apply mb-6 font-headline text-3xl font-semibold text-navy-800;
 }
 
-/**
- * Post meta and footer styles
- *
- * These will be applied to the post-specific elements to keep the post itself
- * at content width pending custom styling.
- */
-.entry-meta,
-.entry-footer,
-.post-navigation,
-#comments {
-	@apply max-w-content mx-auto mb-6;
-}
-
-/**
- * Layout styles for centered content areas
- *
- * If you are controlling the width of your content area with styles applied
- * to its container, you can delete the following styles whose selectors begin
- * with `.page-content >` and `.entry-content >`. For more details, please see
- * the following:
- *
- * https://make.wordpress.org/core/2021/06/29/on-layout-and-content-width-in-wordpress-5-8/
- */
 .page-content > *,
 .entry-content > * {
-	/* Content width from the `theme.json` file */
-	@apply max-w-content mx-auto;
+	@apply mx-auto max-w-3xl;
 }
 
-.entry-content > .alignwide {
-	/* Wide width from the `theme.json` file */
-	@apply max-w-wide;
+/* Bottoni */
+.btn {
+	@apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 leading-none font-semibold transition-[transform,background-color,box-shadow,color] duration-300 ease-(--ease-out-expo) select-none;
 }
 
-.entry-content > .alignfull {
-	@apply max-w-none;
+.btn:active {
+	transform: scale(0.97);
 }
 
-.entry-content > .alignleft {
-	@apply float-left mr-8;
+.btn-red {
+	@apply bg-perla-red text-white shadow-[0_10px_24px_-10px_rgba(235,92,156,.7)] hover:bg-perla-red-dark hover:shadow-[0_14px_30px_-10px_rgba(235,92,156,.8)];
 }
 
-.entry-content > .alignright {
-	@apply float-right ml-8;
+.btn-navy {
+	@apply bg-navy-800 text-white hover:bg-navy-900;
+}
+
+.btn-ghost-light {
+	@apply text-white ring-1 ring-white/40 hover:bg-white/10 hover:ring-white/70;
+}
+
+.btn-ghost {
+	@apply text-navy-800 ring-1 ring-navy-800/25 hover:bg-navy-800 hover:text-white;
+}
+
+.btn[disabled],
+.btn[aria-disabled="true"] {
+	@apply pointer-events-none opacity-45;
+}
+
+.cart-block {
+	@apply mb-3 rounded-2xl bg-perla-red/10 px-4 py-3 text-sm leading-snug font-semibold text-ink;
+}
+
+.cart-block a {
+	@apply text-navy-800 underline underline-offset-2;
+}
+
+.link-arrow {
+	@apply inline-flex items-center gap-1.5 font-semibold text-navy-800 underline decoration-navy-800/30 transition-colors hover:text-perla-red hover:decoration-perla-red;
+}
+
+/* CTA testuale con sottolineatura */
+.cta-underline {
+	@apply inline-flex items-center gap-1.5 font-semibold text-navy-800 transition-colors hover:text-perla-red;
+	background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat;
+	transition:
+		color 0.3s,
+		background-size 0.5s var(--ease-out-expo);
+}
+
+.cta-underline:hover {
+	background-position: 100% 100%;
+	background-size: 0% 1.5px;
+}
+
+/* Perla iridescente (colore da --c) */
+.pearl {
+	--c: #ffffff;
+	border-radius: 9999px;
+	background:
+		radial-gradient(circle at 30% 26%, #fff 0 9%, transparent 24%),
+		radial-gradient(circle at 68% 78%, color-mix(in oklab, var(--c) 40%, #ffffff) 0, transparent 46%),
+		radial-gradient(circle at 42% 40%, color-mix(in oklab, var(--c) 18%, #ffffff) 0, var(--c) 62%, color-mix(in oklab, var(--c) 60%, #0d1640) 100%);
+	box-shadow:
+		inset -6px -8px 14px rgba(13, 22, 64, 0.18),
+		0 10px 22px -10px color-mix(in oklab, var(--c) 70%, #0d1640);
+}
+
+/* Fondo blu "catalogo" */
+.bg-catalogo {
+	background: radial-gradient(ellipse 90% 75% at 50% 40%, var(--color-royal-500) 0%, var(--color-royal-700) 55%, var(--color-royal-900) 100%);
+}
+
+.h-catalogo {
+	font-style: normal;
+	font-weight: 600;
+	letter-spacing: -0.015em;
+	line-height: 1.02;
+}
+
+/* Bolla di sapone */
+.bubble {
+	display: block;
+	border-radius: 9999px;
+	background: url("assets/media/bolla.svg") center / contain no-repeat;
+	filter: drop-shadow(0 6px 12px rgba(27, 44, 107, 0.18));
+}
+
+.bubble-bob {
+	animation: bob 7s ease-in-out infinite alternate;
+}
+
+.bubble-bob:nth-child(2n) {
+	animation-duration: 9s;
+	animation-delay: -3s;
+}
+
+.bubble-bob:nth-child(3n) {
+	animation-duration: 11s;
+	animation-delay: -6s;
+}
+
+@keyframes bob {
+	from {
+		transform: translate3d(0, 0, 0);
+	}
+	to {
+		transform: translate3d(6px, -18px, 0);
+	}
+}
+
+/* Pillole delle categorie */
+.chip-row {
+	@apply -mx-5 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:justify-center lg:overflow-visible lg:px-0 xl:flex-nowrap;
+}
+
+.chip-row::-webkit-scrollbar {
+	display: none;
+}
+
+.chip {
+	@apply inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-3.5 py-2.5 text-[0.85rem] font-semibold whitespace-nowrap text-navy-800 shadow-[0_8px_22px_-14px_rgba(13,22,64,.5)] ring-1 ring-navy-800/10 transition-colors duration-300 hover:bg-navy-100;
+}
+
+.chip-n {
+	font-variant-numeric: tabular-nums;
+	@apply rounded-full bg-navy-800/[0.08] px-1.5 text-[0.75rem] leading-5 font-semibold;
+}
+
+.chip[aria-current="page"] {
+	@apply bg-navy-800 text-white ring-navy-800 hover:bg-navy-800;
+}
+
+.chip[aria-current="page"] .chip-n {
+	@apply bg-white/20;
+}
+
+/* Schede prodotto */
+.prod-grid {
+	@apply grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4;
+}
+
+.prod-card {
+	@apply relative flex flex-col overflow-hidden rounded-[1.5rem] bg-white text-center ring-1 ring-navy-800/[0.06] transition-transform duration-500 ease-(--ease-out-expo) hover:-translate-y-1 sm:rounded-[2rem];
+}
+
+.prod-media {
+	@apply relative block aspect-square;
+}
+
+.prod-img {
+	@apply absolute bottom-[4%] left-1/2 h-[86%] w-auto max-w-[80%] -translate-x-1/2 object-contain transition-transform duration-500 ease-(--ease-out-expo) group-hover:-translate-y-1.5;
+}
+
+.prod-badge {
+	@apply absolute top-3 left-3 rounded-full px-2.5 py-1 text-[0.65rem] leading-none font-semibold tracking-[0.06em] uppercase sm:top-4 sm:left-4 sm:text-[0.7rem];
+	background: var(--t);
+	color: var(--c);
+}
+
+.prod-body {
+	@apply flex flex-1 flex-col items-center px-3 pt-2 pb-4 sm:px-6 sm:pb-6;
+}
+
+.prod-title {
+	@apply font-sans text-[0.88rem] leading-snug font-semibold tracking-normal text-navy-800 sm:text-[1.05rem];
+}
+
+.prod-title a:hover {
+	@apply text-perla-red;
+}
+
+/* tutta la card cliccabile */
+.prod-title a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+
+.prod-desc {
+	@apply mt-1.5 text-[0.8rem] leading-snug text-ink-soft sm:text-[0.88rem];
+}
+
+.prod-foot {
+	@apply mt-auto flex items-center gap-2 pt-4 sm:gap-3;
+}
+
+.prod-price {
+	@apply text-[0.9rem] font-semibold whitespace-nowrap text-navy-800 sm:text-base;
+}
+
+.prod-add {
+	@apply relative z-10 grid size-10 shrink-0 place-items-center rounded-full bg-navy-800 text-white transition-[background-color,transform] hover:bg-perla-red active:scale-95;
+}
+
+.prod-card[data-cat="lavatrice"] {
+	--c: var(--color-lav);
+	--t: var(--color-lav-tint);
+}
+
+.prod-card[data-cat="ammorbidenti"] {
+	--c: var(--color-amm);
+	--t: var(--color-amm-tint);
+}
+
+.prod-card[data-cat="lady-perla"] {
+	--c: var(--color-navy-800);
+	--t: var(--color-navy-100);
+}
+
+.prod-card[data-cat="candeggine"] {
+	--c: #137a62;
+	--t: var(--color-cand-tint);
+}
+
+.prod-card[data-cat="pavimenti"] {
+	--c: #0b7a8c;
+	--t: #ddf2f5;
+}
+
+.prod-card[data-cat="spray"] {
+	--c: var(--color-det);
+	--t: var(--color-det-tint);
+}
+
+.prod-card[data-cat="casa"] {
+	--c: #8a6a00;
+	--t: var(--color-casa-tint);
+}
+
+/* FAQ */
+.faq {
+	@apply rounded-2xl bg-white ring-1 ring-navy-800/[0.07];
+}
+
+.faq summary {
+	@apply flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-semibold text-navy-800 sm:px-6 [&::-webkit-details-marker]:hidden;
+}
+
+.faq-a {
+	@apply px-5 pb-5 text-ink-soft sm:px-6;
+}
+
+/* Bollino */
+.sticker {
+	@apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[0.8125rem] font-bold tracking-wide;
+}
+
+/* Campi modulo */
+.field {
+	@apply flex flex-col gap-1.5;
+}
+
+.field label {
+	@apply text-sm font-semibold text-ink;
+}
+
+.input {
+	@apply w-full rounded-2xl border border-navy-800/15 bg-white px-4 py-3 text-ink transition-[border-color,box-shadow] duration-200 placeholder:text-ink-soft/70;
+}
+
+.input:hover {
+	@apply border-navy-800/35;
+}
+
+.input:focus {
+	@apply border-navy-700 shadow-[0_0_0_4px_rgba(37,59,134,.15)] outline-none;
+}
+
+.input[aria-invalid="true"] {
+	@apply border-perla-red shadow-[0_0_0_4px_rgba(235,92,156,.12)];
+}
+
+.field-error {
+	@apply text-sm font-medium text-perla-red-dark;
+}
+
+/* Esito dei moduli di richiesta (utils/forms.js) */
+[data-form-status][data-tone="error"] {
+	@apply text-perla-red-dark;
+}
+
+[data-form-status][data-tone="ok"] {
+	@apply text-forest;
+}
+
+form[aria-busy="true"] [type="submit"] {
+	@apply cursor-progress opacity-70;
+}
+
+/* Tendina con freccia */
+.select-chevron {
+	@apply appearance-none pr-10;
+	background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B2C6B' stroke-width='2'><path d='m6 9 6 6 6-6'/></svg>");
+	background-position: right 1rem center;
+	background-repeat: no-repeat;
+	background-size: 1.1rem;
+}
+
+/* Segnaposto da completare */
+.tbd {
+	@apply rounded-md bg-casa-tint px-1.5 py-0.5 font-mono text-[0.8em] text-ink;
+}
+
+/* Foto che compaiono quando sono caricate */
+img.img-fade {
+	opacity: 0;
+	transition: opacity 0.5s cubic-bezier(0.29, 0.65, 0.58, 1);
+}
+
+img.img-fade.is-loaded {
+	opacity: 1;
+}
+
+/* Segnaposto immagine di perladetersivi_img() */
+.bg-checkerboard {
+	background-color: var(--color-pearl-200);
+	background-image:
+		linear-gradient(45deg, var(--color-navy-100) 25%, transparent 25%, transparent 75%, var(--color-navy-100) 75%),
+		linear-gradient(45deg, var(--color-navy-100) 25%, transparent 25%, transparent 75%, var(--color-navy-100) 75%);
+	background-position:
+		0 0,
+		12px 12px;
+	background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	img.img-fade {
+		opacity: 1;
+		transition: none;
+	}
+}
+
+/* Icone social del footer */
+.social-ico {
+	@apply grid size-9 place-items-center rounded-full text-white transition-[opacity,transform] duration-300 hover:-translate-y-0.5 hover:opacity-75;
+}
+
+/* Banner dei cookie di Complianz: variabili del plugin sull'elemento (battono quelle in :root) */
+.cmplz-cookiebanner {
+	--cmplz_banner_background_color: #fff;
+	--cmplz_banner_border_color: transparent;
+	--cmplz_banner_border_width: 0;
+	--cmplz_banner_border_radius: 1.5rem;
+	--cmplz_text_color: var(--color-ink-soft);
+	--cmplz_hyperlink_color: var(--color-navy-800);
+	--cmplz_slider_active_color: var(--color-navy-800);
+	--cmplz_slider_inactive_color: var(--color-pearl-200);
+	--cmplz_slider_bullet_color: #fff;
+	--cmplz_category_header_always_active_color: var(--color-forest);
+	--cmplz_button_accept_background_color: var(--color-perla-red);
+	--cmplz_button_accept_border_color: var(--color-perla-red);
+	--cmplz_button_accept_text_color: #fff;
+	--cmplz_button_deny_background_color: var(--color-navy-800);
+	--cmplz_button_deny_border_color: var(--color-navy-800);
+	--cmplz_button_deny_text_color: #fff;
+	--cmplz_button_settings_background_color: #fff;
+	--cmplz_button_settings_border_color: rgb(27 44 107 / 0.2);
+	--cmplz_button_settings_text_color: var(--color-navy-800);
+	--cmplz_button_border_radius: 999px;
+	font-family: var(--font-sans);
+	box-shadow: 0 30px 60px -30px rgb(13 22 64 / 0.45);
+}
+
+.cmplz-cookiebanner .cmplz-title {
+	@apply font-semibold text-navy-800;
+}
+
+.cmplz-cookiebanner .cmplz-btn {
+	@apply font-semibold;
 }
