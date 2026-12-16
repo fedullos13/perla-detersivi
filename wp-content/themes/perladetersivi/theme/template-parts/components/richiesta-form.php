@@ -2,7 +2,7 @@
 /**
  * Modulo di richiesta generico, costruito dai campi del tipo in perladetersivi_moduli().
  *
- * Argomenti: tipo, titolo (opzionale), intro (opzionale).
+ * Argomenti: tipo, titolo (opzionale), intro (opzionale), class (classi del contenitore, opzionale).
  *
  * @package perladetersivi
  */
@@ -14,7 +14,7 @@ if ( ! $perladetersivi_modulo ) {
 }
 $perladetersivi_esito = perladetersivi_form_esito( $perladetersivi_tipo );
 ?>
-<div id="richiesta" class="mt-14 scroll-mt-40 border-t border-pearl-200 pt-12">
+<div id="richiesta" class="scroll-mt-40 <?php echo esc_attr( $args['class'] ?? 'mt-14 border-t border-pearl-200 pt-12' ); ?>">
 	<h2 class="text-2xl font-semibold text-navy-800"><?php echo esc_html( $args['titolo'] ?? ( $perladetersivi_modulo['intestazione'] ?? $perladetersivi_modulo['titolo'] ) ); ?></h2>
 	<?php if ( ! empty( $args['intro'] ) ) : ?>
 		<p class="mt-3 text-ink-soft"><?php echo wp_kses_post( $args['intro'] ); ?></p>

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: perladetersivi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 12:53+0100\n"
+"POT-Creation-Date: 2026-12-16 12:57+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -63,281 +63,376 @@ msgstr ""
 msgid "Vai al contenuto"
 msgstr ""
 
+#. translators: %d: numero
 #: inc/acf-fields.php:91
+#, php-format
+msgid "Foto %d"
+msgstr ""
+
+#. translators: %d: numero
+#: inc/acf-fields.php:93
+#, php-format
+msgid "Foto %d: link al post Instagram"
+msgstr ""
+
+#: inc/acf-fields.php:107
 msgid "Header"
 msgstr ""
 
-#: inc/acf-fields.php:93
+#: inc/acf-fields.php:109
 msgid "Barra spedizione: testo"
 msgstr ""
 
-#: inc/acf-fields.php:93
+#: inc/acf-fields.php:109
 msgid "Spedizione gratuita sopra"
 msgstr ""
 
-#: inc/acf-fields.php:94
-msgid "Barra spedizione: soglia (es. 39 €)"
+#: inc/acf-fields.php:110
+msgid "Barra spedizione: soglia (es. 39 €; vuota = barra nascosta)"
 msgstr ""
 
-#: inc/acf-fields.php:95
+#: inc/acf-fields.php:111
 msgid "Bottone: testo"
 msgstr ""
 
-#: inc/acf-fields.php:95
+#: inc/acf-fields.php:111
 msgid "Shop"
 msgstr ""
 
-#: inc/acf-fields.php:96
+#: inc/acf-fields.php:112
 msgid "Bottone: link"
 msgstr ""
 
-#: inc/acf-fields.php:100
+#: inc/acf-fields.php:116 inc/contenuti.php:503
+msgid "Negozio"
+msgstr ""
+
+#: inc/acf-fields.php:118
+msgid "Ordine minimo (pezzi)"
+msgstr ""
+
+#: inc/acf-fields.php:119
+msgid "Peso massimo di un ordine (kg)"
+msgstr ""
+
+#: inc/acf-fields.php:120
+msgid ""
+"Spedizione a peso: una fascia per riga, «fino a kg = prezzo €» (sotto la "
+"prima fascia vale la prima)"
+msgstr ""
+
+#: inc/acf-fields.php:121
+msgid "Supplemento isole (€)"
+msgstr ""
+
+#: inc/acf-fields.php:122
+msgid ""
+"CAP delle isole: inizi del CAP o intervalli, separati da virgola (es. 07, "
+"08, 09, 90-98)"
+msgstr ""
+
+#: inc/acf-fields.php:123
+msgid "Supplemento CAP disagiati (€)"
+msgstr ""
+
+#: inc/acf-fields.php:124
+msgid ""
+"CAP disagiati: elenco completo, separati da virgola o a capo (vince sulle "
+"isole)"
+msgstr ""
+
+#: inc/acf-fields.php:125
+msgid "Email per gli ordini oltre il peso massimo"
+msgstr ""
+
+#: inc/acf-fields.php:126
+msgid ""
+"Kit: un solo kit e nient’altro nel carrello paga la spedizione fissa del kit "
+"(altrimenti si calcola a peso)"
+msgstr ""
+
+#: inc/acf-fields.php:126 inc/acf-fields.php:127 inc/acf-fields.php:128
+#: inc/forms.php:302
+msgid "Sì"
+msgstr ""
+
+#: inc/acf-fields.php:126 inc/acf-fields.php:127 inc/acf-fields.php:128
+msgid "No"
+msgstr ""
+
+#: inc/acf-fields.php:127
+msgid "Kit: un kit nel carrello basta per l’ordine minimo"
+msgstr ""
+
+#: inc/acf-fields.php:128
+msgid "Abbonamento («Ricevilo a casa») visibile"
+msgstr ""
+
+#: inc/acf-fields.php:132
+msgid "Community (#fatinedelpulito)"
+msgstr ""
+
+#: inc/acf-fields.php:136
 msgid "Footer"
 msgstr ""
 
-#: inc/acf-fields.php:102 inc/forms.php:31
+#: inc/acf-fields.php:138 inc/forms.php:32
 #: template-parts/sections/home/b2b.php:32
 msgid "Ragione sociale"
 msgstr ""
 
-#: inc/acf-fields.php:103
+#: inc/acf-fields.php:139
 msgid "Indirizzo"
 msgstr ""
 
-#: inc/acf-fields.php:104
+#: inc/acf-fields.php:140
 msgid "Telefono (testo)"
 msgstr ""
 
-#: inc/acf-fields.php:105
+#: inc/acf-fields.php:141
 msgid "Telefono (link)"
 msgstr ""
 
-#: inc/acf-fields.php:106 inc/forms.php:56 inc/forms.php:77
+#: inc/acf-fields.php:142 inc/forms.php:57 inc/forms.php:84 inc/forms.php:124
 #: inc/richieste.php:85 template-parts/sections/home/b2b.php:43
 msgid "Email"
 msgstr ""
 
-#: inc/acf-fields.php:107 inc/forms.php:35
+#: inc/acf-fields.php:143 inc/forms.php:36
 #: template-parts/sections/home/b2b.php:33
 msgid "Partita IVA"
 msgstr ""
 
-#: inc/acf-fields.php:108
+#: inc/acf-fields.php:144
 msgid "Copyright (dopo © e anno)"
 msgstr ""
 
-#: inc/acf-fields.php:108
+#: inc/acf-fields.php:144
 msgid "Perla Detersivi · Proprietà di R&B Progress S.r.l."
 msgstr ""
 
-#: inc/acf-fields.php:112
+#: inc/acf-fields.php:148
 msgid "Social"
 msgstr ""
 
-#: inc/acf-fields.php:122
+#: inc/acf-fields.php:158
 msgid "Note legali"
 msgstr ""
 
-#: inc/acf-fields.php:124
+#: inc/acf-fields.php:160
 msgid "Privacy: testo"
 msgstr ""
 
-#: inc/acf-fields.php:124
+#: inc/acf-fields.php:160
 msgid "Privacy Policy"
 msgstr ""
 
-#: inc/acf-fields.php:125
+#: inc/acf-fields.php:161
 msgid "Privacy: link"
 msgstr ""
 
-#: inc/acf-fields.php:126
+#: inc/acf-fields.php:162
 msgid "Cookie: testo"
 msgstr ""
 
-#: inc/acf-fields.php:126
+#: inc/acf-fields.php:162
 msgid "Cookie Policy"
 msgstr ""
 
-#: inc/acf-fields.php:127
+#: inc/acf-fields.php:163
 msgid "Cookie: link"
 msgstr ""
 
-#: inc/acf-fields.php:128
+#: inc/acf-fields.php:164
 msgid "Condizioni di vendita: testo"
 msgstr ""
 
-#: inc/acf-fields.php:128 inc/woocommerce.php:353 inc/woocommerce.php:360
+#: inc/acf-fields.php:164 inc/woocommerce.php:361 inc/woocommerce.php:368
 msgid "Condizioni di vendita"
 msgstr ""
 
-#: inc/acf-fields.php:129
+#: inc/acf-fields.php:165
 msgid "Condizioni di vendita: link"
 msgstr ""
 
-#: inc/acf-fields.php:130
+#: inc/acf-fields.php:166
 msgid "Recesso: testo"
 msgstr ""
 
-#: inc/acf-fields.php:130
+#: inc/acf-fields.php:166
 msgid "Recedi dal contratto"
 msgstr ""
 
-#: inc/acf-fields.php:131
+#: inc/acf-fields.php:167
 msgid "Recesso: link"
 msgstr ""
 
-#: inc/acf-fields.php:132
+#: inc/acf-fields.php:168
 msgid "Accessibilità: testo"
 msgstr ""
 
-#: inc/acf-fields.php:132
+#: inc/acf-fields.php:168
 msgid "Accessibilità"
 msgstr ""
 
-#: inc/acf-fields.php:133
+#: inc/acf-fields.php:169
 msgid "Accessibilità: link"
 msgstr ""
 
-#: inc/acf-fields.php:134
+#: inc/acf-fields.php:170
 msgid "Bottone preferenze cookie"
 msgstr ""
 
-#: inc/acf-fields.php:134
+#: inc/acf-fields.php:170
 msgid "Preferenze cookie"
 msgstr ""
 
-#: inc/acf-fields.php:135
+#: inc/acf-fields.php:171
 msgid "Credits: testo"
 msgstr ""
 
-#: inc/acf-fields.php:136
+#: inc/acf-fields.php:172
 msgid "Credits: link"
 msgstr ""
 
-#: inc/acf-fields.php:140
+#: inc/acf-fields.php:176
 msgid "Logo"
 msgstr ""
 
-#: inc/acf-fields.php:142
+#: inc/acf-fields.php:178
 msgid "Logo (header e menu)"
 msgstr ""
 
-#: inc/acf-fields.php:143
+#: inc/acf-fields.php:179
 msgid "Logo pieno (footer e preloader)"
 msgstr ""
 
-#: inc/acf-fields.php:201
+#: inc/acf-fields.php:237
 msgid "Impostazioni globali"
 msgstr ""
 
-#: inc/acf-fields.php:222
+#: inc/acf-fields.php:258
 msgid "Categoria Perla"
 msgstr ""
 
-#: inc/acf-fields.php:225
+#: inc/acf-fields.php:261
 msgid "Card e colori"
 msgstr ""
 
-#: inc/acf-fields.php:226
+#: inc/acf-fields.php:262
 msgid "Etichetta della card in home (es. Spray <b>multiuso</b>)"
 msgstr ""
 
-#: inc/acf-fields.php:227
+#: inc/acf-fields.php:263
 msgid "Colore del testo delle etichette (es. #2D5BD6)"
 msgstr ""
 
-#: inc/acf-fields.php:228
+#: inc/acf-fields.php:264
 msgid "Colore di fondo delle etichette (es. #E2EAFC)"
 msgstr ""
 
-#: inc/acf-fields.php:229
+#: inc/acf-fields.php:265
 msgid "Pack 1 (sinistra)"
 msgstr ""
 
-#: inc/acf-fields.php:230
+#: inc/acf-fields.php:266
 msgid "Pack 2 (centro, più grande)"
 msgstr ""
 
-#: inc/acf-fields.php:231
+#: inc/acf-fields.php:267
 msgid "Pack 3 (destra)"
 msgstr ""
 
-#: inc/acf-fields.php:252
+#: inc/acf-fields.php:288
 msgid "Scheda Perla"
 msgstr ""
 
-#: inc/acf-fields.php:254
+#: inc/acf-fields.php:290
 msgid "Testata"
 msgstr ""
 
-#: inc/acf-fields.php:255
+#: inc/acf-fields.php:291
 msgid "Etichetta (card e sopratitolo, es. 37 lavaggi, Novità)"
 msgstr ""
 
-#: inc/acf-fields.php:256
+#: inc/acf-fields.php:292
 msgid "Bollino nelle card grandi (I più amati, Scopri anche: es. Best seller)"
 msgstr ""
 
-#: inc/acf-fields.php:257
+#: inc/acf-fields.php:293
 msgid ""
 "Tipo, prima riga piccola del titolo (es. Ammorbidente): si toglie "
 "dall'inizio del nome"
 msgstr ""
 
-#: inc/acf-fields.php:258
+#: inc/acf-fields.php:294
 msgid "Sottotitolo (es. Anice e fiori di sambuco · Linea Infusioni)"
 msgstr ""
 
-#: inc/acf-fields.php:259
+#: inc/acf-fields.php:295
 msgid "Formato (es. 1,850 L)"
 msgstr ""
 
-#: inc/acf-fields.php:260
+#: inc/acf-fields.php:296
 msgid "Lavaggi (numero)"
 msgstr ""
 
-#: inc/acf-fields.php:261 woocommerce/single-product.php:41
+#: inc/acf-fields.php:297 woocommerce/single-product.php:79
 msgid "Fragranza"
 msgstr ""
 
-#: inc/acf-fields.php:262
+#: inc/acf-fields.php:298
 msgid "Punto di forza 1 (icona scia)"
 msgstr ""
 
-#: inc/acf-fields.php:263
+#: inc/acf-fields.php:299
 msgid "Punto di forza 2 (icona morbidezza)"
 msgstr ""
 
-#: inc/acf-fields.php:264
+#: inc/acf-fields.php:300
 msgid "Punto di forza 3 (icona perle)"
 msgstr ""
 
-#: inc/acf-fields.php:265
+#: inc/acf-fields.php:301
 msgid "Descrizione"
 msgstr ""
 
-#: inc/acf-fields.php:266
+#: inc/acf-fields.php:302
 msgid "Titolo della descrizione (il testo è la descrizione del prodotto)"
 msgstr ""
 
-#: inc/acf-fields.php:267
+#: inc/acf-fields.php:303
 msgid "Immagine accanto alla descrizione (es. la fatina)"
 msgstr ""
 
-#: inc/acf-fields.php:268
+#: inc/acf-fields.php:304
 msgid "Come si usa e scheda"
 msgstr ""
 
-#: inc/acf-fields.php:269 woocommerce/single-product.php:246
+#: inc/acf-fields.php:305 woocommerce/single-product.php:349
 msgid "Come si usa"
 msgstr ""
 
-#: inc/acf-fields.php:270
+#: inc/acf-fields.php:306
 msgid "Dosaggio (acqua dolce / media / dura)"
 msgstr ""
 
-#: inc/acf-fields.php:271
+#: inc/acf-fields.php:307
 msgid "Scheda composizione (PDF)"
+msgstr ""
+
+#: inc/acf-fields.php:308
+msgid "Kit"
+msgstr ""
+
+#: inc/acf-fields.php:309
+msgid ""
+"Contenuto del kit: un prodotto per riga, «quantità × codice articolo» (es. 2 "
+"× 501106). Vuoto = non è un kit"
+msgstr ""
+
+#: inc/acf-fields.php:310
+msgid "Spedizione fissa del kit (€, es. 7,00)"
 msgstr ""
 
 #: inc/contenuti.php:109
@@ -356,7 +451,7 @@ msgstr ""
 msgid "Stellato"
 msgstr ""
 
-#: inc/contenuti.php:172
+#: inc/contenuti.php:172 inc/contenuti.php:525
 msgid ""
 "L’ammorbidente 2in1 delle feste: entri in casa e la scia ti accoglie. "
 "Profumo che dura, bucato morbido, 37 lavaggi."
@@ -382,7 +477,7 @@ msgstr ""
 msgid "37 lavaggi"
 msgstr ""
 
-#: inc/contenuti.php:180
+#: inc/contenuti.php:180 inc/contenuti.php:530
 msgid ""
 "Detersivo e ammorbidente Perla Incanto Stellato in un salotto natalizio, con "
 "la fatina e un cesto di asciugamani"
@@ -413,7 +508,7 @@ msgstr ""
 msgid "Scopri la gamma"
 msgstr ""
 
-#: inc/contenuti.php:197 inc/contenuti.php:304
+#: inc/contenuti.php:197 inc/contenuti.php:311
 msgid "Ciao, sono Perla"
 msgstr ""
 
@@ -469,7 +564,7 @@ msgstr ""
 msgid "Il bucato puzza dopo il lavaggio?"
 msgstr ""
 
-#: inc/contenuti.php:220
+#: inc/contenuti.php:220 inc/contenuti.php:252
 msgid "I <b>kit</b> Perla"
 msgstr ""
 
@@ -519,7 +614,7 @@ msgstr ""
 msgid "Protezione antiodore"
 msgstr ""
 
-#: inc/contenuti.php:242 woocommerce/single-product.php:174
+#: inc/contenuti.php:242 woocommerce/single-product.php:264
 msgid "Acquisto singolo"
 msgstr ""
 
@@ -527,336 +622,728 @@ msgstr ""
 msgid "Abbonamento"
 msgstr ""
 
-#: inc/contenuti.php:247 woocommerce/single-product.php:179
+#: inc/contenuti.php:247 woocommerce/single-product.php:269
 msgid "stop quando vuoi"
 msgstr ""
 
-#: inc/contenuti.php:248 woocommerce/single-product.php:196
+#: inc/contenuti.php:248 template-parts/components/kit-card.php:65
+#: woocommerce/single-product.php:287
 msgid "Aggiungi al carrello"
 msgstr ""
 
-#: inc/contenuti.php:252
+#: inc/contenuti.php:253 inc/contenuti.php:534
+msgid "I kit Perla"
+msgstr ""
+
+#: inc/contenuti.php:254 inc/contenuti.php:535
+msgid "Prezzo unico e spedizione fissa."
+msgstr ""
+
+#: inc/contenuti.php:255
+msgid "Tutti i kit e le novità"
+msgstr ""
+
+#: inc/contenuti.php:259
 msgid "Più efficace il prodotto, <span>meno tempo</span> a pulire."
 msgstr ""
 
-#: inc/contenuti.php:253
+#: inc/contenuti.php:260
 msgid ""
 "Il tempo che non passi a rilavare, ripassare o strofinare è tempo che torna "
 "a te. Formule concentrate, dosi chiare, un lavaggio e via."
 msgstr ""
 
-#: inc/contenuti.php:255
+#: inc/contenuti.php:262
 msgid "Una dose, quella giusta"
 msgstr ""
 
-#: inc/contenuti.php:256
+#: inc/contenuti.php:263
 msgid ""
 "Il tappo dosatore ti dice quanto usare: niente sprechi, niente residui da "
 "risciacquare due volte."
 msgstr ""
 
-#: inc/contenuti.php:259
+#: inc/contenuti.php:266
 msgid "Efficace anche a basse temperature"
 msgstr ""
 
-#: inc/contenuti.php:260
+#: inc/contenuti.php:267
 msgid ""
 "Programmi più corti e meno energia, senza rinunciare al risultato sui capi "
 "di tutti i giorni."
 msgstr ""
 
-#: inc/contenuti.php:263
+#: inc/contenuti.php:270
 msgid "Il profumo resta, tu passi oltre"
 msgstr ""
 
-#: inc/contenuti.php:264
+#: inc/contenuti.php:271
 msgid ""
 "Esci dal lavaggio e il bucato è pronto: morbido, profumato, senza il bisogno "
 "di ripassare."
 msgstr ""
 
-#: inc/contenuti.php:268
+#: inc/contenuti.php:275
 msgid "Respira"
 msgstr ""
 
-#: inc/contenuti.php:269
+#: inc/contenuti.php:276
 msgid "il pulito"
 msgstr ""
 
-#: inc/contenuti.php:270
+#: inc/contenuti.php:277
 msgid "La nostra promessa"
 msgstr ""
 
-#: inc/contenuti.php:271
+#: inc/contenuti.php:278
 msgid ""
 "Un pulito che non solo si sente: si respira. Il profumo di casa in cui si "
 "respira bene — persistente, ma trasparente."
 msgstr ""
 
-#: inc/contenuti.php:273 inc/contenuti.php:278
+#: inc/contenuti.php:280 inc/contenuti.php:285
 msgid "Respira ="
 msgstr ""
 
-#: inc/contenuti.php:274
+#: inc/contenuti.php:281
 msgid "senti la scia che dura"
 msgstr ""
 
-#: inc/contenuti.php:275
+#: inc/contenuti.php:282
 msgid ""
 "Le micro-perle di profumo si annidano fra le fibre e rilasciano la fragranza "
 "poco a poco. È la Perla attiva: il motore della scia."
 msgstr ""
 
-#: inc/contenuti.php:279
+#: inc/contenuti.php:286
 msgid "respiri tranquillo"
 msgstr ""
 
-#: inc/contenuti.php:280
+#: inc/contenuti.php:287
 msgid ""
 "Un profumo che dura non deve farti starnutire. Per questo ti diciamo cosa "
 "c’è dentro, con allergeni dichiarati e il dosaggio giusto."
 msgstr ""
 
-#: inc/contenuti.php:283
+#: inc/contenuti.php:290
 msgid "Cosa c’è dentro"
 msgstr ""
 
-#: inc/contenuti.php:284
+#: inc/contenuti.php:291
 msgid "Schede ingredienti pubbliche per ogni prodotto."
 msgstr ""
 
-#: inc/contenuti.php:287
+#: inc/contenuti.php:294
 msgid "Allergeni dichiarati"
 msgstr ""
 
-#: inc/contenuti.php:288
+#: inc/contenuti.php:295
 msgid "In etichetta, chiari e leggibili."
 msgstr ""
 
-#: inc/contenuti.php:291
+#: inc/contenuti.php:298
 msgid "Dosaggio misurato"
 msgstr ""
 
-#: inc/contenuti.php:292
+#: inc/contenuti.php:299
 msgid "Profumo che dura, nella quantità giusta."
 msgstr ""
 
-#: inc/contenuti.php:294
+#: inc/contenuti.php:301
 msgid "Leggi le schede ingredienti"
 msgstr ""
 
-#: inc/contenuti.php:299
+#: inc/contenuti.php:306
 msgid "I più amati"
 msgstr ""
 
-#: inc/contenuti.php:300
+#: inc/contenuti.php:307
 msgid "Vedi tutti i prodotti →"
 msgstr ""
 
-#: inc/contenuti.php:305
+#: inc/contenuti.php:312
 msgid "La Scuola del Pulito Perla"
 msgstr ""
 
-#: inc/contenuti.php:306
+#: inc/contenuti.php:313
 msgid ""
 "Non vendiamo solo detersivi: ti insegniamo a usarli. Guide brevi, tutorial e "
 "miti da sfatare, per un pulito consapevole."
 msgstr ""
 
-#: inc/contenuti.php:308
+#: inc/contenuti.php:315 inc/scuola.php:69
 msgid "Perla ti spiega in 30 secondi"
 msgstr ""
 
-#: inc/contenuti.php:309
+#: inc/contenuti.php:316
 msgid "Quanto detersivo serve davvero?"
 msgstr ""
 
-#: inc/contenuti.php:310
+#: inc/contenuti.php:317
 msgid "Come si legge il dosaggio e perché “di più” non lava meglio."
 msgstr ""
 
-#: inc/contenuti.php:314
+#: inc/contenuti.php:321 inc/scuola.php:70
 msgid "Miti da sfatare"
 msgstr ""
 
-#: inc/contenuti.php:315
+#: inc/contenuti.php:322
 msgid "Più schiuma = più pulito?"
 msgstr ""
 
-#: inc/contenuti.php:316
+#: inc/contenuti.php:323
 msgid "No. Ti spieghiamo cosa fa davvero la schiuma in lavatrice."
 msgstr ""
 
-#: inc/contenuti.php:320
+#: inc/contenuti.php:327 inc/scuola.php:71
 msgid "Respira il pulito"
 msgstr ""
 
-#: inc/contenuti.php:321
+#: inc/contenuti.php:328
 msgid "Profumo forte = bucato sano?"
 msgstr ""
 
-#: inc/contenuti.php:322
+#: inc/contenuti.php:329
 msgid "Dietro le quinte della chimica del pulito, senza paura."
 msgstr ""
 
-#: inc/contenuti.php:326
+#: inc/contenuti.php:333
 msgid "Diventa una Fatina del Pulito"
 msgstr ""
 
-#: inc/contenuti.php:327
+#: inc/contenuti.php:334
 msgid ""
 "Chi si prende cura della casa ogni giorno ha una piccola magia. Entra nella "
 "tribù: consigli pratici, anteprime dei lanci e le domande delle altre fatine."
 msgstr ""
 
-#: inc/contenuti.php:328
+#: inc/contenuti.php:335
 msgid "La tua email"
 msgstr ""
 
-#: inc/contenuti.php:329
+#: inc/contenuti.php:336
 msgid "Iscriviti"
 msgstr ""
 
-#: inc/contenuti.php:330
+#: inc/contenuti.php:337
 msgid ""
 "Ho letto l’<a href=\"/informativa-privacy/\">informativa privacy</a> e "
 "acconsento all’invio di comunicazioni."
 msgstr ""
 
-#: inc/contenuti.php:331
+#: inc/contenuti.php:338
 msgid "#fatinedelpulito su Instagram e TikTok"
 msgstr ""
 
-#: inc/contenuti.php:333
+#: inc/contenuti.php:340
 msgid "Perla, la mascotte"
 msgstr ""
 
-#: inc/contenuti.php:338
+#: inc/contenuti.php:345 inc/contenuti.php:564
 msgid "75 anni di pulito, <span>di madre in figlia</span>"
 msgstr ""
 
-#: inc/contenuti.php:339
+#: inc/contenuti.php:346
 msgid "L’eredità di famiglia"
 msgstr ""
 
-#: inc/contenuti.php:340
+#: inc/contenuti.php:347
 msgid ""
 "Perla nasce in una famiglia e vive nelle famiglie. Da padre e madre ai "
 "figli, dai figli di Carmela ai loro figli: il pulito come un sapere che si "
 "tramanda, come una ricetta o un gesto."
 msgstr ""
 
-#: inc/contenuti.php:341
+#: inc/contenuti.php:348
 msgid "Leggi la nostra storia"
 msgstr ""
 
-#: inc/contenuti.php:345
+#: inc/contenuti.php:352
 msgid "Le origini"
 msgstr ""
 
-#: inc/contenuti.php:346
+#: inc/contenuti.php:353
 msgid ""
 "Una famiglia con la pelle sensibile cerca un pulito efficace ma non "
 "aggressivo."
 msgstr ""
 
-#: inc/contenuti.php:350
+#: inc/contenuti.php:356
+msgid "Anni ’80"
+msgstr ""
+
+#: inc/contenuti.php:357
 msgid "Di generazione in generazione"
 msgstr ""
 
-#: inc/contenuti.php:351
+#: inc/contenuti.php:358
 msgid "Il sapere del pulito passa dai genitori ai figli, e ai figli dei figli."
 msgstr ""
 
-#: inc/contenuti.php:355
+#: inc/contenuti.php:362
 msgid "Nasce R&B Progress"
 msgstr ""
 
-#: inc/contenuti.php:356
+#: inc/contenuti.php:363
 msgid "La produzione a Giffoni Valle Piana, nel cuore della Campania."
 msgstr ""
 
-#: inc/contenuti.php:359
+#: inc/contenuti.php:366
 msgid "Oggi"
 msgstr ""
 
-#: inc/contenuti.php:360
+#: inc/contenuti.php:367
 msgid "75 anni e una nuova scia"
 msgstr ""
 
-#: inc/contenuti.php:361
+#: inc/contenuti.php:368
 msgid "Respira il pulito: il profumo di casa in cui si respira bene."
 msgstr ""
 
-#: inc/contenuti.php:365 woocommerce/single-product.php:179
+#: inc/contenuti.php:372 woocommerce/single-product.php:269
 msgid "Ricevilo a casa"
 msgstr ""
 
-#: inc/contenuti.php:368
+#: inc/contenuti.php:375
 msgid "Scegli i prodotti o un kit"
 msgstr ""
 
-#: inc/contenuti.php:369
+#: inc/contenuti.php:376
 msgid "Scegli ogni quanto riceverli"
 msgstr ""
 
-#: inc/contenuti.php:370
+#: inc/contenuti.php:377
 msgid "Ricevi a casa, stop quando vuoi"
 msgstr ""
 
-#: inc/contenuti.php:371
+#: inc/contenuti.php:378
 msgid "Attiva l’abbonamento"
 msgstr ""
 
-#: inc/contenuti.php:375
+#: inc/contenuti.php:382
 msgid "Perla per la tua attività"
 msgstr ""
 
-#: inc/contenuti.php:377
+#: inc/contenuti.php:384 inc/contenuti.php:664
 msgid "Ordini e rivenditori"
 msgstr ""
 
-#: inc/contenuti.php:379 inc/forms.php:61
-#: template-parts/sections/home/b2b.php:44
+#: inc/contenuti.php:386 inc/contenuti.php:665 inc/forms.php:62
+#: inc/forms.php:90 template-parts/sections/home/b2b.php:44
 msgid "Telefono"
 msgstr ""
 
-#: inc/contenuti.php:382
+#: inc/contenuti.php:389 inc/contenuti.php:668
 msgid "Stabilimento"
 msgstr ""
 
-#: inc/contenuti.php:399
+#: inc/contenuti.php:406
 msgid "Homepage"
 msgstr ""
 
-#: inc/contenuti.php:444 inc/template-functions.php:379
+#: inc/contenuti.php:451 inc/template-functions.php:380
 msgid "Tutti i prodotti"
 msgstr ""
 
-#: inc/contenuti.php:445
+#: inc/contenuti.php:452
 msgid ""
 "Tutto il pulito Perla in un unico posto: bucato, ammorbidenti, candeggine, "
 "pavimenti e cura della casa. Prodotti italiani, dal 1950."
 msgstr ""
 
-#: inc/contenuti.php:449
+#: inc/contenuti.php:456
 msgid "Domande frequenti sui prodotti Perla"
 msgstr ""
 
-#: inc/contenuti.php:451
+#: inc/contenuti.php:458
 msgid "Dove posso acquistare i prodotti Perla?"
 msgstr ""
 
-#: inc/contenuti.php:452
+#: inc/contenuti.php:459
 msgid "Come scelgo il prodotto giusto per il mio bucato?"
 msgstr ""
 
-#: inc/contenuti.php:453
+#: inc/contenuti.php:460
 msgid "Dove trovo le schede degli ingredienti?"
 msgstr ""
 
-#: inc/contenuti.php:496
-msgid "Negozio"
+#: inc/contenuti.php:520 inc/contenuti.php:804 inc/template-functions.php:388
+msgid "Kit & Novità"
+msgstr ""
+
+#: inc/contenuti.php:523
+msgid "Novità"
+msgstr ""
+
+#: inc/contenuti.php:524
+msgid "Incanto Stellato"
+msgstr ""
+
+#: inc/contenuti.php:526
+msgid "Scopri l’ammorbidente"
+msgstr ""
+
+#: inc/contenuti.php:528
+msgid "Scopri il detersivo lavatrice"
+msgstr ""
+
+#: inc/contenuti.php:548 inc/contenuti.php:805 inc/template-functions.php:400
+#: inc/template-functions.php:429
+msgid "Schede ingredienti"
+msgstr ""
+
+#: inc/contenuti.php:565
+msgid ""
+"Una famiglia, uno stabilimento nel cuore della Campania e un’idea semplice: "
+"un pulito che si prende cura di chi lo usa."
+msgstr ""
+
+#: inc/contenuti.php:566
+msgid "La famiglia e lo stabilimento Perla"
+msgstr ""
+
+#: inc/contenuti.php:570
+msgid "Tutto è cominciato in casa"
+msgstr ""
+
+#: inc/contenuti.php:571
+msgid ""
+"Perla nasce da un’esigenza di famiglia: una pelle sensibile che non "
+"sopportava i detersivi troppo aggressivi. Da lì la ricerca di un pulito "
+"diverso, deciso con lo sporco e gentile con chi indossa i capi ogni giorno."
+msgstr ""
+
+#: inc/contenuti.php:572
+msgid ""
+"Quel sapere non è rimasto chiuso in un cassetto. È passato dai genitori ai "
+"figli e dai figli ai nipoti, come una ricetta di casa: le dosi giuste, i "
+"profumi che restano, l’attenzione ai tessuti. Ogni formula Perla nasce "
+"ancora così."
+msgstr ""
+
+#: inc/contenuti.php:573
+msgid "Foto d’archivio della famiglia"
+msgstr ""
+
+#: inc/contenuti.php:575
+msgid "Foto d’archivio"
+msgstr ""
+
+#: inc/contenuti.php:578
+msgid "Le tappe"
+msgstr ""
+
+#: inc/contenuti.php:581
+msgid "Lo stabilimento"
+msgstr ""
+
+#: inc/contenuti.php:582
+msgid ""
+"A Giffoni Valle Piana, in provincia di Salerno, studiamo e produciamo ogni "
+"formula Perla. Dalla scelta delle materie prime al controllo di ogni lotto "
+"seguiamo tutto da vicino, per portare nelle case prodotti di cui rispondiamo "
+"in prima persona."
+msgstr ""
+
+#: inc/contenuti.php:583
+msgid "Lo stabilimento di Giffoni Valle Piana"
+msgstr ""
+
+#: inc/contenuti.php:587
+msgid "anni di esperienza"
+msgstr ""
+
+#: inc/contenuti.php:591
+msgid "prodotti per la casa"
+msgstr ""
+
+#: inc/contenuti.php:595
+msgid "linee di prodotto"
+msgstr ""
+
+#: inc/contenuti.php:599
+msgid "Il metodo"
+msgstr ""
+
+#: inc/contenuti.php:601
+msgid "Cura"
+msgstr ""
+
+#: inc/contenuti.php:602
+msgid ""
+"Formule pensate per la pelle e per i tessuti: puliscono a fondo senza "
+"aggredire, lavaggio dopo lavaggio."
+msgstr ""
+
+#: inc/contenuti.php:605
+msgid "Efficacia"
+msgstr ""
+
+#: inc/contenuti.php:606
+msgid ""
+"Ogni prodotto è provato sullo sporco di tutti i giorni, alle dosi che trovi "
+"in etichetta."
+msgstr ""
+
+#: inc/contenuti.php:609
+msgid "Sicurezza"
+msgstr ""
+
+#: inc/contenuti.php:610
+msgid ""
+"Schede ingredienti sempre consultabili e istruzioni chiare su ogni flacone."
+msgstr ""
+
+#: inc/contenuti.php:615
+msgid "Porta Perla a casa tua"
+msgstr ""
+
+#: inc/contenuti.php:616 template-parts/components/cart-body.php:63
+msgid "Scopri i prodotti"
+msgstr ""
+
+#: inc/contenuti.php:618 inc/contenuti.php:807 inc/scuola.php:17
+#: inc/template-functions.php:392 inc/template-functions.php:443
+#: single-perla_articolo.php:40
+msgid "Scuola del Pulito"
+msgstr ""
+
+#: inc/contenuti.php:641 inc/scuola.php:37
+msgid "Format"
+msgstr ""
+
+#: inc/contenuti.php:642 inc/scuola.php:38
+msgid "Argomento"
+msgstr ""
+
+#: inc/contenuti.php:643
+msgid "Tutti"
+msgstr ""
+
+#: inc/contenuti.php:644
+msgid "Nessun articolo per questa combinazione: prova a togliere un filtro."
+msgstr ""
+
+#: inc/contenuti.php:657 inc/contenuti.php:808 inc/template-functions.php:461
+msgid "Contatti"
+msgstr ""
+
+#: inc/contenuti.php:658
+msgid "Ti rispondiamo entro 2 giorni lavorativi"
+msgstr ""
+
+#: inc/contenuti.php:661
+msgid "Siamo qui per te"
+msgstr ""
+
+#: inc/contenuti.php:662
+msgid ""
+"Una domanda su un prodotto, un ordine da controllare o un consiglio per il "
+"bucato? Scrivici o chiamaci: ti risponde il servizio clienti Perla."
+msgstr ""
+
+#: inc/contenuti.php:663
+msgid "Servizio clienti"
+msgstr ""
+
+#: inc/contenuti.php:666
+msgid "Orari"
+msgstr ""
+
+#: inc/contenuti.php:667
+msgid "Dal lunedì al venerdì, 9:00–13:00 e 14:00–18:00"
+msgstr ""
+
+#: inc/contenuti.php:669
+msgid "Apri in Google Maps"
+msgstr ""
+
+#: inc/contenuti.php:672
+msgid "Scrivici"
+msgstr ""
+
+#: inc/contenuti.php:673
+msgid "Compila il modulo: più dettagli ci dai, più precisa sarà la risposta."
+msgstr ""
+
+#: inc/contenuti.php:676
+msgid "Hai un’attività?"
+msgstr ""
+
+#: inc/contenuti.php:677
+msgid ""
+"Negozi, hotel, ristoranti e imprese di pulizia: scopri le condizioni "
+"dedicate ai professionisti."
+msgstr ""
+
+#: inc/contenuti.php:678
+msgid "Richiedi le condizioni B2B"
+msgstr ""
+
+#: inc/contenuti.php:696 inc/contenuti.php:809 inc/template-functions.php:457
+msgid "Domande frequenti"
+msgstr ""
+
+#: inc/contenuti.php:697
+msgid "Le risposte alle domande che ci fate più spesso"
+msgstr ""
+
+#: inc/contenuti.php:700
+msgid "Ordini e pagamenti"
+msgstr ""
+
+#: inc/contenuti.php:702
+msgid "Devo registrarmi per ordinare?"
+msgstr ""
+
+#: inc/contenuti.php:703
+msgid ""
+"No, puoi ordinare anche come ospite. Con un account ritrovi indirizzi e "
+"ordini passati e fai prima la volta successiva."
+msgstr ""
+
+#: inc/contenuti.php:706
+msgid "Come posso pagare?"
+msgstr ""
+
+#: inc/contenuti.php:707
+msgid ""
+"Con carta di credito o di debito, Apple Pay, Google Pay e PayPal. Il "
+"pagamento è protetto e non conserviamo i dati della tua carta."
+msgstr ""
+
+#: inc/contenuti.php:710
+msgid "C’è un ordine minimo?"
+msgstr ""
+
+#. translators: %d: numero minimo di pezzi
+#: inc/contenuti.php:712
+#, php-format
+msgid ""
+"Sì: ogni ordine deve contenere almeno %d pezzi, anche diversi tra loro. Un "
+"kit basta da solo."
+msgstr ""
+
+#: inc/contenuti.php:715
+msgid "Posso modificare o annullare un ordine?"
+msgstr ""
+
+#: inc/contenuti.php:716
+msgid ""
+"Se il pacco non è ancora partito sì: scrivici il prima possibile dalla "
+"pagina <a href=\"/contatti/\">Contatti</a> indicando il numero d’ordine."
+msgstr ""
+
+#: inc/contenuti.php:720
+msgid "Spedizioni e resi"
+msgstr ""
+
+#: inc/contenuti.php:722
+msgid "Quanto costa la spedizione?"
+msgstr ""
+
+#: inc/contenuti.php:723
+msgid ""
+"Dipende dal peso dell’ordine: trovi tutte le tariffe nella pagina <a href=\"/"
+"spedizioni-e-consegne/\">Spedizioni e consegne</a> e il costo esatto nel "
+"carrello, prima di pagare."
+msgstr ""
+
+#: inc/contenuti.php:726
+msgid "Quanto tempo ci mette il mio ordine?"
+msgstr ""
+
+#: inc/contenuti.php:727
+msgid ""
+"Prepariamo il pacco entro 1-2 giorni lavorativi e il corriere consegna di "
+"solito in 2-4 giorni lavorativi. Quando il pacco parte ti mandiamo un’email."
+msgstr ""
+
+#: inc/contenuti.php:730
+msgid "Devo ordinare grandi quantità: come faccio?"
+msgstr ""
+
+#. translators: %s: peso massimo in kg
+#: inc/contenuti.php:732
+#, php-format
+msgid ""
+"Online un ordine può pesare al massimo %s kg. Per quantità più grandi, o se "
+"hai un’attività, scrivici dal <a href=\"/#b2b\">modulo per le aziende</a>."
+msgstr ""
+
+#: inc/contenuti.php:735
+msgid "Posso restituire un prodotto?"
+msgstr ""
+
+#: inc/contenuti.php:736
+msgid ""
+"Hai 14 giorni dalla consegna per recedere dall’acquisto, con il modulo della "
+"pagina <a href=\"/recesso/\">Recesso</a>. Per motivi di igiene i flaconi "
+"aperti non si possono restituire, ma i prodotti difettosi o arrivati "
+"danneggiati li sostituiamo sempre."
+msgstr ""
+
+#: inc/contenuti.php:740
+msgid "Prodotti e uso"
+msgstr ""
+
+#: inc/contenuti.php:742
+msgid "Dove trovo gli ingredienti dei prodotti?"
+msgstr ""
+
+#: inc/contenuti.php:743
+msgid ""
+"Nella pagina <a href=\"/schede-ingredienti/\">Schede ingredienti</a> e nella "
+"scheda di ogni prodotto, alla voce «Ingredienti e sicurezza»."
+msgstr ""
+
+#: inc/contenuti.php:746
+msgid "Quanto detersivo devo usare?"
+msgstr ""
+
+#: inc/contenuti.php:747
+msgid ""
+"Segui il dosaggio in etichetta, che cambia con la durezza dell’acqua e con "
+"quanto sono sporchi i capi: di più non lava meglio. Trovi consigli pratici "
+"nella <a href=\"/scuola-del-pulito/\">Scuola del Pulito</a>."
+msgstr ""
+
+#: inc/contenuti.php:750
+msgid "I prodotti Perla vanno bene per la pelle sensibile?"
+msgstr ""
+
+#: inc/contenuti.php:751
+msgid ""
+"Le nostre formule nascono per pulire a fondo senza aggredire. Se hai "
+"allergie o una pelle molto sensibile controlla sempre la scheda ingredienti "
+"del prodotto."
+msgstr ""
+
+#: inc/contenuti.php:754
+msgid "Dove si producono i prodotti Perla?"
+msgstr ""
+
+#: inc/contenuti.php:755
+msgid ""
+"Nel nostro stabilimento di Giffoni Valle Piana, in provincia di Salerno. "
+"Leggi <a href=\"/la-nostra-storia/\">la nostra storia</a>."
+msgstr ""
+
+#: inc/contenuti.php:759
+msgid "Non hai trovato la risposta?"
+msgstr ""
+
+#: inc/contenuti.php:760
+msgid "Scrivici: ti rispondiamo entro 2 giorni lavorativi."
+msgstr ""
+
+#: inc/contenuti.php:761
+msgid "Contattaci"
+msgstr ""
+
+#: inc/contenuti.php:806 inc/template-functions.php:396
+#: inc/template-functions.php:439
+msgid "La nostra storia"
 msgstr ""
 
 #: inc/forms.php:18
@@ -871,119 +1358,148 @@ msgstr ""
 msgid "Nuova richiesta B2B dal sito"
 msgstr ""
 
-#: inc/forms.php:28
+#: inc/forms.php:29
 msgid "Richiesta inviata: ti ricontattiamo entro 2 giorni lavorativi."
 msgstr ""
 
-#: inc/forms.php:40 inc/forms.php:93 template-parts/sections/home/b2b.php:34
+#: inc/forms.php:41 inc/forms.php:79 inc/forms.php:140
+#: template-parts/sections/home/b2b.php:34
 msgid "Nome e cognome"
 msgstr ""
 
-#: inc/forms.php:44 template-parts/sections/home/b2b.php:35
+#: inc/forms.php:45 template-parts/sections/home/b2b.php:35
 msgid "Tipo di attività"
 msgstr ""
 
-#: inc/forms.php:48
+#: inc/forms.php:49
 msgid "Rivenditore / negozio"
 msgstr ""
 
-#: inc/forms.php:49
+#: inc/forms.php:50
 msgid "Grande distribuzione"
 msgstr ""
 
-#: inc/forms.php:50
+#: inc/forms.php:51
 msgid "Horeca"
 msgstr ""
 
-#: inc/forms.php:51
+#: inc/forms.php:52
 msgid "Impresa di pulizie"
 msgstr ""
 
-#: inc/forms.php:52
+#: inc/forms.php:53 inc/forms.php:102
 msgid "Altro"
 msgstr ""
 
-#: inc/forms.php:65 template-parts/sections/home/b2b.php:45
+#: inc/forms.php:66 inc/forms.php:111 template-parts/sections/home/b2b.php:45
 msgid "Messaggio"
 msgstr ""
 
-#: inc/forms.php:72
-msgid "Iscrizione newsletter"
+#: inc/forms.php:73
+msgid "Richiesta di contatto"
 msgstr ""
 
 #: inc/forms.php:74
+msgid "Nuovo messaggio dalla pagina Contatti"
+msgstr ""
+
+#: inc/forms.php:75
+msgid "Invia il messaggio"
+msgstr ""
+
+#: inc/forms.php:76
+msgid "Messaggio inviato: ti rispondiamo entro 2 giorni lavorativi."
+msgstr ""
+
+#: inc/forms.php:95
+msgid "Di cosa vuoi parlarci?"
+msgstr ""
+
+#: inc/forms.php:99
+msgid "Un prodotto"
+msgstr ""
+
+#: inc/forms.php:100
+msgid "Un ordine"
+msgstr ""
+
+#: inc/forms.php:101
+msgid "Rivenditori e aziende"
+msgstr ""
+
+#: inc/forms.php:106 inc/forms.php:151
+msgid "Numero d’ordine"
+msgstr ""
+
+#: inc/forms.php:119
+msgid "Iscrizione newsletter"
+msgstr ""
+
+#: inc/forms.php:121
 msgid "Benvenuta tra le Fatine del Pulito! Controlla la tua email."
 msgstr ""
 
-#: inc/forms.php:85 inc/forms.php:86
+#: inc/forms.php:132 inc/forms.php:133
 msgid "Recesso dal contratto"
 msgstr ""
 
-#: inc/forms.php:87 inc/woocommerce.php:328 inc/woocommerce.php:352
-#: inc/woocommerce.php:359
+#: inc/forms.php:134 inc/woocommerce.php:336 inc/woocommerce.php:360
+#: inc/woocommerce.php:367
 msgid "Recedi dal contratto qui"
 msgstr ""
 
-#: inc/forms.php:89
+#: inc/forms.php:136
 msgid "Conferma il recesso"
 msgstr ""
 
-#: inc/forms.php:90
+#: inc/forms.php:137
 msgid ""
 "Recesso inviato. Ti abbiamo mandato per email la conferma di ricezione con "
 "data e ora."
 msgstr ""
 
-#: inc/forms.php:98
+#: inc/forms.php:145
 msgid "Email (riceverai qui la conferma)"
 msgstr ""
 
-#: inc/forms.php:104
-msgid "Numero d’ordine"
-msgstr ""
-
-#: inc/forms.php:109
+#: inc/forms.php:156
 msgid "Data di ricezione della merce"
 msgstr ""
 
-#: inc/forms.php:113
+#: inc/forms.php:160
 msgid "Prodotti per cui recedi (vuoto: tutto l’ordine)"
 msgstr ""
 
-#: inc/forms.php:148
+#: inc/forms.php:195
 msgid "Invio non riuscito: controlla i campi e riprova."
 msgstr ""
 
-#: inc/forms.php:168
+#: inc/forms.php:215
 msgid "Invio non riuscito: riprova tra poco o scrivici via email."
 msgstr ""
 
-#: inc/forms.php:169
+#: inc/forms.php:216
 msgid "Invio in corso…"
 msgstr ""
 
-#: inc/forms.php:186
+#: inc/forms.php:233
 msgid "Lascia vuoto questo campo"
 msgstr ""
 
-#: inc/forms.php:255
-msgid "Sì"
-msgstr ""
-
 #. translators: %s: tipo di richiesta, es. Recesso dal contratto
-#: inc/forms.php:356
+#: inc/forms.php:403
 #, php-format
 msgid "Abbiamo ricevuto la tua richiesta: %s"
 msgstr ""
 
 #. translators: 1: data, 2: ora
-#: inc/forms.php:407
+#: inc/forms.php:454
 #, php-format
 msgid "%1$s alle %2$s"
 msgstr ""
 
 #. translators: %s: data e ora di ricezione
-#: inc/forms.php:421
+#: inc/forms.php:468
 #, php-format
 msgid ""
 "Abbiamo ricevuto la tua richiesta il %s. Ecco i dati che ci hai inviato:"
@@ -1043,6 +1559,114 @@ msgstr ""
 
 #: inc/richieste.php:232
 msgid "Non hai i permessi per esportare le richieste."
+msgstr ""
+
+#: inc/scuola.php:18
+msgid "Articolo"
+msgstr ""
+
+#: inc/scuola.php:19
+msgid "Nuovo articolo"
+msgstr ""
+
+#: inc/scuola.php:20
+msgid "Modifica articolo"
+msgstr ""
+
+#: inc/scuola.php:21 single-perla_articolo.php:92
+msgid "Tutti gli articoli"
+msgstr ""
+
+#: inc/scuola.php:74
+msgid "Bucato"
+msgstr ""
+
+#: inc/scuola.php:75
+msgid "Casa"
+msgstr ""
+
+#: inc/scuola.php:76
+msgid "Cucina"
+msgstr ""
+
+#: inc/scuola.php:77
+msgid "Bagno"
+msgstr ""
+
+#. translators: %d: numero
+#: inc/scuola.php:213
+#, php-format
+msgid "Prodotto usato %d"
+msgstr ""
+
+#: inc/scuola.php:229
+msgid "Articolo della Scuola"
+msgstr ""
+
+#: inc/scuola.php:232
+msgid "Riga d’anteprima nella card (vuota = inizio del testo)"
+msgstr ""
+
+#: inc/scuola.php:233
+msgid ""
+"Video verticale: link al file mp4 o a YouTube / TikTok (vuoto = immagine in "
+"evidenza)"
+msgstr ""
+
+#. translators: 1: chili, 2: email
+#: inc/spedizioni.php:175
+#, php-format
+msgid ""
+"Il tuo ordine supera i %1$s kg spedibili in un’unica consegna. Dividilo in "
+"più ordini oppure scrivici a %2$s."
+msgstr ""
+
+#. translators: 1: pezzi minimi, 2: pezzi mancanti
+#: inc/spedizioni.php:186
+#, php-format
+msgid "L’ordine minimo è di %1$d pezzi. Ne manca %2$d."
+msgid_plural "L’ordine minimo è di %1$d pezzi. Ne mancano %2$d."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/spedizioni.php:206 template-parts/components/cart-body.php:52
+#: template-parts/components/cart-body.php:54
+msgid "Vai alla cassa"
+msgstr ""
+
+#: inc/spedizioni.php:274
+msgid "Spedizione Perla (a peso)"
+msgstr ""
+
+#: inc/spedizioni.php:275
+msgid ""
+"Tariffe a peso, spedizione fissa dei kit e peso massimo: Impostazioni "
+"globali > Negozio."
+msgstr ""
+
+#: inc/spedizioni.php:279
+msgid "Nome mostrato al cliente"
+msgstr ""
+
+#: inc/spedizioni.php:281
+msgid "Corriere"
+msgstr ""
+
+#: inc/spedizioni.php:363
+msgid "Supplemento CAP disagiati"
+msgstr ""
+
+#: inc/spedizioni.php:365
+msgid "Supplemento isole"
+msgstr ""
+
+#: inc/spedizioni.php:390
+msgid "Contenuto del kit"
+msgstr ""
+
+#: inc/spedizioni.php:397 woocommerce/single-product.php:76
+#: woocommerce/single-product.php:236
+msgid "Formato"
 msgstr ""
 
 #: inc/template-functions.php:40
@@ -1122,255 +1746,308 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: inc/template-functions.php:341 inc/template-functions.php:531
-#: template-parts/sections/home/piu-amati.php:26
+#: inc/template-functions.php:342 inc/template-functions.php:562
+#: inc/template-functions.php:857 template-parts/sections/home/piu-amati.php:26
 #: template-parts/sections/home/piu-amati.php:27
 #: template-parts/sections/home/piu-amati.php:29
 msgid "Lavatrice"
 msgstr ""
 
-#: inc/template-functions.php:342 inc/template-functions.php:547
-#: template-parts/sections/home/piu-amati.php:28
+#: inc/template-functions.php:343 inc/template-functions.php:578
+#: inc/template-functions.php:844 template-parts/sections/home/piu-amati.php:28
 msgid "Ammorbidenti"
 msgstr ""
 
-#: inc/template-functions.php:343 inc/template-functions.php:563
+#: inc/template-functions.php:344 inc/template-functions.php:594
 msgid "Lady Perla Bucato"
 msgstr ""
 
-#: inc/template-functions.php:344 inc/template-functions.php:579
+#: inc/template-functions.php:345 inc/template-functions.php:610
+#: inc/template-functions.php:852
 msgid "Candeggine"
 msgstr ""
 
-#: inc/template-functions.php:345 inc/template-functions.php:595
+#: inc/template-functions.php:346 inc/template-functions.php:626
 msgid "Pavimenti"
 msgstr ""
 
-#: inc/template-functions.php:346 inc/template-functions.php:611
+#: inc/template-functions.php:347 inc/template-functions.php:642
 msgid "Spray multiuso"
 msgstr ""
 
-#: inc/template-functions.php:347 inc/template-functions.php:627
+#: inc/template-functions.php:348 inc/template-functions.php:658
 msgid "Cura della casa"
 msgstr ""
 
-#: inc/template-functions.php:374 inc/template-functions.php:416
+#: inc/template-functions.php:375 inc/template-functions.php:417
 msgid "Prodotti"
 msgstr ""
 
-#: inc/template-functions.php:387
-msgid "Kit & Novità"
-msgstr ""
-
-#: inc/template-functions.php:391 inc/template-functions.php:442
-msgid "Scuola del Pulito"
-msgstr ""
-
-#: inc/template-functions.php:395 inc/template-functions.php:438
-msgid "La nostra storia"
-msgstr ""
-
-#: inc/template-functions.php:399 inc/template-functions.php:428
-msgid "Schede ingredienti"
-msgstr ""
-
-#: inc/template-functions.php:420
+#: inc/template-functions.php:421
 msgid "Categorie"
 msgstr ""
 
-#: inc/template-functions.php:424
-msgid "Kit e abbonamenti"
+#: inc/template-functions.php:425
+msgid "Kit e novità"
 msgstr ""
 
-#: inc/template-functions.php:434
+#: inc/template-functions.php:435
 msgid "Perla"
 msgstr ""
 
-#: inc/template-functions.php:446
-msgid "Contatti"
+#: inc/template-functions.php:449
+msgid "Aiuto"
+msgstr ""
+
+#: inc/template-functions.php:453
+msgid "Spedizioni e consegne"
 msgstr ""
 
 #. translators: %d: numero di prodotti nel carrello
-#: inc/template-functions.php:498
+#: inc/template-functions.php:529
 #, php-format
 msgid "Carrello, %d prodotto"
 msgid_plural "Carrello, %d prodotti"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/template-functions.php:532
+#: inc/template-functions.php:563
 msgid "<b>Lavatrice</b>"
 msgstr ""
 
-#: inc/template-functions.php:534
+#: inc/template-functions.php:565
 msgid ""
 "Detersivi igienizzanti per la lavatrice, attivi già a freddo, in tante "
 "profumazioni: dal Classico al Marsiglia, fino ai formati convenienza da 60 "
 "lavaggi."
 msgstr ""
 
-#: inc/template-functions.php:538
+#: inc/template-functions.php:569
 msgid "Domande frequenti sui detersivi lavatrice"
 msgstr ""
 
-#: inc/template-functions.php:540
+#: inc/template-functions.php:571
 msgid "Il detersivo Perla funziona anche a freddo?"
 msgstr ""
 
-#: inc/template-functions.php:541
+#: inc/template-functions.php:572
 msgid "Quanto detersivo devo usare per ogni lavaggio?"
 msgstr ""
 
-#: inc/template-functions.php:542
+#: inc/template-functions.php:573
 msgid "Qual è la differenza tra le profumazioni?"
 msgstr ""
 
-#: inc/template-functions.php:548
+#: inc/template-functions.php:579
 msgid "<b>Ammorbidenti</b>"
 msgstr ""
 
-#: inc/template-functions.php:550
+#: inc/template-functions.php:581
 msgid ""
 "Morbidezza avvolgente e profumo intenso, dalle fragranze di sempre alle "
 "edizioni limitate come Incanto Stellato."
 msgstr ""
 
-#: inc/template-functions.php:554
+#: inc/template-functions.php:585
 msgid "Domande frequenti sugli ammorbidenti"
 msgstr ""
 
-#: inc/template-functions.php:556
+#: inc/template-functions.php:587
 msgid "Quanto ammorbidente devo usare?"
 msgstr ""
 
-#: inc/template-functions.php:557 inc/template-functions.php:574
+#: inc/template-functions.php:588 inc/template-functions.php:605
 msgid "Qual è la differenza tra le fragranze?"
 msgstr ""
 
-#: inc/template-functions.php:558
+#: inc/template-functions.php:589
 msgid "Le edizioni limitate restano disponibili?"
 msgstr ""
 
-#: inc/template-functions.php:564
+#: inc/template-functions.php:595
 msgid "<b>Lady Perla</b> Bucato"
 msgstr ""
 
-#: inc/template-functions.php:566
+#: inc/template-functions.php:597
 msgid ""
 "La linea Lady Perla per il bucato: il profumo con la scia e una morbidezza "
 "avvolgente."
 msgstr ""
 
-#: inc/template-functions.php:570
+#: inc/template-functions.php:601
 msgid "Domande frequenti su Lady Perla"
 msgstr ""
 
-#: inc/template-functions.php:572
+#: inc/template-functions.php:603
 msgid "Che differenza c’è tra Lady Perla e gli ammorbidenti Perla?"
 msgstr ""
 
-#: inc/template-functions.php:573 inc/template-functions.php:606
+#: inc/template-functions.php:604 inc/template-functions.php:637
 msgid "Quanto prodotto devo usare?"
 msgstr ""
 
-#: inc/template-functions.php:580
+#: inc/template-functions.php:611
 msgid "<b>Candeggine</b>"
 msgstr ""
 
-#: inc/template-functions.php:582
+#: inc/template-functions.php:613
 msgid ""
 "Candeggine e additivi per bucato e casa: igienizzano, smacchiano e "
 "sbiancano, anche in gel e in spray."
 msgstr ""
 
-#: inc/template-functions.php:586
+#: inc/template-functions.php:617
 msgid "Domande frequenti sulle candeggine"
 msgstr ""
 
-#: inc/template-functions.php:588
+#: inc/template-functions.php:619
 msgid "Posso usare la candeggina sui capi colorati?"
 msgstr ""
 
-#: inc/template-functions.php:589
+#: inc/template-functions.php:620
 msgid "Che differenza c’è tra candeggina e additivo igienizzante?"
 msgstr ""
 
-#: inc/template-functions.php:590
+#: inc/template-functions.php:621
 msgid "Come si usa la candeggina in gel?"
 msgstr ""
 
-#: inc/template-functions.php:596
+#: inc/template-functions.php:627
 msgid "<b>Pavimenti</b>"
 msgstr ""
 
-#: inc/template-functions.php:598
+#: inc/template-functions.php:629
 msgid ""
 "Detergenti per pavimenti con alcol, per un pulito brillante senza "
 "risciacquo, in tante profumazioni e nei formati grandi."
 msgstr ""
 
-#: inc/template-functions.php:602
+#: inc/template-functions.php:633
 msgid "Domande frequenti sui detergenti pavimenti"
 msgstr ""
 
-#: inc/template-functions.php:604
+#: inc/template-functions.php:635
 msgid "Bisogna risciacquare dopo il lavaggio?"
 msgstr ""
 
-#: inc/template-functions.php:605
+#: inc/template-functions.php:636
 msgid "Su quali pavimenti posso usarli?"
 msgstr ""
 
-#: inc/template-functions.php:612
+#: inc/template-functions.php:643
 msgid "Spray <b>multiuso</b>"
 msgstr ""
 
-#: inc/template-functions.php:614
+#: inc/template-functions.php:645
 msgid ""
 "Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e "
 "igienizzano."
 msgstr ""
 
-#: inc/template-functions.php:618
+#: inc/template-functions.php:649
 msgid "Domande frequenti sugli spray"
 msgstr ""
 
-#: inc/template-functions.php:620
+#: inc/template-functions.php:651
 msgid "Su quali superfici posso usare gli spray?"
 msgstr ""
 
-#: inc/template-functions.php:621
+#: inc/template-functions.php:652
 msgid "Gli spray funzionano anche capovolti?"
 msgstr ""
 
-#: inc/template-functions.php:622
+#: inc/template-functions.php:653
 msgid "Come si usa l’anticalcare?"
 msgstr ""
 
-#: inc/template-functions.php:628
+#: inc/template-functions.php:659
 msgid "Cura della <b>casa</b>"
 msgstr ""
 
-#: inc/template-functions.php:630
+#: inc/template-functions.php:661
 msgid ""
 "Piatti, bagno, scarichi e ferro da stiro: i prodotti Perla per la cura di "
 "tutta la casa."
 msgstr ""
 
-#: inc/template-functions.php:634
+#: inc/template-functions.php:665
 msgid "Domande frequenti sulla cura della casa"
 msgstr ""
 
-#: inc/template-functions.php:636
+#: inc/template-functions.php:667
 msgid "Come si usa il disgorgante gel?"
 msgstr ""
 
-#: inc/template-functions.php:637
+#: inc/template-functions.php:668
 msgid "Posso usare l’acqua demineralizzata nel ferro da stiro?"
 msgstr ""
 
-#: inc/template-functions.php:638
+#: inc/template-functions.php:669
 msgid "Ogni quanto devo usare l’anticalcare?"
+msgstr ""
+
+#: inc/template-functions.php:845
+msgid "Lady Perla Ammorbidente Blu Oceano"
+msgstr ""
+
+#: inc/template-functions.php:846
+msgid "Lady Perla Ammorbidente Fresco Polare"
+msgstr ""
+
+#: inc/template-functions.php:847
+msgid "Lady Perla Ammorbidente Polvere di Stelle"
+msgstr ""
+
+#: inc/template-functions.php:848
+msgid "Perla Ammorbidente Bianco Latte"
+msgstr ""
+
+#: inc/template-functions.php:849
+msgid "Perla Ammorbidente Bosco Incantato"
+msgstr ""
+
+#: inc/template-functions.php:850
+msgid "Perla Ammorbidente Magico Fior di Loto"
+msgstr ""
+
+#: inc/template-functions.php:853
+msgid "Candeggina Delicata Alpina"
+msgstr ""
+
+#: inc/template-functions.php:854
+msgid "Candeggina Delicata"
+msgstr ""
+
+#: inc/template-functions.php:855
+msgid "Candeggina Gel"
+msgstr ""
+
+#: inc/template-functions.php:858
+msgid "Lavatrice More e Muschio – 37 dosi"
+msgstr ""
+
+#: inc/template-functions.php:859
+msgid "Lavatrice Multicolor – 37 dosi"
+msgstr ""
+
+#: inc/template-functions.php:860
+msgid "Lavatrice Nero Vivo – 33 dosi"
+msgstr ""
+
+#: inc/template-functions.php:861
+msgid "Lavatrice Sapone Gel"
+msgstr ""
+
+#: inc/template-functions.php:863
+msgid "Altri prodotti"
+msgstr ""
+
+#: inc/template-functions.php:864
+msgid "Ammoniaca Professionale"
+msgstr ""
+
+#: inc/template-functions.php:865
+msgid "Additivo Igienizzante Bucato"
 msgstr ""
 
 #: inc/template-tags.php:44
@@ -1412,14 +2089,48 @@ msgstr ""
 msgid "Older posts"
 msgstr ""
 
-#: inc/woocommerce.php:348
+#: inc/woocommerce.php:270
+msgid "da"
+msgstr ""
+
+#: inc/woocommerce.php:278 woocommerce/single-product.php:229
+msgid "Presto disponibile online"
+msgstr ""
+
+#: inc/woocommerce.php:356
 msgid ""
 "Hai 14 giorni dalla consegna per recedere dal contratto, senza dare "
 "spiegazioni."
 msgstr ""
 
+#: page-contatti.php:60 page-schede-ingredienti.php:30
+msgid "(si apre in una nuova scheda)"
+msgstr ""
+
+#: page-scuola-del-pulito.php:51
+msgid "Articoli"
+msgstr ""
+
 #: search.php:23 template-parts/content/content-none.php:22
 msgid "Search results for:"
+msgstr ""
+
+#: single-perla_articolo.php:36 woocommerce/archive-product.php:46
+#: woocommerce/single-product.php:95
+msgid "Percorso"
+msgstr ""
+
+#: single-perla_articolo.php:38 woocommerce/archive-product.php:47
+#: woocommerce/single-product.php:97
+msgid "Home"
+msgstr ""
+
+#: single-perla_articolo.php:72
+msgid "Prodotti usati"
+msgstr ""
+
+#: single-perla_articolo.php:91
+msgid "Leggi anche"
 msgstr ""
 
 #: single.php:26
@@ -1459,27 +2170,19 @@ msgid "Subtotale"
 msgstr ""
 
 #: template-parts/components/cart-body.php:48
-msgid "Spedizione e sconti calcolati alla cassa."
-msgstr ""
-
-#: template-parts/components/cart-body.php:49
-msgid "Vai alla cassa"
-msgstr ""
-
-#: template-parts/components/cart-body.php:50
-msgid "Continua lo shopping"
-msgstr ""
-
-#: template-parts/components/cart-body.php:55
-msgid "Il carrello è vuoto"
+msgid "Spedizione calcolata alla cassa."
 msgstr ""
 
 #: template-parts/components/cart-body.php:56
-msgid "Aggiungi i tuoi prodotti Perla preferiti."
+msgid "Continua lo shopping"
 msgstr ""
 
-#: template-parts/components/cart-body.php:57
-msgid "Scopri i prodotti"
+#: template-parts/components/cart-body.php:61
+msgid "Il carrello è vuoto"
+msgstr ""
+
+#: template-parts/components/cart-body.php:62
+msgid "Aggiungi i tuoi prodotti Perla preferiti."
 msgstr ""
 
 #: template-parts/components/cart-panel.php:14
@@ -1490,27 +2193,62 @@ msgstr ""
 msgid "Chiudi il carrello"
 msgstr ""
 
+#: template-parts/components/fatine.php:23
 #: template-parts/components/newsletter.php:19
-#: template-parts/sections/home/scuola.php:63
 msgid "Inserisci un indirizzo email valido."
 msgstr ""
 
+#: template-parts/components/fatine.php:23
 #: template-parts/components/newsletter.php:19
-#: template-parts/sections/home/scuola.php:63
 msgid "Per iscriverti serve il consenso alla privacy."
+msgstr ""
+
+#: template-parts/components/fatine.php:38
+msgid "Foto della community"
+msgstr ""
+
+#. translators: %d: numero
+#: template-parts/components/fatine.php:53
+#, php-format
+msgid "Foto %d della community #fatinedelpulito"
+msgstr ""
+
+#. translators: %d: pezzi
+#: template-parts/components/kit-card.php:24 woocommerce/single-product.php:84
+#, php-format
+msgid "%d pezzo"
+msgid_plural "%d pezzi"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: costo della spedizione
+#: template-parts/components/kit-card.php:28
+#, php-format
+msgid "spedizione fissa %s"
+msgstr ""
+
+#: template-parts/components/kit-card.php:50
+#: template-parts/sections/home/kit.php:54 woocommerce/single-product.php:188
+msgid "Nel kit"
+msgstr ""
+
+#. translators: %s: nome del kit
+#. translators: %s: nome del prodotto
+#: template-parts/components/kit-card.php:63
+#: template-parts/components/prodotto-card.php:25
+#: woocommerce/content-product.php:18
+#, php-format
+msgid "Aggiungi al carrello: %s"
+msgstr ""
+
+#: template-parts/components/kit-card.php:69
+msgid "Scopri il kit"
 msgstr ""
 
 #. translators: %s: data dell'ultima modifica
 #: template-parts/components/page-testo.php:27
 #, php-format
 msgid "Ultimo aggiornamento: %s"
-msgstr ""
-
-#. translators: %s: nome del prodotto
-#: template-parts/components/prodotto-card.php:25
-#: woocommerce/content-product.php:18
-#, php-format
-msgid "Aggiungi al carrello: %s"
 msgstr ""
 
 #: template-parts/components/richiesta-form.php:24
@@ -1624,7 +2362,7 @@ msgstr ""
 msgid "Rispondi"
 msgstr ""
 
-#: template-parts/layout/footer-content.php:36
+#: template-parts/layout/footer-content.php:37
 msgid "Perla sui social"
 msgstr ""
 
@@ -1644,19 +2382,19 @@ msgstr ""
 msgid "Mostra le categorie"
 msgstr ""
 
-#: template-parts/layout/header-content.php:17
+#: template-parts/layout/header-content.php:19
 msgid "Perla, torna alla home"
 msgstr ""
 
-#: template-parts/layout/header-content.php:30
+#: template-parts/layout/header-content.php:32
 msgid "Principale"
 msgstr ""
 
-#: template-parts/layout/header-content.php:52
+#: template-parts/layout/header-content.php:54
 msgid "Il mio account"
 msgstr ""
 
-#: template-parts/layout/header-content.php:61
+#: template-parts/layout/header-content.php:63
 msgid "Apri il menu"
 msgstr ""
 
@@ -1691,10 +2429,6 @@ msgstr ""
 
 #: template-parts/sections/home/hero.php:121
 msgid "Scorri alla sezione successiva"
-msgstr ""
-
-#: template-parts/sections/home/kit.php:54
-msgid "Nel kit"
 msgstr ""
 
 #: template-parts/sections/home/kit.php:81
@@ -1737,18 +2471,6 @@ msgstr ""
 msgid "Perla Lavatrice Igienizzante Tropical"
 msgstr ""
 
-#: template-parts/sections/home/scuola.php:78
-msgid "Contenuti della community (da inserire)"
-msgstr ""
-
-#: woocommerce/archive-product.php:46 woocommerce/single-product.php:54
-msgid "Percorso"
-msgstr ""
-
-#: woocommerce/archive-product.php:47 woocommerce/single-product.php:56
-msgid "Home"
-msgstr ""
-
 #: woocommerce/archive-product.php:63
 msgid "Categorie prodotti"
 msgstr ""
@@ -1765,88 +2487,97 @@ msgstr[1] ""
 msgid "Non ci sono ancora prodotti."
 msgstr ""
 
-#: woocommerce/single-product.php:38
-msgid "Formato"
+#. translators: %s: nome del prodotto
+#: woocommerce/content-product.php:46
+#, php-format
+msgid "Scegli il formato: %s"
 msgstr ""
 
-#: woocommerce/single-product.php:39
+#: woocommerce/single-product.php:77
 msgid "Peso"
 msgstr ""
 
-#: woocommerce/single-product.php:40
+#: woocommerce/single-product.php:78
 msgid "Lavaggi"
 msgstr ""
 
-#: woocommerce/single-product.php:42
+#: woocommerce/single-product.php:80
 msgid "Categoria"
 msgstr ""
 
 #. translators: %d: lavaggi
-#: woocommerce/single-product.php:45 woocommerce/single-product.php:160
+#: woocommerce/single-product.php:86 woocommerce/single-product.php:221
+#: woocommerce/single-product.php:240
 #, php-format
 msgid "%d lavaggio"
 msgid_plural "%d lavaggi"
 msgstr[0] ""
 msgstr[1] ""
 
-#: woocommerce/single-product.php:87
+#: woocommerce/single-product.php:128
 msgid "Altre immagini"
 msgstr ""
 
 #. translators: %s: prezzo a lavaggio
-#: woocommerce/single-product.php:135
+#: woocommerce/single-product.php:177
 #, php-format
 msgid "%s a lavaggio"
 msgstr ""
 
-#: woocommerce/single-product.php:170
+#: woocommerce/single-product.php:260
 msgid "Come vuoi riceverlo?"
 msgstr ""
 
-#: woocommerce/single-product.php:188
+#: woocommerce/single-product.php:279
 msgid "Diminuisci quantità"
 msgstr ""
 
-#: woocommerce/single-product.php:189
+#: woocommerce/single-product.php:280
 msgid "Quantità"
 msgstr ""
 
-#: woocommerce/single-product.php:191
+#: woocommerce/single-product.php:282
 msgid "Aumenta quantità"
 msgstr ""
 
-#: woocommerce/single-product.php:243
+#. translators: %s: costo della spedizione
+#: woocommerce/single-product.php:298
+#, php-format
+msgid "Spedizione fissa %s"
+msgstr ""
+
+#: woocommerce/single-product.php:346
 msgid "Tutto quello che c’è da <span>sapere</span>"
 msgstr ""
 
-#: woocommerce/single-product.php:253
+#: woocommerce/single-product.php:356
 msgid "Ingredienti e sicurezza"
 msgstr ""
 
-#: woocommerce/single-product.php:255
+#: woocommerce/single-product.php:358
 msgid ""
 "Allergeni e composizione sono riportati in etichetta e nella scheda del "
 "prodotto."
 msgstr ""
 
-#: woocommerce/single-product.php:257
+#: woocommerce/single-product.php:360
 msgid "Scarica la scheda composizione (PDF)"
 msgstr ""
 
-#: woocommerce/single-product.php:265
+#: woocommerce/single-product.php:366
 msgid "Informazioni aggiuntive"
 msgstr ""
 
-#: woocommerce/single-product.php:281
+#: woocommerce/single-product.php:382
 msgid "Scopri anche"
 msgstr ""
 
 #. translators: %s: categoria
-#: woocommerce/single-product.php:284
+#: woocommerce/single-product.php:385
 #, php-format
 msgid "Vedi tutti: %s"
 msgstr ""
 
-#: woocommerce/single-product.php:314
+#: woocommerce/single-product.php:415
 msgid "Aggiungi"
 msgstr ""

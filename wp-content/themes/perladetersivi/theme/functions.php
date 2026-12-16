@@ -7,7 +7,7 @@
 
 if ( ! defined( 'PERLADETERSIVI_VERSION' ) ) {
 	// `npm run bundle` lo sostituisce con un timestamp nello zip.
-	define( 'PERLADETERSIVI_VERSION', '0.1.4' );
+	define( 'PERLADETERSIVI_VERSION', '0.1.7' );
 }
 
 if ( ! defined( 'PERLADETERSIVI_TYPOGRAPHY_CLASSES' ) ) {

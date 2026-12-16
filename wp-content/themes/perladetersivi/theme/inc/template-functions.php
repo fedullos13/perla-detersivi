@@ -443,9 +443,23 @@ function perladetersivi_menu_footer() {
 						'title' => __( 'Scuola del Pulito', 'perladetersivi' ),
 						'url'   => perladetersivi_url( '/scuola-del-pulito/' ),
 					),
+				),
+			),
+			array(
+				'title'    => __( 'Aiuto', 'perladetersivi' ),
+				'url'      => '#',
+				'children' => array(
+					array(
+						'title' => __( 'Spedizioni e consegne', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/spedizioni-e-consegne/' ),
+					),
+					array(
+						'title' => __( 'Domande frequenti', 'perladetersivi' ),
+						'url'   => perladetersivi_url( '/domande-frequenti/' ),
+					),
 					array(
 						'title' => __( 'Contatti', 'perladetersivi' ),
-						'url'   => perladetersivi_url( '#b2b' ),
+						'url'   => perladetersivi_url( '/contatti/' ),
 					),
 				),
 			),
@@ -785,6 +799,7 @@ function perladetersivi_pagine_testo() {
 		'condizioni-di-vendita'          => array(),
 		'recesso'                        => array( 'modulo' => 'recesso' ),
 		'dichiarazione-di-accessibilita' => array(),
+		'spedizioni-e-consegne'          => array( 'aggiornato' => '2026-12-16' ),
 	);
 	foreach ( $pagine as $slug => $pagina ) {
 		$pagine[ $slug ] += array(

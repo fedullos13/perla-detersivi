@@ -1,12 +1,12 @@
 <?php
 /**
- * Crea le pagine di testo e imposta privacy, termini ed email del negozio (una tantum, poi da cancellare).
+ * Crea le pagine di testo, Contatti e Domande frequenti, imposta privacy, termini ed email del negozio (una tantum, poi da cancellare).
  *
  * Va caricato nella root di WordPress e aperto da admin: mostra l'anteprima, poi "Applica".
  * Fare prima un backup.
  *
- * 1. Pagine di testo (perladetersivi_pagine_testo() del tema), vuote: finché l'editor è vuoto
- *    la pagina mostra il testo del tema. Le pagine che esistono già non vengono toccate.
+ * 1. Pagine di testo (perladetersivi_pagine_testo() del tema), Contatti e Domande frequenti, vuote: finché l'editor
+ *    e i campi sono vuoti la pagina mostra i testi del tema. Le pagine che esistono già non vengono toccate.
  * 2. Pagina della privacy di WordPress, pagina dei termini di WooCommerce, fuso orario.
  * 3. Email di WooCommerce: mittente e colori Perla.
  *
@@ -26,7 +26,7 @@ if ( ! function_exists( 'perladetersivi_pagine_testo' ) ) {
 }
 
 /**
- * Titoli delle pagine di testo.
+ * Titoli delle pagine da creare.
  */
 function perla_titoli() {
 	return array(
@@ -35,6 +35,9 @@ function perla_titoli() {
 		'condizioni-di-vendita'          => 'Condizioni di vendita',
 		'recesso'                        => 'Recesso',
 		'dichiarazione-di-accessibilita' => 'Dichiarazione di accessibilità',
+		'spedizioni-e-consegne'          => 'Spedizioni e consegne',
+		'contatti'                       => 'Contatti',
+		'domande-frequenti'              => 'Domande frequenti',
 	);
 }
 

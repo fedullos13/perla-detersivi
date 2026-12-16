@@ -54,7 +54,7 @@ function perla_titolo( $titolo ) {
 }
 
 /**
- * Descrizioni delle pagine (di testo, Kit & Novità, Schede ingredienti, Storia, Scuola).
+ * Descrizioni delle pagine (di testo, Kit & Novità, Schede ingredienti, Storia, Scuola, Contatti, Domande frequenti).
  */
 function perla_descrizioni_testo() {
 	return array(
@@ -67,6 +67,9 @@ function perla_descrizioni_testo() {
 		'kit'                            => 'Le novità Perla e i kit a prezzo unico con spedizione fissa: bucato, ammorbidenti concentrati e combo lavatrice + ammorbidente.',
 		'la-nostra-storia'               => 'Perla, 75 anni di pulito di madre in figlia: la famiglia, le tappe, lo stabilimento di Giffoni Valle Piana e il metodo.',
 		'scuola-del-pulito'              => 'La Scuola del Pulito Perla: guide brevi, tutorial e miti da sfatare per lavare, smacchiare e pulire casa nel modo giusto.',
+		'contatti'                       => 'Contatta Perla Detersivi: servizio clienti, ordini e rivenditori, telefono e indirizzo dello stabilimento di Giffoni Valle Piana.',
+		'spedizioni-e-consegne'          => 'Spedizioni Perla in tutta Italia: costi in base al peso, ordine minimo, supplementi per le isole e tempi di consegna.',
+		'domande-frequenti'              => 'Le domande più frequenti su ordini, pagamenti, spedizioni, resi e uso dei prodotti Perla Detersivi.',
 	);
 }
 

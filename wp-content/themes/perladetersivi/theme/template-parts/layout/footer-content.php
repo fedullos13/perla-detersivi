@@ -21,7 +21,8 @@ $perladetersivi_heading = 'font-sans text-sm font-bold tracking-[0.12em] text-wh
 		<span class="bubble bubble-bob absolute bottom-24 left-[3%] size-12" aria-hidden="true"></span>
 	</div>
 	<div class="wrap relative z-10">
-		<div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(3,1fr)]">
+		<?php $perladetersivi_columns = perladetersivi_menu_footer(); ?>
+		<div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(var(--cols),1fr)]" style="--cols:<?php echo (int) count( $perladetersivi_columns ) + 1; ?>">
 			<div>
 				<?php
 				perladetersivi_img(
@@ -43,7 +44,7 @@ $perladetersivi_heading = 'font-sans text-sm font-bold tracking-[0.12em] text-wh
 					<?php endforeach; ?>
 				</ul>
 			</div>
-			<?php foreach ( perladetersivi_menu_footer() as $perladetersivi_column ) : ?>
+			<?php foreach ( $perladetersivi_columns as $perladetersivi_column ) : ?>
 				<nav aria-label="<?php echo esc_attr( $perladetersivi_column['title'] ); ?>">
 					<h2 class="<?php echo esc_attr( $perladetersivi_heading ); ?>"><?php echo esc_html( $perladetersivi_column['title'] ); ?></h2>
 					<ul class="mt-4 space-y-2.5">

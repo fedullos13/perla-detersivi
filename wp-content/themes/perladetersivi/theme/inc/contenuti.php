@@ -171,7 +171,7 @@ function perladetersivi_contenuti_home() {
 				'titolo_2'        => __( 'Stellato', 'perladetersivi' ),
 				'testo'           => __( 'L’ammorbidente 2in1 delle feste: entri in casa e la scia ti accoglie. Profumo che dura, bucato morbido, 37 lavaggi.', 'perladetersivi' ),
 				'cta_label'       => __( 'Scopri Incanto Stellato', 'perladetersivi' ),
-				'cta_link'        => '#',
+				'cta_link'        => '/negozio/ammorbidenti/ammorbidente-incanto-stellato/',
 				'cta2_label'      => __( 'Tutte le novità', 'perladetersivi' ),
 				'cta2_link'       => '/kit/',
 				'punto_1'         => __( 'Profumo persistente', 'perladetersivi' ),
@@ -315,19 +315,19 @@ function perladetersivi_contenuti_home() {
 				'sopratitolo' => __( 'Perla ti spiega in 30 secondi', 'perladetersivi' ),
 				'titolo'      => __( 'Quanto detersivo serve davvero?', 'perladetersivi' ),
 				'testo'       => __( 'Come si legge il dosaggio e perché “di più” non lava meglio.', 'perladetersivi' ),
-				'link'        => '#',
+				'link'        => '/scuola-del-pulito/',
 			),
 			2              => array(
 				'sopratitolo' => __( 'Miti da sfatare', 'perladetersivi' ),
 				'titolo'      => __( 'Più schiuma = più pulito?', 'perladetersivi' ),
 				'testo'       => __( 'No. Ti spieghiamo cosa fa davvero la schiuma in lavatrice.', 'perladetersivi' ),
-				'link'        => '#',
+				'link'        => '/scuola-del-pulito/',
 			),
 			3              => array(
 				'sopratitolo' => __( 'Respira il pulito', 'perladetersivi' ),
 				'titolo'      => __( 'Profumo forte = bucato sano?', 'perladetersivi' ),
 				'testo'       => __( 'Dietro le quinte della chimica del pulito, senza paura.', 'perladetersivi' ),
-				'link'        => '#',
+				'link'        => '/scuola-del-pulito/',
 			),
 			'community'    => array(
 				'titolo'      => __( 'Diventa una Fatina del Pulito', 'perladetersivi' ),
@@ -353,7 +353,7 @@ function perladetersivi_contenuti_home() {
 				'testo'  => __( 'Una famiglia con la pelle sensibile cerca un pulito efficace ma non aggressivo.', 'perladetersivi' ),
 			),
 			2             => array(
-				'anno'   => '',
+				'anno'   => __( 'Anni ’80', 'perladetersivi' ),
 				'titolo' => __( 'Di generazione in generazione', 'perladetersivi' ),
 				'testo'  => __( 'Il sapere del pulito passa dai genitori ai figli, e ai figli dei figli.', 'perladetersivi' ),
 			),
@@ -552,7 +552,7 @@ function perladetersivi_contenuti_schede() {
 }
 
 /**
- * Pagina La nostra storia. Testi da Ilaria: stringa vuota = segnaposto.
+ * Pagina La nostra storia. Testi e foto di partenza, da sostituire con quelli di Ilaria.
  *
  * @return array
  */
@@ -562,57 +562,57 @@ function perladetersivi_contenuti_storia() {
 	return array(
 		'apertura'     => array(
 			'titolo'       => __( '75 anni di pulito, <span>di madre in figlia</span>', 'perladetersivi' ),
-			'sottotitolo'  => '',
+			'sottotitolo'  => __( 'Una famiglia, uno stabilimento nel cuore della Campania e un’idea semplice: un pulito che si prende cura di chi lo usa.', 'perladetersivi' ),
 			'immagine_alt' => __( 'La famiglia e lo stabilimento Perla', 'perladetersivi' ),
-			'immagine'     => perladetersivi_media(),
+			'immagine'     => perladetersivi_media( 'segnaposto-orizzontale.webp' ),
 		),
 		'racconto'     => array(
-			'titolo'         => '',
-			'colonna_1'      => '',
-			'colonna_2'      => '',
+			'titolo'         => __( 'Tutto è cominciato in casa', 'perladetersivi' ),
+			'colonna_1'      => __( 'Perla nasce da un’esigenza di famiglia: una pelle sensibile che non sopportava i detersivi troppo aggressivi. Da lì la ricerca di un pulito diverso, deciso con lo sporco e gentile con chi indossa i capi ogni giorno.', 'perladetersivi' ),
+			'colonna_2'      => __( 'Quel sapere non è rimasto chiuso in un cassetto. È passato dai genitori ai figli e dai figli ai nipoti, come una ricetta di casa: le dosi giuste, i profumi che restano, l’attenzione ai tessuti. Ogni formula Perla nasce ancora così.', 'perladetersivi' ),
 			'immagine_1_alt' => __( 'Foto d’archivio della famiglia', 'perladetersivi' ),
-			'immagine_1'     => perladetersivi_media(),
+			'immagine_1'     => perladetersivi_media( 'segnaposto.webp' ),
 			'immagine_2_alt' => __( 'Foto d’archivio', 'perladetersivi' ),
-			'immagine_2'     => perladetersivi_media(),
+			'immagine_2'     => perladetersivi_media( 'segnaposto.webp' ),
 		),
 		'timeline'     => array( 'titolo' => __( 'Le tappe', 'perladetersivi' ) )
 			+ array_intersect_key( $home['storia'], array_flip( array( 1, 2, 3, 4 ) ) ),
 		'stabilimento' => array(
 			'titolo'       => __( 'Lo stabilimento', 'perladetersivi' ),
-			'testo'        => '',
+			'testo'        => __( 'A Giffoni Valle Piana, in provincia di Salerno, studiamo e produciamo ogni formula Perla. Dalla scelta delle materie prime al controllo di ogni lotto seguiamo tutto da vicino, per portare nelle case prodotti di cui rispondiamo in prima persona.', 'perladetersivi' ),
 			'immagine_alt' => __( 'Lo stabilimento di Giffoni Valle Piana', 'perladetersivi' ),
-			'immagine'     => perladetersivi_media(),
+			'immagine'     => perladetersivi_media( 'segnaposto.webp' ),
 			1              => array(
-				'numero'    => '',
-				'etichetta' => '',
+				'numero'    => '75',
+				'etichetta' => __( 'anni di esperienza', 'perladetersivi' ),
 			),
 			2              => array(
-				'numero'    => '',
-				'etichetta' => '',
+				'numero'    => '50+',
+				'etichetta' => __( 'prodotti per la casa', 'perladetersivi' ),
 			),
 			3              => array(
-				'numero'    => '',
-				'etichetta' => '',
+				'numero'    => '7',
+				'etichetta' => __( 'linee di prodotto', 'perladetersivi' ),
 			),
 		),
 		'metodo'       => array(
 			'titolo' => __( 'Il metodo', 'perladetersivi' ),
 			1        => array(
 				'titolo' => __( 'Cura', 'perladetersivi' ),
-				'testo'  => '',
+				'testo'  => __( 'Formule pensate per la pelle e per i tessuti: puliscono a fondo senza aggredire, lavaggio dopo lavaggio.', 'perladetersivi' ),
 			),
 			2        => array(
 				'titolo' => __( 'Efficacia', 'perladetersivi' ),
-				'testo'  => '',
+				'testo'  => __( 'Ogni prodotto è provato sullo sporco di tutti i giorni, alle dosi che trovi in etichetta.', 'perladetersivi' ),
 			),
 			3        => array(
 				'titolo' => __( 'Sicurezza', 'perladetersivi' ),
-				'testo'  => '',
+				'testo'  => __( 'Schede ingredienti sempre consultabili e istruzioni chiare su ogni flacone.', 'perladetersivi' ),
 			),
 		),
 		'perla'        => $home['perla'],
 		'chiusura'     => array(
-			'titolo'      => '',
+			'titolo'      => __( 'Porta Perla a casa tua', 'perladetersivi' ),
 			'cta_1_label' => __( 'Scopri i prodotti', 'perladetersivi' ),
 			'cta_1_link'  => '/negozio/',
 			'cta_2_label' => __( 'Scuola del Pulito', 'perladetersivi' ),
@@ -642,6 +642,124 @@ function perladetersivi_contenuti_scuola() {
 			'argomento_label' => __( 'Argomento', 'perladetersivi' ),
 			'tutti_label'     => __( 'Tutti', 'perladetersivi' ),
 			'vuoto'           => __( 'Nessun articolo per questa combinazione: prova a togliere un filtro.', 'perladetersivi' ),
+		),
+	);
+}
+
+/**
+ * Pagina Contatti. Email, telefono e indirizzo vengono dalle impostazioni globali.
+ *
+ * @return array
+ */
+function perladetersivi_contenuti_contatti() {
+	return array(
+		'testata'  => array(
+			'titolo' => __( 'Contatti', 'perladetersivi' ),
+			'sotto'  => __( 'Ti rispondiamo entro 2 giorni lavorativi', 'perladetersivi' ),
+		),
+		'recapiti' => array(
+			'titolo'       => __( 'Siamo qui per te', 'perladetersivi' ),
+			'testo'        => __( 'Una domanda su un prodotto, un ordine da controllare o un consiglio per il bucato? Scrivici o chiamaci: ti risponde il servizio clienti Perla.', 'perladetersivi' ),
+			'email_label'  => __( 'Servizio clienti', 'perladetersivi' ),
+			'ordini_label' => __( 'Ordini e rivenditori', 'perladetersivi' ),
+			'tel_label'    => __( 'Telefono', 'perladetersivi' ),
+			'orari_label'  => __( 'Orari', 'perladetersivi' ),
+			'orari'        => __( 'Dal lunedì al venerdì, 9:00–13:00 e 14:00–18:00', 'perladetersivi' ),
+			'sede_label'   => __( 'Stabilimento', 'perladetersivi' ),
+			'mappa_label'  => __( 'Apri in Google Maps', 'perladetersivi' ),
+		),
+		'modulo'   => array(
+			'titolo' => __( 'Scrivici', 'perladetersivi' ),
+			'intro'  => __( 'Compila il modulo: più dettagli ci dai, più precisa sarà la risposta.', 'perladetersivi' ),
+		),
+		'b2b'      => array(
+			'titolo'    => __( 'Hai un’attività?', 'perladetersivi' ),
+			'testo'     => __( 'Negozi, hotel, ristoranti e imprese di pulizia: scopri le condizioni dedicate ai professionisti.', 'perladetersivi' ),
+			'cta_label' => __( 'Richiedi le condizioni B2B', 'perladetersivi' ),
+			'cta_link'  => '/#b2b',
+		),
+	);
+}
+
+/**
+ * Pagina Domande frequenti: tre gruppi da quattro domande (una domanda vuota non viene stampata).
+ *
+ * @return array
+ */
+function perladetersivi_contenuti_faq() {
+	$regole = function_exists( 'perladetersivi_negozio_regole' ) ? perladetersivi_negozio_regole() : array();
+	$minimo = (int) ( $regole['minimo'] ?? 6 );
+	$peso   = number_format_i18n( (float) ( $regole['peso_max'] ?? 30 ) );
+
+	return array(
+		'testata'    => array(
+			'titolo' => __( 'Domande frequenti', 'perladetersivi' ),
+			'sotto'  => __( 'Le risposte alle domande che ci fate più spesso', 'perladetersivi' ),
+		),
+		'ordini'     => array(
+			'titolo' => __( 'Ordini e pagamenti', 'perladetersivi' ),
+			1        => array(
+				'domanda'  => __( 'Devo registrarmi per ordinare?', 'perladetersivi' ),
+				'risposta' => __( 'No, puoi ordinare anche come ospite. Con un account ritrovi indirizzi e ordini passati e fai prima la volta successiva.', 'perladetersivi' ),
+			),
+			2        => array(
+				'domanda'  => __( 'Come posso pagare?', 'perladetersivi' ),
+				'risposta' => __( 'Con carta di credito o di debito, Apple Pay, Google Pay e PayPal. Il pagamento è protetto e non conserviamo i dati della tua carta.', 'perladetersivi' ),
+			),
+			3        => array(
+				'domanda'  => __( 'C’è un ordine minimo?', 'perladetersivi' ),
+				/* translators: %d: numero minimo di pezzi */
+				'risposta' => sprintf( __( 'Sì: ogni ordine deve contenere almeno %d pezzi, anche diversi tra loro. Un kit basta da solo.', 'perladetersivi' ), $minimo ),
+			),
+			4        => array(
+				'domanda'  => __( 'Posso modificare o annullare un ordine?', 'perladetersivi' ),
+				'risposta' => __( 'Se il pacco non è ancora partito sì: scrivici il prima possibile dalla pagina <a href="/contatti/">Contatti</a> indicando il numero d’ordine.', 'perladetersivi' ),
+			),
+		),
+		'spedizioni' => array(
+			'titolo' => __( 'Spedizioni e resi', 'perladetersivi' ),
+			1        => array(
+				'domanda'  => __( 'Quanto costa la spedizione?', 'perladetersivi' ),
+				'risposta' => __( 'Dipende dal peso dell’ordine: trovi tutte le tariffe nella pagina <a href="/spedizioni-e-consegne/">Spedizioni e consegne</a> e il costo esatto nel carrello, prima di pagare.', 'perladetersivi' ),
+			),
+			2        => array(
+				'domanda'  => __( 'Quanto tempo ci mette il mio ordine?', 'perladetersivi' ),
+				'risposta' => __( 'Prepariamo il pacco entro 1-2 giorni lavorativi e il corriere consegna di solito in 2-4 giorni lavorativi. Quando il pacco parte ti mandiamo un’email.', 'perladetersivi' ),
+			),
+			3        => array(
+				'domanda'  => __( 'Devo ordinare grandi quantità: come faccio?', 'perladetersivi' ),
+				/* translators: %s: peso massimo in kg */
+				'risposta' => sprintf( __( 'Online un ordine può pesare al massimo %s kg. Per quantità più grandi, o se hai un’attività, scrivici dal <a href="/#b2b">modulo per le aziende</a>.', 'perladetersivi' ), $peso ),
+			),
+			4        => array(
+				'domanda'  => __( 'Posso restituire un prodotto?', 'perladetersivi' ),
+				'risposta' => __( 'Hai 14 giorni dalla consegna per recedere dall’acquisto, con il modulo della pagina <a href="/recesso/">Recesso</a>. Per motivi di igiene i flaconi aperti non si possono restituire, ma i prodotti difettosi o arrivati danneggiati li sostituiamo sempre.', 'perladetersivi' ),
+			),
+		),
+		'prodotti'   => array(
+			'titolo' => __( 'Prodotti e uso', 'perladetersivi' ),
+			1        => array(
+				'domanda'  => __( 'Dove trovo gli ingredienti dei prodotti?', 'perladetersivi' ),
+				'risposta' => __( 'Nella pagina <a href="/schede-ingredienti/">Schede ingredienti</a> e nella scheda di ogni prodotto, alla voce «Ingredienti e sicurezza».', 'perladetersivi' ),
+			),
+			2        => array(
+				'domanda'  => __( 'Quanto detersivo devo usare?', 'perladetersivi' ),
+				'risposta' => __( 'Segui il dosaggio in etichetta, che cambia con la durezza dell’acqua e con quanto sono sporchi i capi: di più non lava meglio. Trovi consigli pratici nella <a href="/scuola-del-pulito/">Scuola del Pulito</a>.', 'perladetersivi' ),
+			),
+			3        => array(
+				'domanda'  => __( 'I prodotti Perla vanno bene per la pelle sensibile?', 'perladetersivi' ),
+				'risposta' => __( 'Le nostre formule nascono per pulire a fondo senza aggredire. Se hai allergie o una pelle molto sensibile controlla sempre la scheda ingredienti del prodotto.', 'perladetersivi' ),
+			),
+			4        => array(
+				'domanda'  => __( 'Dove si producono i prodotti Perla?', 'perladetersivi' ),
+				'risposta' => __( 'Nel nostro stabilimento di Giffoni Valle Piana, in provincia di Salerno. Leggi <a href="/la-nostra-storia/">la nostra storia</a>.', 'perladetersivi' ),
+			),
+		),
+		'aiuto'      => array(
+			'titolo'    => __( 'Non hai trovato la risposta?', 'perladetersivi' ),
+			'testo'     => __( 'Scrivici: ti rispondiamo entro 2 giorni lavorativi.', 'perladetersivi' ),
+			'cta_label' => __( 'Contattaci', 'perladetersivi' ),
+			'cta_link'  => '/contatti/',
 		),
 	);
 }
@@ -687,5 +805,7 @@ function perladetersivi_register_pagine_fields() {
 	perladetersivi_register_pagina_fields( 'schede-ingredienti', 'schede', perladetersivi_contenuti_schede(), __( 'Schede ingredienti', 'perladetersivi' ) );
 	perladetersivi_register_pagina_fields( 'la-nostra-storia', 'storia', perladetersivi_contenuti_storia(), __( 'La nostra storia', 'perladetersivi' ) );
 	perladetersivi_register_pagina_fields( 'scuola-del-pulito', 'scuola', perladetersivi_contenuti_scuola(), __( 'Scuola del Pulito', 'perladetersivi' ) );
+	perladetersivi_register_pagina_fields( 'contatti', 'contatti', perladetersivi_contenuti_contatti(), __( 'Contatti', 'perladetersivi' ) );
+	perladetersivi_register_pagina_fields( 'domande-frequenti', 'faq', perladetersivi_contenuti_faq(), __( 'Domande frequenti', 'perladetersivi' ) );
 }
 add_action( 'acf/init', 'perladetersivi_register_pagine_fields' );

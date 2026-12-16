@@ -23,10 +23,11 @@ function perladetersivi_moduli() {
 
 	return array(
 		'b2b'        => array(
-			'titolo'   => __( 'Richiesta B2B', 'perladetersivi' ),
-			'oggetto'  => __( 'Nuova richiesta B2B dal sito', 'perladetersivi' ),
-			'ok'       => __( 'Richiesta inviata: ti ricontattiamo entro 2 giorni lavorativi.', 'perladetersivi' ),
-			'campi'    => array(
+			'titolo'       => __( 'Richiesta B2B', 'perladetersivi' ),
+			'oggetto'      => __( 'Nuova richiesta B2B dal sito', 'perladetersivi' ),
+			'destinatario' => 'ordini@rbprogress.it',
+			'ok'           => __( 'Richiesta inviata: ti ricontattiamo entro 2 giorni lavorativi.', 'perladetersivi' ),
+			'campi'        => array(
 				'azienda' => array(
 					'label'    => __( 'Ragione sociale', 'perladetersivi' ),
 					'required' => true,
@@ -66,6 +67,52 @@ function perladetersivi_moduli() {
 					'type'  => 'textarea',
 				),
 				'privacy' => $privacy,
+			),
+		),
+		'contatti'   => array(
+			'titolo'  => __( 'Richiesta di contatto', 'perladetersivi' ),
+			'oggetto' => __( 'Nuovo messaggio dalla pagina Contatti', 'perladetersivi' ),
+			'invio'   => __( 'Invia il messaggio', 'perladetersivi' ),
+			'ok'      => __( 'Messaggio inviato: ti rispondiamo entro 2 giorni lavorativi.', 'perladetersivi' ),
+			'campi'   => array(
+				'nome'      => array(
+					'label'        => __( 'Nome e cognome', 'perladetersivi' ),
+					'required'     => true,
+					'autocomplete' => 'name',
+				),
+				'email'     => array(
+					'label'        => __( 'Email', 'perladetersivi' ),
+					'type'         => 'email',
+					'required'     => true,
+					'autocomplete' => 'email',
+				),
+				'tel'       => array(
+					'label'        => __( 'Telefono', 'perladetersivi' ),
+					'type'         => 'tel',
+					'autocomplete' => 'tel',
+				),
+				'argomento' => array(
+					'label'    => __( 'Di cosa vuoi parlarci?', 'perladetersivi' ),
+					'type'     => 'select',
+					'required' => true,
+					'options'  => array(
+						__( 'Un prodotto', 'perladetersivi' ),
+						__( 'Un ordine', 'perladetersivi' ),
+						__( 'Rivenditori e aziende', 'perladetersivi' ),
+						__( 'Altro', 'perladetersivi' ),
+					),
+				),
+				'ordine'    => array(
+					'label' => __( 'Numero d’ordine', 'perladetersivi' ),
+					'query' => 'ordine',
+					'width' => 'full',
+				),
+				'msg'       => array(
+					'label'    => __( 'Messaggio', 'perladetersivi' ),
+					'type'     => 'textarea',
+					'required' => true,
+				),
+				'privacy'   => $privacy,
 			),
 		),
 		'newsletter' => array(

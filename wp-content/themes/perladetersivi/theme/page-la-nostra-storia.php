@@ -1,7 +1,7 @@
 <?php
 /**
  * La nostra storia (/la-nostra-storia/): apertura, racconto, timeline, stabilimento,
- * metodo, Perla (blocco mascotte della home), chiusura. Testi da Ilaria: segnaposto [ … ].
+ * metodo, Perla (blocco mascotte della home), chiusura. Testi e foto di partenza in perladetersivi_contenuti_storia().
  *
  * @package perladetersivi
  */
