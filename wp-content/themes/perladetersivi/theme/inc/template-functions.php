@@ -247,7 +247,7 @@ function perladetersivi_media_url( $file ) {
  * @return string
  */
 function perladetersivi_icon( $name, $class = 'size-6', $attrs = array() ) {
-	$filled = array( 'facebook', 'instagram', 'whatsapp', 'tiktok', 'youtube', 'play' );
+	$filled = array( 'facebook', 'instagram', 'whatsapp', 'tiktok', 'youtube', 'play', 'pausa' );
 	$base   = in_array( $name, $filled, true )
 		? array( 'fill' => 'currentColor' )
 		: array(
@@ -562,7 +562,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Lavatrice', 'perladetersivi' ),
 			'etichetta' => __( '<b>Lavatrice</b>', 'perladetersivi' ),
 			'packs'     => array( 'lavatrice-deofresh.webp', 'lavatrice-fior-di-loto.webp', 'lavatrice-tropical.webp' ),
-			'intro'     => __( 'Detersivi igienizzanti per la lavatrice, attivi già a freddo, in tante profumazioni: dal Classico al Marsiglia, fino ai formati convenienza da 60 lavaggi.', 'perladetersivi' ),
+			'intro'     => __( 'Scegli il detersivo lavatrice Perla più adatto al tuo bucato: dalle formule igienizzanti per ai trattamenti specifici dedicati ai colori e ai capi scuri, i nostri detergenti penetrano tra le fibre rimuovendo lo sporco senza aggredire i tessuti.', 'perladetersivi' ),
 			'colore'    => 'var(--color-lav)',
 			'tinta'     => 'var(--color-lav-tint)',
 			'faq'       => array(
@@ -578,7 +578,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Ammorbidenti', 'perladetersivi' ),
 			'etichetta' => __( '<b>Ammorbidenti</b>', 'perladetersivi' ),
 			'packs'     => array( 'amm-bianco-latte.webp', 'amm-magico-fior-di-loto.webp', 'amm-bosco-incantato.webp' ),
-			'intro'     => __( 'Morbidezza avvolgente e profumo intenso, dalle fragranze di sempre alle edizioni limitate come Incanto Stellato.', 'perladetersivi' ),
+			'intro'     => __( 'Lasciati conquistare dall’ammorbidente Perla e dalla sua formula speciale: è senza addensanti e contiene più materia prima, perché ciò che conta non è la consistenza del prodotto, ma la sua formula.', 'perladetersivi' ),
 			'colore'    => 'var(--color-amm)',
 			'tinta'     => 'var(--color-amm-tint)',
 			'faq'       => array(
@@ -594,7 +594,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Lady Perla Bucato', 'perladetersivi' ),
 			'etichetta' => __( '<b>Lady Perla</b> Bucato', 'perladetersivi' ),
 			'packs'     => array( 'lady-perla-blu-oceano.webp', 'lady-perla-lavatrice.webp', 'lady-perla-polvere-di-stelle.webp' ),
-			'intro'     => __( 'La linea Lady Perla per il bucato: il profumo con la scia e una morbidezza avvolgente.', 'perladetersivi' ),
+			'intro'     => __( 'Scopri la linea Lady Perla: ammorbidenti con tecnologia Microencaps che avvolge i capi in un profumo intenso e a lunga durata e il detersivo per cicli brevi, per un pulito impeccabile in soli 15 minuti a basse temperature.', 'perladetersivi' ),
 			'colore'    => 'var(--color-navy-800)',
 			'tinta'     => 'var(--color-navy-100)',
 			'faq'       => array(
@@ -610,7 +610,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Candeggine', 'perladetersivi' ),
 			'etichetta' => __( '<b>Candeggine</b>', 'perladetersivi' ),
 			'packs'     => array( 'super-candeggina.webp', 'candeggina-delicata.webp', 'candeggina-gel.webp' ),
-			'intro'     => __( 'Candeggine e additivi per bucato e casa: igienizzano, smacchiano e sbiancano, anche in gel e in spray.', 'perladetersivi' ),
+			'intro'     => __( 'Le candeggine Perla ti assicurano un pulito impeccabile e un’igiene perfetta su capi e superfici: dalla classica alla delicata e le versioni profumate.', 'perladetersivi' ),
 			'colore'    => '#137A62',
 			'tinta'     => 'var(--color-cand-tint)',
 			'faq'       => array(
@@ -626,7 +626,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Pavimenti', 'perladetersivi' ),
 			'etichetta' => __( '<b>Pavimenti</b>', 'perladetersivi' ),
 			'packs'     => array( 'pavimenti-lavanda.webp', 'pavimenti-agrumi.webp', 'pavimenti-tramonto.webp' ),
-			'intro'     => __( 'Detergenti per pavimenti con alcol, per un pulito brillante senza risciacquo, in tante profumazioni e nei formati grandi.', 'perladetersivi' ),
+			'intro'     => __( 'Regala alla tua casa igiene profonda e un profumo che dura a lungo con i detergenti per pavimenti Perla.', 'perladetersivi' ),
 			'colore'    => '#0B7A8C',
 			'tinta'     => '#DDF2F5',
 			'faq'       => array(
@@ -642,7 +642,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Spray multiuso', 'perladetersivi' ),
 			'etichetta' => __( 'Spray <b>multiuso</b>', 'perladetersivi' ),
 			'packs'     => array( 'spray-detergente-multiuso.webp', 'spray-sgrassatore-marsiglia.webp', 'spray-vetri.webp' ),
-			'intro'     => __( 'Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e igienizzano.', 'perladetersivi' ),
+			'intro'     => __( 'Scopri l’efficacia degli spray multiuso Perla, formulati per garantire pulizia profonda, brillantezza immediata e igiene completa su tutte le superfici della casa.', 'perladetersivi' ),
 			'colore'    => 'var(--color-det)',
 			'tinta'     => 'var(--color-det-tint)',
 			'faq'       => array(
@@ -658,7 +658,7 @@ function perladetersivi_categorie_default() {
 			'nome'      => __( 'Cura della casa', 'perladetersivi' ),
 			'etichetta' => __( 'Cura della <b>casa</b>', 'perladetersivi' ),
 			'packs'     => array( 'wc-gel.webp', 'piatti-limone.webp', 'anticalcare.webp' ),
-			'intro'     => __( 'Piatti, bagno, scarichi e ferro da stiro: i prodotti Perla per la cura di tutta la casa.', 'perladetersivi' ),
+			'intro'     => __( 'Dai detersivi per piatti all’anticalcare, dal WC gel igienizzante fino all’acqua demineralizzata: prodotti pensati per donare igiene profonda a ogni angolo della casa.', 'perladetersivi' ),
 			'colore'    => '#8A6A00',
 			'tinta'     => 'var(--color-casa-tint)',
 			'faq'       => array(

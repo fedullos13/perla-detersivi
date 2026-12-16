@@ -4,6 +4,7 @@ import { initScent } from '../utils/scent';
 import { initHeroSlider } from '../utils/hero';
 import { initCatTrack, initHomeMotion, initDemoForms } from '../utils/home';
 import { initForms } from '../utils/forms';
+import { initFatineVideos } from '../utils/fatine';
 
 export default createView('home', [
 	initPins,
@@ -16,4 +17,5 @@ export default createView('home', [
 	initHomeMotion,
 	initDemoForms,
 	initForms,
+	initFatineVideos,
 ]);

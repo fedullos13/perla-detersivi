@@ -80,17 +80,19 @@ function perladetersivi_acf_tab( $slug, $label ) {
 }
 
 /**
- * Sei foto della community, ognuna con il link al post Instagram.
+ * Quattro video verticali della community (vuoti = i video del tema), con anteprima e titolo.
  *
  * @return array
  */
 function perladetersivi_globali_ugc() {
 	$fields = array();
-	for ( $n = 1; $n <= 6; $n++ ) {
+	for ( $n = 1; $n <= 4; $n++ ) {
 		/* translators: %d: numero */
-		$fields[ 'globale_ugc_' . $n . '_immagine' ] = array( sprintf( __( 'Foto %d', 'perladetersivi' ), $n ), 'image', '' );
+		$fields[ 'globale_ugc_' . $n . '_video' ] = array( sprintf( __( 'Video %d (mp4 verticale 9:16, max ~3 MB)', 'perladetersivi' ), $n ), 'file', '' );
 		/* translators: %d: numero */
-		$fields[ 'globale_ugc_' . $n . '_link' ] = array( sprintf( __( 'Foto %d: link al post Instagram', 'perladetersivi' ), $n ), 'text', '' );
+		$fields[ 'globale_ugc_' . $n . '_poster' ] = array( sprintf( __( 'Video %d: immagine di anteprima', 'perladetersivi' ), $n ), 'image', '' );
+		/* translators: %d: numero */
+		$fields[ 'globale_ugc_' . $n . '_titolo' ] = array( sprintf( __( 'Video %d: titolo (per chi usa lo screen reader)', 'perladetersivi' ), $n ), 'text', '' );
 	}
 	return $fields;
 }

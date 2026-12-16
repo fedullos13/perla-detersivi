@@ -1,7 +1,7 @@
 <?php
 /**
- * Community "Diventa una Fatina del Pulito": iscrizione alla newsletter e 6 foto #fatinedelpulito
- * (Impostazioni globali > Community; senza foto, segnaposto [UGC]).
+ * Community Fatine del Pulito: iscrizione alla newsletter e 4 video verticali
+ * (Impostazioni globali > Community; campi vuoti = i video del tema in assets/media/).
  *
  * Argomenti: titolo, testo, placeholder, cta, privacy, hashtag (testi della home: home_scuola_community_*),
  * classe (classi in più del contenitore).
@@ -9,7 +9,14 @@
  * @package perladetersivi
  */
 
-$perladetersivi_c = $args;
+$perladetersivi_c      = $args;
+$perladetersivi_video  = array(
+	1 => array( 'fatine-perla-presentazione', __( 'Perla si presenta', 'perladetersivi' ) ),
+	2 => array( 'fatine-presentazione', __( 'Le Fatine del Pulito', 'perladetersivi' ) ),
+	3 => array( 'fatine-bianco-latte', __( 'La fatina di Bianco Latte', 'perladetersivi' ) ),
+	4 => array( 'fatine-incanto-stellato', __( 'La fatina di Incanto Stellato', 'perladetersivi' ) ),
+);
+$perladetersivi_btn    = 'group grid size-9 place-items-center rounded-full bg-navy-950/55 text-white transition-colors hover:bg-perla-red focus-visible:bg-perla-red';
 ?>
 <div id="community" class="<?php echo esc_attr( $args['classe'] ?? '' ); ?> relative overflow-hidden rounded-[var(--radius-blob)] bg-catalogo text-white">
 	<div class="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -34,35 +41,47 @@ $perladetersivi_c = $args;
 				<p id="nl-msg" class="mt-3 min-h-6 text-sm font-semibold" role="status" aria-live="polite"><?php perladetersivi_form_messaggio( 'newsletter' ); ?></p>
 			</form>
 		</div>
-		<div class="relative min-h-[20rem]">
-			<ul class="absolute inset-0 grid grid-cols-3 grid-rows-2 gap-2 p-2 lg:p-3" aria-label="<?php esc_attr_e( 'Foto della community', 'perladetersivi' ); ?>">
+		<div class="relative z-10 flex min-w-0 flex-col justify-center gap-6 px-4 pb-10 sm:px-8 lg:py-12 lg:pr-10 lg:pl-0">
+			<ul class="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-1 [scrollbar-width:none] lg:mx-0 lg:grid lg:grid-cols-4 lg:overflow-visible lg:px-0 lg:pb-8" aria-label="<?php esc_attr_e( 'Video delle Fatine del Pulito', 'perladetersivi' ); ?>">
 				<?php
-				foreach ( range( 1, 6 ) as $perladetersivi_n ) :
-					$perladetersivi_foto = perladetersivi_setting( 'globale_ugc_' . $perladetersivi_n . '_immagine', '' );
-					$perladetersivi_link = perladetersivi_setting( 'globale_ugc_' . $perladetersivi_n . '_link', '' );
-					$perladetersivi_bg   = array( 'bg-white/10', 'bg-[#ffb3d1]/25', 'bg-lav/40' )[ $perladetersivi_n % 3 ];
+				foreach ( $perladetersivi_video as $perladetersivi_n => $perladetersivi_v ) :
+					$perladetersivi_src    = perladetersivi_setting( 'globale_ugc_' . $perladetersivi_n . '_video', '' );
+					$perladetersivi_poster = perladetersivi_setting( 'globale_ugc_' . $perladetersivi_n . '_poster', '' );
+					if ( ! $perladetersivi_src ) {
+						$perladetersivi_src    = perladetersivi_media_url( $perladetersivi_v[0] . '.mp4' );
+						$perladetersivi_poster = $perladetersivi_poster ? $perladetersivi_poster : perladetersivi_media_url( $perladetersivi_v[0] . '.webp' );
+					}
+					$perladetersivi_titolo = perladetersivi_setting( 'globale_ugc_' . $perladetersivi_n . '_titolo', '' );
+					$perladetersivi_titolo = $perladetersivi_titolo ? $perladetersivi_titolo : $perladetersivi_v[1];
 					?>
-					<li class="relative overflow-hidden rounded-2xl <?php echo esc_attr( $perladetersivi_bg ); ?>">
-						<?php if ( $perladetersivi_foto ) : ?>
-							<?php echo $perladetersivi_link ? '<a href="' . esc_url( $perladetersivi_link ) . '" target="_blank" rel="noopener" class="block size-full">' : ''; ?>
-							<?php
-							perladetersivi_img(
-								array(
-									'url'   => $perladetersivi_foto,
-									/* translators: %d: numero */
-									'alt'   => sprintf( __( 'Foto %d della community #fatinedelpulito', 'perladetersivi' ), $perladetersivi_n ),
-									'class' => 'size-full object-cover',
-								)
-							);
-							?>
-							<?php echo $perladetersivi_link ? '</a>' : ''; ?>
-						<?php else : ?>
-							<span class="grid size-full place-items-center text-sm font-semibold text-white/60">[UGC]</span>
-						<?php endif; ?>
+					<li class="relative w-[44%] shrink-0 snap-start sm:w-[30%] lg:w-auto lg:even:translate-y-8" data-fatine-item>
+						<video class="block aspect-[9/16] w-full rounded-2xl bg-royal-900 object-cover" src="<?php echo esc_url( $perladetersivi_src ); ?>"<?php echo $perladetersivi_poster ? ' poster="' . esc_url( $perladetersivi_poster ) . '"' : ''; ?> muted loop playsinline preload="none" aria-label="<?php echo esc_attr( $perladetersivi_titolo ); ?>" data-fatine-video></video>
+						<div class="absolute right-2 bottom-2 flex gap-1.5">
+							<button type="button" class="<?php echo esc_attr( $perladetersivi_btn ); ?>" aria-pressed="false" data-video-play>
+								<span class="sr-only">
+									<?php
+									/* translators: %s: titolo del video */
+									echo esc_html( sprintf( __( 'Riproduci: %s', 'perladetersivi' ), $perladetersivi_titolo ) );
+									?>
+								</span>
+								<?php echo perladetersivi_icon( 'play', 'size-4 group-aria-pressed:hidden' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+								<?php echo perladetersivi_icon( 'pausa', 'hidden size-4 group-aria-pressed:block' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+							</button>
+							<button type="button" class="<?php echo esc_attr( $perladetersivi_btn ); ?>" aria-pressed="false" data-video-audio>
+								<span class="sr-only">
+									<?php
+									/* translators: %s: titolo del video */
+									echo esc_html( sprintf( __( 'Audio: %s', 'perladetersivi' ), $perladetersivi_titolo ) );
+									?>
+								</span>
+								<?php echo perladetersivi_icon( 'muto', 'size-4 group-aria-pressed:hidden', array( 'stroke-width' => '1.8' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+								<?php echo perladetersivi_icon( 'audio', 'hidden size-4 group-aria-pressed:block', array( 'stroke-width' => '1.8' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+							</button>
+						</div>
 					</li>
 				<?php endforeach; ?>
 			</ul>
-			<p class="absolute bottom-6 left-1/2 -translate-x-1/2 rounded-full bg-white px-4 py-2 text-sm font-bold whitespace-nowrap text-navy-800 shadow-lg"><?php echo wp_kses_post( $perladetersivi_c['hashtag'] ); ?></p>
+			<p class="mx-auto rounded-full bg-white px-4 py-2 text-sm font-bold whitespace-nowrap text-navy-800 shadow-lg"><?php echo wp_kses_post( $perladetersivi_c['hashtag'] ); ?></p>
 		</div>
 	</div>
 </div>

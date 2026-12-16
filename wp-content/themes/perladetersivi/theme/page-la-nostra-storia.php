@@ -15,8 +15,8 @@ $perladetersivi_s     = $perladetersivi_c['stabilimento'];
 $perladetersivi_m     = $perladetersivi_c['metodo'];
 $perladetersivi_fine  = $perladetersivi_c['chiusura'];
 $perladetersivi_h2    = 'h-catalogo text-[clamp(2.2rem,4.5vw,3.5rem)] font-semibold text-navy-800';
-$perladetersivi_perle = array( 'var(--color-amm)', '#7C4FD0', 'var(--color-lav)', 'var(--color-navy-700)' );
-$perladetersivi_icone = array( 'morbido', 'fibre', 'scudo' );
+$perladetersivi_perle = array( 'var(--color-amm)', '#7C4FD0', 'var(--color-lav)', 'var(--color-forest)', 'var(--color-navy-700)' );
+$perladetersivi_icone = array( 'morbido', 'scudo', 'fibre' );
 ?>
 
 	<div class="relative bg-pearl pt-(--header-h)" data-barba="container" data-barba-namespace="storia">
@@ -25,7 +25,10 @@ $perladetersivi_icone = array( 'morbido', 'fibre', 'scudo' );
 		<section class="relative pt-14 sm:pt-20">
 			<div class="wrap relative z-10 text-center">
 				<h1 class="h-catalogo mx-auto max-w-[56rem] text-[clamp(2.6rem,6vw,5rem)] leading-[0.95] font-semibold text-navy-800" data-split><?php echo wp_kses_post( $perladetersivi_a['titolo'] ); ?></h1>
-				<p class="mx-auto mt-6 max-w-[40rem] text-lg text-ink-soft" data-reveal><?php perladetersivi_tbd( $perladetersivi_a['sottotitolo'], '[Sottotitolo da Ilaria]' ); ?></p>
+				<p class="mx-auto mt-6 max-w-[40rem] text-xl font-semibold text-navy-800" data-reveal><?php perladetersivi_tbd( $perladetersivi_a['sottotitolo'], '[Sottotitolo da Ilaria]' ); ?></p>
+				<?php if ( '' !== trim( $perladetersivi_a['testo'] ) ) : ?>
+					<p class="mx-auto mt-4 max-w-[40rem] text-lg text-ink-soft" data-reveal><?php echo wp_kses_post( $perladetersivi_a['testo'] ); ?></p>
+				<?php endif; ?>
 			</div>
 			<div class="relative z-10 mt-12 px-3 sm:mt-16 sm:px-5" data-reveal>
 				<?php
@@ -73,12 +76,16 @@ $perladetersivi_icone = array( 'morbido', 'fibre', 'scudo' );
 			<div class="wrap relative z-10">
 				<h2 id="storia-tappe" class="<?php echo esc_attr( $perladetersivi_h2 ); ?>" data-split><?php echo wp_kses_post( $perladetersivi_c['timeline']['titolo'] ); ?></h2>
 				<ol class="storia-timeline mt-12">
-					<?php foreach ( array( 1, 2, 3, 4 ) as $perladetersivi_n ) : ?>
+					<?php foreach ( range( 1, 5 ) as $perladetersivi_n ) : ?>
 						<?php $perladetersivi_t = $perladetersivi_c['timeline'][ $perladetersivi_n ]; ?>
 						<li class="storia-tappa" data-tl-item>
 							<span class="pearl storia-perla" style="--c:<?php echo esc_attr( $perladetersivi_perle[ $perladetersivi_n - 1 ] ); ?>" aria-hidden="true"></span>
-							<p class="font-display text-2xl font-semibold text-navy-800"><?php perladetersivi_tbd( $perladetersivi_t['anno'], '[Anno]' ); ?></p>
-							<h3 class="mt-1 text-2xl font-bold"><?php echo wp_kses_post( $perladetersivi_t['titolo'] ); ?></h3>
+							<?php if ( '' !== trim( $perladetersivi_t['anno'] ) ) : ?>
+								<p class="mb-1 font-display text-2xl font-semibold text-navy-800"><?php echo wp_kses_post( $perladetersivi_t['anno'] ); ?></p>
+							<?php endif; ?>
+							<?php if ( '' !== trim( $perladetersivi_t['titolo'] ) ) : ?>
+								<h3 class="text-2xl font-bold"><?php echo wp_kses_post( $perladetersivi_t['titolo'] ); ?></h3>
+							<?php endif; ?>
 							<p class="mt-2 max-w-[30rem] text-ink-soft"><?php echo wp_kses_post( $perladetersivi_t['testo'] ); ?></p>
 						</li>
 					<?php endforeach; ?>

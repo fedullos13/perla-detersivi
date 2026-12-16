@@ -13,6 +13,9 @@ $perladetersivi_tipi = perladetersivi_moduli()['b2b']['campi']['tipo']['options'
 	<div class="wrap relative z-10 grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
 		<div>
 			<h2 class="h-catalogo text-[clamp(2.4rem,5vw,4rem)] font-semibold text-navy-800"><?php echo wp_kses_post( $args['titolo'] ); ?></h2>
+			<?php if ( '' !== trim( $args['sottotitolo'] ) ) : ?>
+				<p class="mt-4 text-xl font-semibold text-navy-800"><?php echo wp_kses_post( $args['sottotitolo'] ); ?></p>
+			<?php endif; ?>
 			<p class="mt-5 max-w-[30rem] text-lg text-ink-soft"><?php perladetersivi_tbd( $args['testo'], '[Copy B2B da Ilaria: rivenditori, GDO, Horeca, imprese di pulizia]' ); ?></p>
 			<dl class="mt-10 space-y-5 text-[0.95rem]">
 				<div><dt class="font-semibold text-ink"><?php echo esc_html( $args['email_label'] ); ?></dt><dd class="mt-1"><a class="<?php echo esc_attr( $perladetersivi_link ); ?>" href="<?php echo esc_url( 'mailto:' . $args['email'] ); ?>"><?php echo esc_html( antispambot( $args['email'] ) ); ?></a></dd></div>

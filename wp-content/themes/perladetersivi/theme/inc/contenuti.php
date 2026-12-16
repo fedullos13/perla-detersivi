@@ -166,16 +166,16 @@ function perladetersivi_contenuti_home() {
 	return array(
 		'hero'        => array(
 			1 => array(
-				'etichetta'       => __( 'Edizione limitata', 'perladetersivi' ),
+				'etichetta'       => __( 'Limited edition', 'perladetersivi' ),
 				'titolo_1'        => __( 'Incanto', 'perladetersivi' ),
 				'titolo_2'        => __( 'Stellato', 'perladetersivi' ),
-				'testo'           => __( 'L’ammorbidente 2in1 delle feste: entri in casa e la scia ti accoglie. Profumo che dura, bucato morbido, 37 lavaggi.', 'perladetersivi' ),
+				'testo'           => __( 'Porta in casa la magia delle feste con l’ammorbidente e il detersivo Incanto Stellato di Perla. Per un profumo che dura a lungo e avvolge la tua casa con le note di sambuco e anice stellato.', 'perladetersivi' ),
 				'cta_label'       => __( 'Scopri Incanto Stellato', 'perladetersivi' ),
 				'cta_link'        => '/negozio/ammorbidenti/ammorbidente-incanto-stellato/',
-				'cta2_label'      => __( 'Tutte le novità', 'perladetersivi' ),
-				'cta2_link'       => '/kit/',
-				'punto_1'         => __( 'Profumo persistente', 'perladetersivi' ),
-				'punto_2'         => __( 'Fragranza anice e fiori di sambuco', 'perladetersivi' ),
+				'cta2_label'      => __( 'Scopri tutti i prodotti', 'perladetersivi' ),
+				'cta2_link'       => '/negozio/',
+				'punto_1'         => __( 'Profumo che dura a lungo', 'perladetersivi' ),
+				'punto_2'         => __( 'Sambuco e anice stellato', 'perladetersivi' ),
 				'punto_3'         => __( '37 lavaggi', 'perladetersivi' ),
 				'immagine_alt'    => __( 'Detersivo e ammorbidente Perla Incanto Stellato in un salotto natalizio, con la fatina e un cesto di asciugamani', 'perladetersivi' ),
 				'immagine'        => perladetersivi_media( 'banner-incanto-stellato.webp' ),
@@ -185,8 +185,8 @@ function perladetersivi_contenuti_home() {
 			3 => $slide_vuota,
 		),
 		'categorie'   => array(
-			'titolo'       => __( 'Scegli il tuo pulito', 'perladetersivi' ),
-			'testo'        => __( 'Ogni categoria ha la sua perla: un colore, una scia, un gesto quotidiano.', 'perladetersivi' ),
+			'titolo'       => __( 'Scegli il tuo prodotto Perla', 'perladetersivi' ),
+			'testo'        => __( 'La gamma di <strong>detersivi e detergenti Perla</strong> unisce la pulizia profonda alla delicatezza dei prodotti per chi ha pelli sensibili. Ogni categoria ha la sua perla: profumo, cura e protezione per i tuoi capi.', 'perladetersivi' ),
 			'link_label'   => __( 'Tutti i prodotti →', 'perladetersivi' ),
 			'link'         => '/negozio/',
 			'card_cta'     => __( 'Vedi i prodotti', 'perladetersivi' ),
@@ -194,23 +194,23 @@ function perladetersivi_contenuti_home() {
 			'tutti_cta'    => __( 'Scopri la gamma', 'perladetersivi' ),
 		),
 		'perla'       => array(
-			'sopratitolo'  => __( 'Ciao, sono Perla', 'perladetersivi' ),
-			'titolo'       => __( 'La tua alleata del pulito', 'perladetersivi' ),
+			'sopratitolo'  => __( 'Ciao, sono Perla!', 'perladetersivi' ),
+			'titolo'       => __( 'La tua alleata per il bucato perfetto', 'perladetersivi' ),
 			1              => array(
-				'titolo' => __( 'Pulito tra le fibre', 'perladetersivi' ),
-				'testo'  => __( 'Arrivo dove lo sporco si nasconde, tra le fibre dei tessuti, e ti restituisco capi puliti, pronti da indossare.', 'perladetersivi' ),
+				'titolo' => __( 'Più pulito tra le fibre', 'perladetersivi' ),
+				'testo'  => __( 'Formula avanzata che penetra in profondità nei tessuti, eliminando ogni traccia di sporco fin dal primo lavaggio.', 'perladetersivi' ),
 			),
 			2              => array(
-				'titolo' => __( 'Un profumo che resta', 'perladetersivi' ),
-				'testo'  => __( 'Il mio profumo si libera piano, lavaggio dopo lavaggio: lo ritrovi sui capi anche giorni dopo il bucato.', 'perladetersivi' ),
+				'titolo' => __( 'Più profumato', 'perladetersivi' ),
+				'testo'  => __( 'Fragranze avvolgenti e persistenti che rilasciano una freschezza intensa sui tuoi capi giorno dopo giorno.', 'perladetersivi' ),
 			),
 			3              => array(
-				'titolo' => __( 'Morbidezza che rispetta', 'perladetersivi' ),
-				'testo'  => __( 'Morbidi sulla pelle, senza appesantire: mi prendo cura dell’elasticità dei tessuti a ogni lavaggio.', 'perladetersivi' ),
+				'titolo' => __( 'Più morbidezza', 'perladetersivi' ),
+				'testo'  => __( 'Trattamenti speciali che accarezzano i tessuti, donando una consistenza soffice e incredibilmente piacevole sulla pelle.', 'perladetersivi' ),
 			),
 			4              => array(
-				'titolo' => __( 'In famiglia dal 1950', 'perladetersivi' ),
-				'testo'  => __( 'Sono nata in una famiglia per prendermi cura delle famiglie. E la fiducia, lo so, si rinnova a ogni bucato.', 'perladetersivi' ),
+				'titolo' => __( 'Più protezione antiodore', 'perladetersivi' ),
+				'testo'  => __( 'Tecnologia innovativa che neutralizza i cattivi odori e protegge i tuoi vestiti a lungo.', 'perladetersivi' ),
 			),
 			'immagine_alt' => __( 'Perla, la mascotte, con le braccia aperte', 'perladetersivi' ),
 			'immagine'     => perladetersivi_media( 'mascotte-perla-braccia-aperte.webp' ),
@@ -250,7 +250,7 @@ function perladetersivi_contenuti_home() {
 		),
 		'kits'        => array(
 			'etichetta' => __( 'I <b>kit</b> Perla', 'perladetersivi' ),
-			'titolo'    => __( 'I kit Perla', 'perladetersivi' ),
+			'titolo'    => __( 'Mai più senza Perla: scopri i Kit del Pulito Perla', 'perladetersivi' ),
 			'testo'     => __( 'Prezzo unico e spedizione fissa.', 'perladetersivi' ),
 			'cta_label' => __( 'Tutti i kit e le novità', 'perladetersivi' ),
 			'cta_link'  => '/kit/',
@@ -272,45 +272,45 @@ function perladetersivi_contenuti_home() {
 			),
 		),
 		'respira'     => array(
-			'titolo_1'  => __( 'Respira', 'perladetersivi' ),
+			'titolo_1'  => __( 'Perla: respira', 'perladetersivi' ),
 			'titolo_2'  => __( 'il pulito', 'perladetersivi' ),
 			'sticker'   => __( 'La nostra promessa', 'perladetersivi' ),
-			'testo'     => __( 'Un pulito che non solo si sente: si respira. Il profumo di casa in cui si respira bene — persistente, ma trasparente.', 'perladetersivi' ),
+			'testo'     => __( 'Un pulito che non solo si sente, ma si respira. Il profumo di casa, avvolgente ma sempre sicuro e trasparente.', 'perladetersivi' ),
 			'box_1'     => array(
 				'prefisso' => __( 'Respira =', 'perladetersivi' ),
-				'titolo'   => __( 'senti la scia che dura', 'perladetersivi' ),
-				'testo'    => __( 'Le micro-perle di profumo si annidano fra le fibre e rilasciano la fragranza poco a poco. È la Perla attiva: il motore della scia.', 'perladetersivi' ),
+				'titolo'   => __( 'senti la scia del profumo che dura', 'perladetersivi' ),
+				'testo'    => __( 'Le micro-perle di profumo si annidano tra le fibre e rilasciano la fragranza poco a poco. È la magia di Perla: il motore segreto di una scia che ti accompagna tutto il giorno.', 'perladetersivi' ),
 			),
 			'box_2'     => array(
 				'prefisso' => __( 'Respira =', 'perladetersivi' ),
 				'titolo'   => __( 'respiri tranquillo', 'perladetersivi' ),
-				'testo'    => __( 'Un profumo che dura non deve farti starnutire. Per questo ti diciamo cosa c’è dentro, con allergeni dichiarati e il dosaggio giusto.', 'perladetersivi' ),
+				'testo'    => __( 'Un profumo che dura a lungo non deve farti preoccupare. Per questo siamo totalmente trasparenti: ti diciamo sempre cosa c’è dentro, con la certezza di formule delicate per la pelle e il respiro.', 'perladetersivi' ),
 			),
 			1           => array(
 				'titolo' => __( 'Cosa c’è dentro', 'perladetersivi' ),
-				'testo'  => __( 'Schede ingredienti pubbliche per ogni prodotto.', 'perladetersivi' ),
+				'testo'  => __( 'Schede ingredienti trasparenti e pubbliche per ogni prodotto.', 'perladetersivi' ),
 			),
 			2           => array(
 				'titolo' => __( 'Allergeni dichiarati', 'perladetersivi' ),
-				'testo'  => __( 'In etichetta, chiari e leggibili.', 'perladetersivi' ),
+				'testo'  => __( 'In etichetta, sempre chiari e leggibili.', 'perladetersivi' ),
 			),
 			3           => array(
 				'titolo' => __( 'Dosaggio misurato', 'perladetersivi' ),
-				'testo'  => __( 'Profumo che dura, nella quantità giusta.', 'perladetersivi' ),
+				'testo'  => __( 'Tutta la persistenza che ami, nella quantità giusta per zero sprechi e massima sicurezza.', 'perladetersivi' ),
 			),
 			'cta_label' => __( 'Leggi le schede ingredienti', 'perladetersivi' ),
 			'cta_link'  => '/schede-ingredienti/',
 			'immagine'  => perladetersivi_media( 'fibre.webp' ),
 		),
 		'piu_amati'   => array(
-			'titolo'     => __( 'I più amati', 'perladetersivi' ),
+			'titolo'     => __( 'I prodotti Perla più amati', 'perladetersivi' ),
 			'link_label' => __( 'Vedi tutti i prodotti →', 'perladetersivi' ),
 			'link'       => '/negozio/',
 		),
 		'scuola'      => array(
 			'fumetto'      => __( 'Ciao, sono Perla', 'perladetersivi' ),
 			'titolo'       => __( 'La Scuola del Pulito Perla', 'perladetersivi' ),
-			'testo'        => __( 'Non vendiamo solo detersivi: ti insegniamo a usarli. Guide brevi, tutorial e miti da sfatare, per un pulito consapevole.', 'perladetersivi' ),
+			'testo'        => __( 'Scopri come fare il bucato alla perfezione: ti regalo tutti i segreti per trattare ogni capo come merita.', 'perladetersivi' ),
 			1              => array(
 				'sopratitolo' => __( 'Perla ti spiega in 30 secondi', 'perladetersivi' ),
 				'titolo'      => __( 'Quanto detersivo serve davvero?', 'perladetersivi' ),
@@ -330,8 +330,8 @@ function perladetersivi_contenuti_home() {
 				'link'        => '/scuola-del-pulito/',
 			),
 			'community'    => array(
-				'titolo'      => __( 'Diventa una Fatina del Pulito', 'perladetersivi' ),
-				'testo'       => __( 'Chi si prende cura della casa ogni giorno ha una piccola magia. Entra nella tribù: consigli pratici, anteprime dei lanci e le domande delle altre fatine.', 'perladetersivi' ),
+				'titolo'      => __( 'Vuoi diventare una Fatina del Pulito?', 'perladetersivi' ),
+				'testo'       => __( 'Chi si prende cura della casa e della pulizia compie magie. E può entrare nella community delle Fatine del Pulito: consigli di pulizie, lanci prodotti in anteprima e piccole sorprese.', 'perladetersivi' ),
 				'placeholder' => __( 'La tua email', 'perladetersivi' ),
 				'cta'         => __( 'Iscriviti', 'perladetersivi' ),
 				'privacy'     => __( 'Ho letto l’<a href="/informativa-privacy/">informativa privacy</a> e acconsento all’invio di comunicazioni.', 'perladetersivi' ),
@@ -342,45 +342,51 @@ function perladetersivi_contenuti_home() {
 		),
 		'storia'      => array(
 			'numero'      => '75',
-			'titolo'      => __( '75 anni di pulito, <span>di madre in figlia</span>', 'perladetersivi' ),
-			'sopratitolo' => __( 'L’eredità di famiglia', 'perladetersivi' ),
-			'testo'       => __( 'Perla nasce in una famiglia e vive nelle famiglie. Da padre e madre ai figli, dai figli di Carmela ai loro figli: il pulito come un sapere che si tramanda, come una ricetta o un gesto.', 'perladetersivi' ),
-			'cta_label'   => __( 'Leggi la nostra storia', 'perladetersivi' ),
+			'titolo'      => __( 'La Nostra Storia: un’eredità di famiglia', 'perladetersivi' ),
+			'sopratitolo' => __( 'Da oltre 75 anni, la cura del pulito tramandata con passione', 'perladetersivi' ),
+			'testo'       => __( 'La passione per il pulito è una questione di famiglia. Dagli anni ’50 ci prendiamo cura delle vostre case con la passione di sempre.', 'perladetersivi' ),
+			'cta_label'   => __( 'Scopri la nostra storia', 'perladetersivi' ),
 			'cta_link'    => '/la-nostra-storia/',
 			1             => array(
-				'anno'   => '1950',
+				'anno'   => __( 'Anni ’50', 'perladetersivi' ),
 				'titolo' => __( 'Le origini', 'perladetersivi' ),
-				'testo'  => __( 'Una famiglia con la pelle sensibile cerca un pulito efficace ma non aggressivo.', 'perladetersivi' ),
+				'testo'  => __( 'Antonio Rizzo fonda la SEX Chimica a Salerno e crea il marchio Perla. I prodotti conquistano subito le famiglie, e il figlio Vincenzo introduce icone come Perla Lavatrice e Perla Candeggina delicata.', 'perladetersivi' ),
 			),
 			2             => array(
-				'anno'   => __( 'Anni ’80', 'perladetersivi' ),
+				'anno'   => '',
 				'titolo' => __( 'Di generazione in generazione', 'perladetersivi' ),
-				'testo'  => __( 'Il sapere del pulito passa dai genitori ai figli, e ai figli dei figli.', 'perladetersivi' ),
+				'testo'  => __( 'La passione per il pulito è un’eredità fatta di amore e attenzione che si tramanda nel tempo, evolvendosi insieme alle necessità di ogni casa.', 'perladetersivi' ),
 			),
 			3             => array(
 				'anno'   => '2007',
 				'titolo' => __( 'Nasce R&B Progress', 'perladetersivi' ),
-				'testo'  => __( 'La produzione a Giffoni Valle Piana, nel cuore della Campania.', 'perladetersivi' ),
+				'testo'  => __( 'La terza generazione firma un nuovo capitolo con R&B Progress, aprendo il moderno stabilimento a Giffoni Valle Piana.', 'perladetersivi' ),
 			),
 			4             => array(
+				'anno'   => '2021',
+				'titolo' => __( 'I prodotti certificati HACCP', 'perladetersivi' ),
+				'testo'  => __( 'Nasce la linea di prodotti igienizzanti con il marchio DEO+PERLA certificata HACCP Deo+Perla: un traguardo raggiunto con successo.', 'perladetersivi' ),
+			),
+			5             => array(
 				'anno'   => __( 'Oggi', 'perladetersivi' ),
-				'titolo' => __( '75 anni e una nuova scia', 'perladetersivi' ),
-				'testo'  => __( 'Respira il pulito: il profumo di casa in cui si respira bene.', 'perladetersivi' ),
+				'titolo' => '',
+				'testo'  => __( 'I prodotti Perla sono garanzia di pulito, affidabilità e sicurezza anche per chi ha pelli sensibili. Attenzione all’ambiente, esigenze delle famiglie e innovazione continua: i pilastri di Perla amati dalle famiglie.', 'perladetersivi' ),
 			),
 		),
 		'abbonamento' => array(
-			'titolo'    => __( 'Ricevilo a casa', 'perladetersivi' ),
+			'titolo'    => __( 'Perla: il pulito direttamente a casa tua', 'perladetersivi' ),
 			'frequenza' => '',
-			'testo'     => '',
-			1           => __( 'Scegli i prodotti o un kit', 'perladetersivi' ),
-			2           => __( 'Scegli ogni quanto riceverli', 'perladetersivi' ),
-			3           => __( 'Ricevi a casa, stop quando vuoi', 'perladetersivi' ),
+			'testo'     => __( 'Dimentica la fila al supermercato, i pesi da sollevare e il rischio di restare senza detersivo. Con l’abbonamento flessibile di Perla, la tua scorta arriva direttamente a casa tua. E ricorda: con la garanzia “Stop quando vuoi” puoi fermare questo servizio quando vuoi.', 'perladetersivi' ),
+			1           => __( 'Scegli i prodotti o un kit per la cura del bucato oppure della casa', 'perladetersivi' ),
+			2           => __( 'Imposta la frequenza per scegliere ogni quanto riceverli a casa', 'perladetersivi' ),
+			3           => __( 'Goditi la comodità della consegna', 'perladetersivi' ),
 			'cta_label' => __( 'Attiva l’abbonamento', 'perladetersivi' ),
 			'cta_link'  => '#kit',
 		),
 		'b2b'         => array(
-			'titolo'      => __( 'Perla per la tua attività', 'perladetersivi' ),
-			'testo'       => '',
+			'titolo'      => __( 'Scegli Perla per la tua attività', 'perladetersivi' ),
+			'sottotitolo' => __( 'Soluzioni B2B per GDO, Horeca, Rivenditori e Imprese di Pulizia', 'perladetersivi' ),
+			'testo'       => __( 'Porta l’efficacia e il successo dei nostri detersivi e detergenti nel tuo business. Offriamo soluzioni su misura e forniture all’ingrosso per la GDO, i rivenditori, il settore Horeca (hotel, alberghi, ristoranti e catering) e le imprese di pulizia professionali.', 'perladetersivi' ),
 			'email_label' => __( 'Ordini e rivenditori', 'perladetersivi' ),
 			'email'       => 'ordini@rbprogress.it',
 			'tel_label'   => __( 'Telefono', 'perladetersivi' ),
@@ -419,12 +425,12 @@ add_action( 'acf/init', 'perladetersivi_register_home_fields' );
  * @param array  $domande    Domande, da 1.
  * @return array
  */
-function perladetersivi_contenuti_catalogo( $faq_titolo = '', $domande = array() ) {
+function perladetersivi_contenuti_catalogo( $faq_titolo = '', $domande = array(), $risposte = array() ) {
 	$faq = array( 'titolo' => $faq_titolo );
 	for ( $n = 1; $n <= 5; $n++ ) {
 		$faq[ $n ] = array(
 			'domanda'  => $domande[ $n ] ?? '',
-			'risposta' => '',
+			'risposta' => $risposte[ $n ] ?? '',
 		);
 	}
 
@@ -448,16 +454,21 @@ function perladetersivi_contenuti_negozio() {
 	return array_merge(
 		array(
 			'hero' => array(
-				'titolo' => __( 'Tutti i prodotti', 'perladetersivi' ),
-				'intro'  => __( 'Tutto il pulito Perla in un unico posto: bucato, ammorbidenti, candeggine, pavimenti e cura della casa. Prodotti italiani, dal 1950.', 'perladetersivi' ),
+				'titolo' => __( 'I prodotti Perla', 'perladetersivi' ),
+				'intro'  => __( 'Scopri un catalogo virtuale dove trovi tutti i prodotti Perla per il bucato e la pulizia della casa: detersivi per la lavatrice, ammorbidenti, detergenti per pavimento, candeggine, pavimenti, spray multiuso e cura della casa.', 'perladetersivi' ),
 			),
 		),
 		perladetersivi_contenuti_catalogo(
-			__( 'Domande frequenti sui prodotti Perla', 'perladetersivi' ),
+			__( 'FAQ Perla', 'perladetersivi' ),
 			array(
 				1 => __( 'Dove posso acquistare i prodotti Perla?', 'perladetersivi' ),
 				2 => __( 'Come scelgo il prodotto giusto per il mio bucato?', 'perladetersivi' ),
 				3 => __( 'Dove trovo le schede degli ingredienti?', 'perladetersivi' ),
+			),
+			array(
+				1 => __( 'Puoi acquistare i prodotti e i detergenti Perla sul nostro sito, nei supermercati e presso i negozi per casalinghi.', 'perladetersivi' ),
+				2 => __( 'Per scegliere il prodotto giusto, valuta il tipo di tessuto, il colore, il livello di sporco e considera chi lo indosserà. Nel catalogo Perla trovi detersivi e ammorbidenti specifici per ogni esigenza di bucato.', 'perladetersivi' ),
+				3 => __( 'Dietro le etichette dei prodotti Perla, e cliccando su ogni prodotto presente sul sito, sono specificati tutti gli ingredienti.', 'perladetersivi' ),
 			)
 		)
 	);
@@ -546,7 +557,7 @@ function perladetersivi_contenuti_schede() {
 	return array(
 		'testata' => array(
 			'titolo' => __( 'Schede ingredienti', 'perladetersivi' ),
-			'intro'  => '',
+			'intro'  => __( 'Esplora la gamma completa dei prodotti Perla. All’interno di ogni scheda prodotto trovi tutte le informazioni sulle formule e l’elenco dettagliato degli ingredienti utilizzati, come previsto dalla normativa vigente sui detergenti, per una scelta trasparente e consapevole al servizio della tua casa.', 'perladetersivi' ),
 		),
 	);
 }
@@ -561,25 +572,26 @@ function perladetersivi_contenuti_storia() {
 
 	return array(
 		'apertura'     => array(
-			'titolo'       => __( '75 anni di pulito, <span>di madre in figlia</span>', 'perladetersivi' ),
-			'sottotitolo'  => __( 'Una famiglia, uno stabilimento nel cuore della Campania e un’idea semplice: un pulito che si prende cura di chi lo usa.', 'perladetersivi' ),
+			'titolo'       => __( 'La nostra storia: un’eredità di famiglia', 'perladetersivi' ),
+			'sottotitolo'  => __( 'Da oltre 75 anni, la cura del pulito tramandata con passione', 'perladetersivi' ),
+			'testo'        => __( 'La passione per il pulito è una questione di famiglia. Dagli anni ’50 ci prendiamo cura delle vostre case con la passione di sempre.', 'perladetersivi' ),
 			'immagine_alt' => __( 'La famiglia e lo stabilimento Perla', 'perladetersivi' ),
 			'immagine'     => perladetersivi_media( 'segnaposto-orizzontale.webp' ),
 		),
 		'racconto'     => array(
-			'titolo'         => __( 'Tutto è cominciato in casa', 'perladetersivi' ),
-			'colonna_1'      => __( 'Perla nasce da un’esigenza di famiglia: una pelle sensibile che non sopportava i detersivi troppo aggressivi. Da lì la ricerca di un pulito diverso, deciso con lo sporco e gentile con chi indossa i capi ogni giorno.', 'perladetersivi' ),
-			'colonna_2'      => __( 'Quel sapere non è rimasto chiuso in un cassetto. È passato dai genitori ai figli e dai figli ai nipoti, come una ricetta di casa: le dosi giuste, i profumi che restano, l’attenzione ai tessuti. Ogni formula Perla nasce ancora così.', 'perladetersivi' ),
+			'titolo'         => __( 'Una tradizione di famiglia che guarda al futuro', 'perladetersivi' ),
+			'colonna_1'      => __( 'Negli anni ’50, forte di una lunga esperienza nel settore, Antonio Rizzo fonda a Salerno la SEX CHIMICA e dà vita al marchio Perla, tra le prime realtà locali nella detergenza.', 'perladetersivi' ),
+			'colonna_2'      => __( 'Il successo arriva subito con i primi prodotti, la Supercandeggina e il Lavapavimenti alla Rosa, apprezzati per l’eccellente rapporto qualità-prezzo. Un’impronta familiare e innovativa portata avanti sin da subito anche dal figlio Vincenzo, che negli stessi anni amplia l’offerta con nuove icone come il Perla Lavatrice e la Candeggina Delicata, consolidando la presenza del marchio nelle case.', 'perladetersivi' ),
 			'immagine_1_alt' => __( 'Foto d’archivio della famiglia', 'perladetersivi' ),
 			'immagine_1'     => perladetersivi_media( 'segnaposto.webp' ),
 			'immagine_2_alt' => __( 'Foto d’archivio', 'perladetersivi' ),
 			'immagine_2'     => perladetersivi_media( 'segnaposto.webp' ),
 		),
-		'timeline'     => array( 'titolo' => __( 'Le tappe', 'perladetersivi' ) )
-			+ array_intersect_key( $home['storia'], array_flip( array( 1, 2, 3, 4 ) ) ),
+		'timeline'     => array( 'titolo' => __( 'Il nostro percorso', 'perladetersivi' ) )
+			+ array_intersect_key( $home['storia'], array_flip( range( 1, 5 ) ) ),
 		'stabilimento' => array(
-			'titolo'       => __( 'Lo stabilimento', 'perladetersivi' ),
-			'testo'        => __( 'A Giffoni Valle Piana, in provincia di Salerno, studiamo e produciamo ogni formula Perla. Dalla scelta delle materie prime al controllo di ogni lotto seguiamo tutto da vicino, per portare nelle case prodotti di cui rispondiamo in prima persona.', 'perladetersivi' ),
+			'titolo'       => __( 'Perla cresce: le sfide e il nuovo stabilimento', 'perladetersivi' ),
+			'testo'        => __( 'Con l’arrivo della terza generazione della famiglia Rizzo, nel 2007 nasce la società R&B Progress S.r.l., pronta ad affrontare nuove sfide di mercato. Un percorso di crescita e determinazione che culmina nel trasferimento in un nuovo stabilimento, più grande e all’avanguardia, a Giffoni Valle Piana.', 'perladetersivi' ),
 			'immagine_alt' => __( 'Lo stabilimento di Giffoni Valle Piana', 'perladetersivi' ),
 			'immagine'     => perladetersivi_media( 'segnaposto.webp' ),
 			1              => array(
@@ -596,18 +608,18 @@ function perladetersivi_contenuti_storia() {
 			),
 		),
 		'metodo'       => array(
-			'titolo' => __( 'Il metodo', 'perladetersivi' ),
+			'titolo' => __( 'I nostri valori', 'perladetersivi' ),
 			1        => array(
 				'titolo' => __( 'Cura', 'perladetersivi' ),
-				'testo'  => __( 'Formule pensate per la pelle e per i tessuti: puliscono a fondo senza aggredire, lavaggio dopo lavaggio.', 'perladetersivi' ),
+				'testo'  => __( 'Attenzione costante ai dettagli e alle esigenze di ogni casa, per un pulito che sa di famiglia.', 'perladetersivi' ),
 			),
 			2        => array(
-				'titolo' => __( 'Efficacia', 'perladetersivi' ),
-				'testo'  => __( 'Ogni prodotto è provato sullo sporco di tutti i giorni, alle dosi che trovi in etichetta.', 'perladetersivi' ),
+				'titolo' => __( 'Sicurezza', 'perladetersivi' ),
+				'testo'  => __( 'Formule affidabili e certificate, pensate per tutelare la salute di chi ami e il rispetto delle superfici.', 'perladetersivi' ),
 			),
 			3        => array(
-				'titolo' => __( 'Sicurezza', 'perladetersivi' ),
-				'testo'  => __( 'Schede ingredienti sempre consultabili e istruzioni chiare su ogni flacone.', 'perladetersivi' ),
+				'titolo' => __( 'Pulizia', 'perladetersivi' ),
+				'testo'  => __( 'Efficacia profonda e risultati impeccabili, per garantire ogni giorno il massimo dell’igiene in modo semplice.', 'perladetersivi' ),
 			),
 		),
 		'perla'        => $home['perla'],

@@ -1,6 +1,6 @@
 <?php
 /**
- * Home: Ricevilo a casa (abbonamento). Frequenza e copy da fornire.
+ * Home: abbonamento «Perla: il pulito direttamente a casa tua» (stampata solo con l'abbonamento attivo).
  *
  * @package perladetersivi
  */
@@ -16,7 +16,7 @@ $perladetersivi_tbd_light = '!bg-white/20 !text-white';
 			<span class="bubble bubble-bob absolute right-[44%] bottom-[6%] size-14 max-sm:hidden" aria-hidden="true"></span>
 			<div class="relative grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
 				<div>
-					<h2 class="h-catalogo text-[clamp(2.4rem,5vw,4rem)] font-semibold"><?php echo wp_kses_post( $args['titolo'] ); ?> <?php perladetersivi_tbd( $args['frequenza'], '[FREQUENZA]', $perladetersivi_tbd_light ); ?></h2>
+					<h2 class="h-catalogo text-[clamp(2.4rem,5vw,4rem)] font-semibold"><?php echo wp_kses_post( trim( $args['titolo'] . ' ' . $args['frequenza'] ) ); ?></h2>
 					<p class="mt-4 max-w-[28rem] text-lg text-white/90"><?php perladetersivi_tbd( $args['testo'], '[Copy abbonamento da Ilaria]', $perladetersivi_tbd_light ); ?></p>
 				</div>
 				<ol class="grid gap-4 sm:grid-cols-3">

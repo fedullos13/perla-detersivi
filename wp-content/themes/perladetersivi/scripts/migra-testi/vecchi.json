@@ -1,0 +1,621 @@
+{
+ "categorie": {
+  "ammorbidenti": [
+   "Morbidezza avvolgente e profumo intenso, dalle fragranze di sempre alle edizioni limitate come Incanto Stellato."
+  ],
+  "candeggine": [
+   "Candeggine e additivi per bucato e casa: igienizzano, smacchiano e sbiancano, anche in gel e in spray."
+  ],
+  "cura-della-casa": [
+   "Piatti, bagno, scarichi e ferro da stiro: i prodotti Perla per la cura di tutta la casa."
+  ],
+  "lady-perla-bucato": [
+   "La linea Lady Perla per il bucato: il profumo con la scia e una morbidezza avvolgente."
+  ],
+  "lavatrice": [
+   "Detersivi igienizzanti per la lavatrice, attivi già a freddo, in tante profumazioni: dal Classico al Marsiglia, fino ai formati convenienza da 60 lavaggi."
+  ],
+  "pavimenti": [
+   "Detergenti per pavimenti con alcol, per un pulito brillante senza risciacquo, in tante profumazioni e nei formati grandi."
+  ],
+  "spray-multiuso": [
+   "Spray pronti all’uso per cucina, bagno e vetri: sgrassano, smacchiano e igienizzano."
+  ]
+ },
+ "home": {
+  "home_abbonamento_1": [
+   "Scegli i prodotti o un kit"
+  ],
+  "home_abbonamento_2": [
+   "Scegli ogni quanto riceverli"
+  ],
+  "home_abbonamento_3": [
+   "Ricevi a casa, stop quando vuoi"
+  ],
+  "home_abbonamento_cta_label": [
+   "Attiva l’abbonamento"
+  ],
+  "home_abbonamento_cta_link": [
+   "#kit"
+  ],
+  "home_abbonamento_titolo": [
+   "Ricevilo a casa"
+  ],
+  "home_b2b_email": [
+   "ordini@rbprogress.it"
+  ],
+  "home_b2b_email_label": [
+   "Ordini e rivenditori"
+  ],
+  "home_b2b_sede": [
+   "Zona ind.le S. Maria a Vico, 84095 Giffoni Valle Piana (SA)"
+  ],
+  "home_b2b_sede_label": [
+   "Stabilimento"
+  ],
+  "home_b2b_tel": [
+   "089 982 8000"
+  ],
+  "home_b2b_tel_label": [
+   "Telefono"
+  ],
+  "home_b2b_tel_link": [
+   "tel:+390899828000"
+  ],
+  "home_b2b_titolo": [
+   "Perla per la tua attività"
+  ],
+  "home_categorie_card_cta": [
+   "Vedi i prodotti"
+  ],
+  "home_categorie_link": [
+   "/negozio/"
+  ],
+  "home_categorie_link_label": [
+   "Tutti i prodotti →"
+  ],
+  "home_categorie_testo": [
+   "Ogni categoria ha la sua perla: un colore, una scia, un gesto quotidiano."
+  ],
+  "home_categorie_titolo": [
+   "Scegli il tuo pulito"
+  ],
+  "home_categorie_tutti_cta": [
+   "Scopri la gamma"
+  ],
+  "home_categorie_tutti_titolo": [
+   "Tutti i<br>prodotti"
+  ],
+  "home_hero_1_cta2_label": [
+   "Tutte le novità"
+  ],
+  "home_hero_1_cta2_link": [
+   "/kit/"
+  ],
+  "home_hero_1_cta_label": [
+   "Scopri Incanto Stellato"
+  ],
+  "home_hero_1_cta_link": [
+   "/negozio/ammorbidenti/ammorbidente-incanto-stellato/"
+  ],
+  "home_hero_1_etichetta": [
+   "Edizione limitata"
+  ],
+  "home_hero_1_immagine_alt": [
+   "Detersivo e ammorbidente Perla Incanto Stellato in un salotto natalizio, con la fatina e un cesto di asciugamani"
+  ],
+  "home_hero_1_punto_1": [
+   "Profumo persistente"
+  ],
+  "home_hero_1_punto_2": [
+   "Fragranza anice e fiori di sambuco"
+  ],
+  "home_hero_1_punto_3": [
+   "37 lavaggi"
+  ],
+  "home_hero_1_testo": [
+   "L’ammorbidente 2in1 delle feste: entri in casa e la scia ti accoglie. Profumo che dura, bucato morbido, 37 lavaggi."
+  ],
+  "home_hero_1_titolo_1": [
+   "Incanto"
+  ],
+  "home_hero_1_titolo_2": [
+   "Stellato"
+  ],
+  "home_kit_1_alt": [
+   "Perla Lavatrice Igienizzante Classico"
+  ],
+  "home_kit_1_nome": [
+   "Detersivo Lavatrice Igienizzante"
+  ],
+  "home_kit_2_alt": [
+   "Ammorbidente Perla Magico Fior di Loto"
+  ],
+  "home_kit_2_nome": [
+   "Ammorbidente"
+  ],
+  "home_kit_3_alt": [
+   "Additivo Igienizzante Perla"
+  ],
+  "home_kit_3_nome": [
+   "Additivo Igienizzante"
+  ],
+  "home_kit_abbonamento_label": [
+   "Abbonamento"
+  ],
+  "home_kit_abbonamento_nota": [
+   "stop quando vuoi"
+  ],
+  "home_kit_cta_label": [
+   "Aggiungi al carrello"
+  ],
+  "home_kit_etichetta": [
+   "I <b>kit</b> Perla"
+  ],
+  "home_kit_fumetto": [
+   "Il bucato puzza dopo il lavaggio?"
+  ],
+  "home_kit_p_1": [
+   "Pulito fra le fibre"
+  ],
+  "home_kit_p_2": [
+   "Profumo persistente"
+  ],
+  "home_kit_p_3": [
+   "Più morbidezza"
+  ],
+  "home_kit_p_4": [
+   "Protezione antiodore"
+  ],
+  "home_kit_singolo_label": [
+   "Acquisto singolo"
+  ],
+  "home_kit_testo": [
+   "Tre prodotti pensati insieme per un solo problema: gli odori che restano nei capi. Il sistema 4P lavora a ogni lavaggio."
+  ],
+  "home_kit_titolo": [
+   "Addio odori: il bucato respira"
+  ],
+  "home_kits_cta_label": [
+   "Tutti i kit e le novità"
+  ],
+  "home_kits_cta_link": [
+   "/kit/"
+  ],
+  "home_kits_etichetta": [
+   "I <b>kit</b> Perla"
+  ],
+  "home_kits_testo": [
+   "Prezzo unico e spedizione fissa."
+  ],
+  "home_kits_titolo": [
+   "I kit Perla"
+  ],
+  "home_perla_1_testo": [
+   "Arrivo dove lo sporco si nasconde, tra le fibre dei tessuti, e ti restituisco capi puliti, pronti da indossare."
+  ],
+  "home_perla_1_titolo": [
+   "Pulito tra le fibre"
+  ],
+  "home_perla_2_testo": [
+   "Il mio profumo si libera piano, lavaggio dopo lavaggio: lo ritrovi sui capi anche giorni dopo il bucato."
+  ],
+  "home_perla_2_titolo": [
+   "Un profumo che resta"
+  ],
+  "home_perla_3_testo": [
+   "Morbidi sulla pelle, senza appesantire: mi prendo cura dell’elasticità dei tessuti a ogni lavaggio."
+  ],
+  "home_perla_3_titolo": [
+   "Morbidezza che rispetta"
+  ],
+  "home_perla_4_testo": [
+   "Sono nata in una famiglia per prendermi cura delle famiglie. E la fiducia, lo so, si rinnova a ogni bucato."
+  ],
+  "home_perla_4_titolo": [
+   "In famiglia dal 1950"
+  ],
+  "home_perla_immagine_alt": [
+   "Perla, la mascotte, con le braccia aperte"
+  ],
+  "home_perla_sopratitolo": [
+   "Ciao, sono Perla"
+  ],
+  "home_perla_titolo": [
+   "La tua alleata del pulito"
+  ],
+  "home_piu_amati_link": [
+   "/negozio/"
+  ],
+  "home_piu_amati_link_label": [
+   "Vedi tutti i prodotti →"
+  ],
+  "home_piu_amati_titolo": [
+   "I più amati"
+  ],
+  "home_respira_1_testo": [
+   "Schede ingredienti pubbliche per ogni prodotto."
+  ],
+  "home_respira_1_titolo": [
+   "Cosa c’è dentro"
+  ],
+  "home_respira_2_testo": [
+   "In etichetta, chiari e leggibili."
+  ],
+  "home_respira_2_titolo": [
+   "Allergeni dichiarati"
+  ],
+  "home_respira_3_testo": [
+   "Profumo che dura, nella quantità giusta."
+  ],
+  "home_respira_3_titolo": [
+   "Dosaggio misurato"
+  ],
+  "home_respira_box_1_prefisso": [
+   "Respira ="
+  ],
+  "home_respira_box_1_testo": [
+   "Le micro-perle di profumo si annidano fra le fibre e rilasciano la fragranza poco a poco. È la Perla attiva: il motore della scia."
+  ],
+  "home_respira_box_1_titolo": [
+   "senti la scia che dura"
+  ],
+  "home_respira_box_2_prefisso": [
+   "Respira ="
+  ],
+  "home_respira_box_2_testo": [
+   "Un profumo che dura non deve farti starnutire. Per questo ti diciamo cosa c’è dentro, con allergeni dichiarati e il dosaggio giusto."
+  ],
+  "home_respira_box_2_titolo": [
+   "respiri tranquillo"
+  ],
+  "home_respira_cta_label": [
+   "Leggi le schede ingredienti"
+  ],
+  "home_respira_cta_link": [
+   "/schede-ingredienti/"
+  ],
+  "home_respira_sticker": [
+   "La nostra promessa"
+  ],
+  "home_respira_testo": [
+   "Un pulito che non solo si sente: si respira. Il profumo di casa in cui si respira bene — persistente, ma trasparente."
+  ],
+  "home_respira_titolo_1": [
+   "Respira"
+  ],
+  "home_respira_titolo_2": [
+   "il pulito"
+  ],
+  "home_scuola_1_link": [
+   "/scuola-del-pulito/"
+  ],
+  "home_scuola_1_sopratitolo": [
+   "Perla ti spiega in 30 secondi"
+  ],
+  "home_scuola_1_testo": [
+   "Come si legge il dosaggio e perché “di più” non lava meglio."
+  ],
+  "home_scuola_1_titolo": [
+   "Quanto detersivo serve davvero?"
+  ],
+  "home_scuola_2_link": [
+   "/scuola-del-pulito/"
+  ],
+  "home_scuola_2_sopratitolo": [
+   "Miti da sfatare"
+  ],
+  "home_scuola_2_testo": [
+   "No. Ti spieghiamo cosa fa davvero la schiuma in lavatrice."
+  ],
+  "home_scuola_2_titolo": [
+   "Più schiuma = più pulito?"
+  ],
+  "home_scuola_3_link": [
+   "/scuola-del-pulito/"
+  ],
+  "home_scuola_3_sopratitolo": [
+   "Respira il pulito"
+  ],
+  "home_scuola_3_testo": [
+   "Dietro le quinte della chimica del pulito, senza paura."
+  ],
+  "home_scuola_3_titolo": [
+   "Profumo forte = bucato sano?"
+  ],
+  "home_scuola_community_cta": [
+   "Iscriviti"
+  ],
+  "home_scuola_community_hashtag": [
+   "#fatinedelpulito su Instagram e TikTok"
+  ],
+  "home_scuola_community_placeholder": [
+   "La tua email"
+  ],
+  "home_scuola_community_privacy": [
+   "Ho letto l’<a href=\"/informativa-privacy/\">informativa privacy</a> e acconsento all’invio di comunicazioni."
+  ],
+  "home_scuola_community_testo": [
+   "Chi si prende cura della casa ogni giorno ha una piccola magia. Entra nella tribù: consigli pratici, anteprime dei lanci e le domande delle altre fatine."
+  ],
+  "home_scuola_community_titolo": [
+   "Diventa una Fatina del Pulito"
+  ],
+  "home_scuola_fumetto": [
+   "Ciao, sono Perla"
+  ],
+  "home_scuola_immagine_alt": [
+   "Perla, la mascotte"
+  ],
+  "home_scuola_testo": [
+   "Non vendiamo solo detersivi: ti insegniamo a usarli. Guide brevi, tutorial e miti da sfatare, per un pulito consapevole."
+  ],
+  "home_scuola_titolo": [
+   "La Scuola del Pulito Perla"
+  ],
+  "home_storia_1_anno": [
+   "1950"
+  ],
+  "home_storia_1_testo": [
+   "Una famiglia con la pelle sensibile cerca un pulito efficace ma non aggressivo."
+  ],
+  "home_storia_1_titolo": [
+   "Le origini"
+  ],
+  "home_storia_2_anno": [
+   "Anni ’80"
+  ],
+  "home_storia_2_testo": [
+   "Il sapere del pulito passa dai genitori ai figli, e ai figli dei figli."
+  ],
+  "home_storia_2_titolo": [
+   "Di generazione in generazione"
+  ],
+  "home_storia_3_anno": [
+   "2007"
+  ],
+  "home_storia_3_testo": [
+   "La produzione a Giffoni Valle Piana, nel cuore della Campania."
+  ],
+  "home_storia_3_titolo": [
+   "Nasce R&B Progress"
+  ],
+  "home_storia_4_anno": [
+   "Oggi"
+  ],
+  "home_storia_4_testo": [
+   "Respira il pulito: il profumo di casa in cui si respira bene."
+  ],
+  "home_storia_4_titolo": [
+   "75 anni e una nuova scia"
+  ],
+  "home_storia_cta_label": [
+   "Leggi la nostra storia"
+  ],
+  "home_storia_cta_link": [
+   "/la-nostra-storia/"
+  ],
+  "home_storia_numero": [
+   "75"
+  ],
+  "home_storia_sopratitolo": [
+   "L’eredità di famiglia"
+  ],
+  "home_storia_testo": [
+   "Perla nasce in una famiglia e vive nelle famiglie. Da padre e madre ai figli, dai figli di Carmela ai loro figli: il pulito come un sapere che si tramanda, come una ricetta o un gesto."
+  ],
+  "home_storia_titolo": [
+   "75 anni di pulito, <span>di madre in figlia</span>"
+  ],
+  "home_tempo_1_testo": [
+   "Il tappo dosatore ti dice quanto usare: niente sprechi, niente residui da risciacquare due volte."
+  ],
+  "home_tempo_1_titolo": [
+   "Una dose, quella giusta"
+  ],
+  "home_tempo_2_testo": [
+   "Programmi più corti e meno energia, senza rinunciare al risultato sui capi di tutti i giorni."
+  ],
+  "home_tempo_2_titolo": [
+   "Efficace anche a basse temperature"
+  ],
+  "home_tempo_3_testo": [
+   "Esci dal lavaggio e il bucato è pronto: morbido, profumato, senza il bisogno di ripassare."
+  ],
+  "home_tempo_3_titolo": [
+   "Il profumo resta, tu passi oltre"
+  ],
+  "home_tempo_testo": [
+   "Il tempo che non passi a rilavare, ripassare o strofinare è tempo che torna a te. Formule concentrate, dosi chiare, un lavaggio e via."
+  ],
+  "home_tempo_titolo": [
+   "Più efficace il prodotto, <span>meno tempo</span> a pulire."
+  ]
+ },
+ "negozio": {
+  "negozio_faq_1_domanda": [
+   "Dove posso acquistare i prodotti Perla?"
+  ],
+  "negozio_faq_2_domanda": [
+   "Come scelgo il prodotto giusto per il mio bucato?"
+  ],
+  "negozio_faq_3_domanda": [
+   "Dove trovo le schede degli ingredienti?"
+  ],
+  "negozio_faq_titolo": [
+   "Domande frequenti sui prodotti Perla"
+  ],
+  "negozio_hero_intro": [
+   "Tutto il pulito Perla in un unico posto: bucato, ammorbidenti, candeggine, pavimenti e cura della casa. Prodotti italiani, dal 1950."
+  ],
+  "negozio_hero_titolo": [
+   "Tutti i prodotti"
+  ]
+ },
+ "schede": {
+  "schede_testata_titolo": [
+   "Schede ingredienti"
+  ]
+ },
+ "storia": {
+  "storia_apertura_immagine_alt": [
+   "La famiglia e lo stabilimento Perla"
+  ],
+  "storia_apertura_sottotitolo": [
+   "Una famiglia, uno stabilimento nel cuore della Campania e un’idea semplice: un pulito che si prende cura di chi lo usa."
+  ],
+  "storia_apertura_titolo": [
+   "75 anni di pulito, <span>di madre in figlia</span>"
+  ],
+  "storia_chiusura_cta_1_label": [
+   "Scopri i prodotti"
+  ],
+  "storia_chiusura_cta_1_link": [
+   "/negozio/"
+  ],
+  "storia_chiusura_cta_2_label": [
+   "Scuola del Pulito"
+  ],
+  "storia_chiusura_cta_2_link": [
+   "/scuola-del-pulito/"
+  ],
+  "storia_chiusura_titolo": [
+   "Porta Perla a casa tua"
+  ],
+  "storia_metodo_1_testo": [
+   "Formule pensate per la pelle e per i tessuti: puliscono a fondo senza aggredire, lavaggio dopo lavaggio."
+  ],
+  "storia_metodo_1_titolo": [
+   "Cura"
+  ],
+  "storia_metodo_2_testo": [
+   "Ogni prodotto è provato sullo sporco di tutti i giorni, alle dosi che trovi in etichetta."
+  ],
+  "storia_metodo_2_titolo": [
+   "Efficacia"
+  ],
+  "storia_metodo_3_testo": [
+   "Schede ingredienti sempre consultabili e istruzioni chiare su ogni flacone."
+  ],
+  "storia_metodo_3_titolo": [
+   "Sicurezza"
+  ],
+  "storia_metodo_titolo": [
+   "Il metodo"
+  ],
+  "storia_perla_1_testo": [
+   "Arrivo dove lo sporco si nasconde, tra le fibre dei tessuti, e ti restituisco capi puliti, pronti da indossare."
+  ],
+  "storia_perla_1_titolo": [
+   "Pulito tra le fibre"
+  ],
+  "storia_perla_2_testo": [
+   "Il mio profumo si libera piano, lavaggio dopo lavaggio: lo ritrovi sui capi anche giorni dopo il bucato."
+  ],
+  "storia_perla_2_titolo": [
+   "Un profumo che resta"
+  ],
+  "storia_perla_3_testo": [
+   "Morbidi sulla pelle, senza appesantire: mi prendo cura dell’elasticità dei tessuti a ogni lavaggio."
+  ],
+  "storia_perla_3_titolo": [
+   "Morbidezza che rispetta"
+  ],
+  "storia_perla_4_testo": [
+   "Sono nata in una famiglia per prendermi cura delle famiglie. E la fiducia, lo so, si rinnova a ogni bucato."
+  ],
+  "storia_perla_4_titolo": [
+   "In famiglia dal 1950"
+  ],
+  "storia_perla_immagine_alt": [
+   "Perla, la mascotte, con le braccia aperte"
+  ],
+  "storia_perla_sopratitolo": [
+   "Ciao, sono Perla"
+  ],
+  "storia_perla_titolo": [
+   "La tua alleata del pulito"
+  ],
+  "storia_racconto_colonna_1": [
+   "Perla nasce da un’esigenza di famiglia: una pelle sensibile che non sopportava i detersivi troppo aggressivi. Da lì la ricerca di un pulito diverso, deciso con lo sporco e gentile con chi indossa i capi ogni giorno."
+  ],
+  "storia_racconto_colonna_2": [
+   "Quel sapere non è rimasto chiuso in un cassetto. È passato dai genitori ai figli e dai figli ai nipoti, come una ricetta di casa: le dosi giuste, i profumi che restano, l’attenzione ai tessuti. Ogni formula Perla nasce ancora così."
+  ],
+  "storia_racconto_immagine_1_alt": [
+   "Foto d’archivio della famiglia"
+  ],
+  "storia_racconto_immagine_2_alt": [
+   "Foto d’archivio"
+  ],
+  "storia_racconto_titolo": [
+   "Tutto è cominciato in casa"
+  ],
+  "storia_stabilimento_1_etichetta": [
+   "anni di esperienza"
+  ],
+  "storia_stabilimento_1_numero": [
+   "75"
+  ],
+  "storia_stabilimento_2_etichetta": [
+   "prodotti per la casa"
+  ],
+  "storia_stabilimento_2_numero": [
+   "50+"
+  ],
+  "storia_stabilimento_3_etichetta": [
+   "linee di prodotto"
+  ],
+  "storia_stabilimento_3_numero": [
+   "7"
+  ],
+  "storia_stabilimento_immagine_alt": [
+   "Lo stabilimento di Giffoni Valle Piana"
+  ],
+  "storia_stabilimento_testo": [
+   "A Giffoni Valle Piana, in provincia di Salerno, studiamo e produciamo ogni formula Perla. Dalla scelta delle materie prime al controllo di ogni lotto seguiamo tutto da vicino, per portare nelle case prodotti di cui rispondiamo in prima persona."
+  ],
+  "storia_stabilimento_titolo": [
+   "Lo stabilimento"
+  ],
+  "storia_timeline_1_anno": [
+   "1950"
+  ],
+  "storia_timeline_1_testo": [
+   "Una famiglia con la pelle sensibile cerca un pulito efficace ma non aggressivo."
+  ],
+  "storia_timeline_1_titolo": [
+   "Le origini"
+  ],
+  "storia_timeline_2_anno": [
+   "Anni ’80"
+  ],
+  "storia_timeline_2_testo": [
+   "Il sapere del pulito passa dai genitori ai figli, e ai figli dei figli."
+  ],
+  "storia_timeline_2_titolo": [
+   "Di generazione in generazione"
+  ],
+  "storia_timeline_3_anno": [
+   "2007"
+  ],
+  "storia_timeline_3_testo": [
+   "La produzione a Giffoni Valle Piana, nel cuore della Campania."
+  ],
+  "storia_timeline_3_titolo": [
+   "Nasce R&B Progress"
+  ],
+  "storia_timeline_4_anno": [
+   "Oggi"
+  ],
+  "storia_timeline_4_testo": [
+   "Respira il pulito: il profumo di casa in cui si respira bene."
+  ],
+  "storia_timeline_4_titolo": [
+   "75 anni e una nuova scia"
+  ],
+  "storia_timeline_titolo": [
+   "Le tappe"
+  ]
+ }
+}

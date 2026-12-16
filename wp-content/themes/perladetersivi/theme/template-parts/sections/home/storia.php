@@ -1,6 +1,6 @@
 <?php
 /**
- * Home: storia (contatore, testo, linea del tempo in 4 tappe).
+ * Home: storia (contatore, testo, linea del tempo in 5 tappe; anno o titolo vuoti non vengono stampati).
  * La colonna di sinistra resta ferma su desktop con il pin di GSAP (data-pin), non con sticky.
  *
  * @package perladetersivi
@@ -10,6 +10,7 @@ $perladetersivi_tappe = array(
 	array( 'absolute top-1 -left-[3.05rem] size-8 [--c:var(--color-amm)]', 'text-amm', 'pb-14' ),
 	array( 'absolute top-1 -left-[3.05rem] size-8 [--c:#7C4FD0]', 'text-[#7C4FD0]', 'pb-14' ),
 	array( 'absolute top-1 -left-[3.05rem] size-8 [--c:var(--color-lav)]', 'text-lav', 'pb-14' ),
+	array( 'absolute top-1 -left-[3.05rem] size-8 [--c:var(--color-forest)]', 'text-forest', 'pb-14' ),
 	array( 'absolute top-0 -left-[3.3rem] size-10 [--c:var(--color-navy-700)]', 'text-navy-800', '' ),
 );
 $perladetersivi_numero = preg_replace( '/\D/', '', $args['numero'] );
@@ -29,8 +30,12 @@ $perladetersivi_numero = preg_replace( '/\D/', '', $args['numero'] );
 				<?php $perladetersivi_t = $args[ $perladetersivi_n + 1 ]; ?>
 				<li class="relative <?php echo esc_attr( $perladetersivi_tappa[2] ); ?>" data-tl-item>
 					<span class="pearl <?php echo esc_attr( $perladetersivi_tappa[0] ); ?>" aria-hidden="true"></span>
-					<p class="font-display text-2xl font-semibold <?php echo esc_attr( $perladetersivi_tappa[1] ); ?>"><?php perladetersivi_tbd( $perladetersivi_t['anno'], '[Anno]' ); ?></p>
-					<h3 class="mt-1 text-2xl font-bold"><?php echo wp_kses_post( $perladetersivi_t['titolo'] ); ?></h3>
+					<?php if ( '' !== trim( $perladetersivi_t['anno'] ) ) : ?>
+						<p class="mb-1 font-display text-2xl font-semibold <?php echo esc_attr( $perladetersivi_tappa[1] ); ?>"><?php echo wp_kses_post( $perladetersivi_t['anno'] ); ?></p>
+					<?php endif; ?>
+					<?php if ( '' !== trim( $perladetersivi_t['titolo'] ) ) : ?>
+						<h3 class="text-2xl font-bold"><?php echo wp_kses_post( $perladetersivi_t['titolo'] ); ?></h3>
+					<?php endif; ?>
 					<p class="mt-2 max-w-[30rem] text-ink-soft"><?php echo wp_kses_post( $perladetersivi_t['testo'] ); ?></p>
 				</li>
 			<?php endforeach; ?>
