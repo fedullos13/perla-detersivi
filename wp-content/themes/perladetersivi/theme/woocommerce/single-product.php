@@ -375,8 +375,14 @@ while ( have_posts() ) :
 			</div>
 		</section>
 
+		<?php
+		$perladetersivi_home_id = (int) get_option( 'page_on_front' );
+		$perladetersivi_home    = perladetersivi_contenuti_home();
+		get_template_part( 'template-parts/sections/home/respira', null, perladetersivi_contenuto( 'home_respira', $perladetersivi_home['respira'], $perladetersivi_home_id ? $perladetersivi_home_id : false ) );
+		?>
+
 		<?php if ( $perladetersivi_related ) : ?>
-			<section class="relative pb-28">
+			<section class="relative pt-24 pb-28">
 				<div class="wrap relative z-10">
 					<div class="flex flex-wrap items-end justify-between gap-5">
 						<h2 class="h-catalogo text-[clamp(2.2rem,4.5vw,3.5rem)] font-semibold text-navy-800"><?php esc_html_e( 'Scopri anche', 'perladetersivi' ); ?></h2>

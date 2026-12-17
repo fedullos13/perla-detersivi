@@ -143,16 +143,8 @@
 	pointer-events: none;
 }
 
-/* Respira: titoli dei due box su una riga, la misura segue la larghezza del box */
 .respira-h {
-	@apply leading-tight font-semibold whitespace-nowrap;
-	font-size: min(1.25rem, calc((100vw - 5.75rem) / 15.8));
-}
-
-@media (min-width: 48rem) {
-	.respira-h {
-		font-size: clamp(1rem, calc((50vw - 7.25rem) / 15.8), 1.7rem);
-	}
+	@apply text-xl leading-tight font-semibold text-balance md:text-[clamp(1.25rem,1.7vw,1.7rem)];
 }
 
 /* Kit: 3 pack con i +, e le due modalità di acquisto */

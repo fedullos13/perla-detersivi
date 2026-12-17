@@ -835,7 +835,7 @@ function perladetersivi_abbonamento_attivo() {
 }
 
 /**
- * Schede ingredienti (PDF in assets/schede/): categoria => voci array( nome, file, codice del prodotto ).
+ * Schede ingredienti (PDF in assets/schede/): categoria => voci array( nome, file, codice o codici dei formati ).
  *
  * @return array
  */
@@ -853,12 +853,28 @@ function perladetersivi_schede() {
 			array( __( 'Candeggina Delicata Alpina', 'perladetersivi' ), 'scheda-candeggina-delicata-alpina.pdf', '001415' ),
 			array( __( 'Candeggina Delicata', 'perladetersivi' ), 'scheda-candeggina-delicata.pdf', '001446' ),
 			array( __( 'Candeggina Gel', 'perladetersivi' ), 'scheda-candeggina-gel.pdf', '001989' ),
+			array( __( 'Super Candeggina', 'perladetersivi' ), 'scheda-super-candeggina.pdf', array( '000173', '000159' ) ),
+			array( __( 'Super Candeggina Profumata', 'perladetersivi' ), 'scheda-super-candeggina-profumata.pdf', '032006' ),
 		),
 		__( 'Lavatrice', 'perladetersivi' )       => array(
 			array( __( 'Lavatrice More e Muschio – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-muschio-bianco-more.pdf', '007172' ),
 			array( __( 'Lavatrice Multicolor – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-multicolor.pdf', '007202' ),
 			array( __( 'Lavatrice Nero Vivo – 33 dosi', 'perladetersivi' ), 'scheda-lavatrice-nero-vivo.pdf', '007196' ),
 			array( __( 'Lavatrice Sapone Gel', 'perladetersivi' ), 'scheda-lavatrice-sapone-gel.pdf', '008520' ),
+			array( __( 'Lavatrice Classico – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-classico.pdf', '007110' ),
+			array( __( 'Lavatrice Cenere – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-cenere-attiva.pdf', '007127' ),
+			array( __( 'Lavatrice Deofresh – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-deofresh.pdf', '007158' ),
+			array( __( 'Lavatrice Lavanda – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-lavanda.pdf', '007134' ),
+			array( __( 'Lavatrice Marsiglia – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-marsiglia.pdf', '007189' ),
+			array( __( 'Lavatrice Tropical – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-tropical.pdf', '007301' ),
+			array( __( 'Lavatrice Fior di Loto', 'perladetersivi' ), 'scheda-lavatrice-fior-di-loto.pdf', '007400' ),
+			array( __( 'Lady Perla Lavatrice Cicli Brevi', 'perladetersivi' ), 'scheda-lady-perla-lavatrice-cicli-brevi.pdf', '200160' ),
+		),
+		__( 'Spray multiuso', 'perladetersivi' )  => array(
+			array( __( 'Sgrassatore Marsiglia', 'perladetersivi' ), 'scheda-sgrassatore-marsiglia.pdf', '015085' ),
+			array( __( 'Anticalcare Spray', 'perladetersivi' ), 'scheda-anticalcare-spray.pdf', '020997' ),
+			array( __( 'Multiuso Alcolico', 'perladetersivi' ), 'scheda-multiuso-alcolico.pdf', '020621' ),
+			array( __( 'Vetri e Multiuso', 'perladetersivi' ), 'scheda-vetri-multiuso.pdf', '020980' ),
 		),
 		__( 'Altri prodotti', 'perladetersivi' ) => array(
 			array( __( 'Ammoniaca Professionale', 'perladetersivi' ), 'scheda-ammoniaca.pdf', '007073' ),
@@ -888,13 +904,20 @@ function perladetersivi_scheda_prodotto( $product ) {
 	if ( '' !== $campo ) {
 		return $campo;
 	}
-	$sku = $product->get_sku();
-	if ( '' === $sku ) {
+	$skus = array( $product->get_sku() );
+	if ( $product->is_type( 'variable' ) ) {
+		foreach ( $product->get_children() as $child_id ) {
+			$child  = wc_get_product( $child_id );
+			$skus[] = $child ? $child->get_sku() : '';
+		}
+	}
+	$skus = array_filter( $skus );
+	if ( ! $skus ) {
 		return '';
 	}
 	foreach ( perladetersivi_schede() as $voci ) {
 		foreach ( $voci as $voce ) {
-			if ( $voce[2] === $sku ) {
+			if ( array_intersect( (array) $voce[2], $skus ) ) {
 				return perladetersivi_scheda_url( $voce[1] );
 			}
 		}

@@ -13,7 +13,7 @@ source,target,regex,code
 /prodotto/detersivo-lavatrice-sapone-gel/,/negozio/lavatrice/lavatrice-sapone-gel/,0,301
 /prodotto/detersivo-lavatrice-classico/,/negozio/lavatrice/lavatrice-igienizzante-classico/,0,301
 /prodotto/ammoniaca-detergente/,/negozio/pavimenti/ammoniaca-detergente/,0,301
-/prodotto/anticalcare-spray/,/negozio/spray-multiuso/deo-perla-anticalcare-spray/,0,301
+/prodotto/anticalcare-spray/,/negozio/spray-multiuso/deoperla-anticalcare-spray/,0,301
 /prodotto/sgrassatore-marsiglia/,/negozio/spray-multiuso/sgrassatore-marsiglia-spray/,0,301
 /prodotto/candeggina-delicata-freschezza-alpina/,/negozio/candeggine/candeggina-delicata-freschezza-alpina/,0,301
 /prodotto/detergente-alcolico-multiuso-igienizzante/,/negozio/spray-multiuso/detergente-multiuso-spray/,0,301
