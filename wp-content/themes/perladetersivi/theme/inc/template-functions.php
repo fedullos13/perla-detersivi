@@ -869,6 +869,16 @@ function perladetersivi_schede() {
 			array( __( 'Lavatrice Tropical – 37 dosi', 'perladetersivi' ), 'scheda-lavatrice-tropical.pdf', '007301' ),
 			array( __( 'Lavatrice Fior di Loto', 'perladetersivi' ), 'scheda-lavatrice-fior-di-loto.pdf', '007400' ),
 			array( __( 'Lady Perla Lavatrice Cicli Brevi', 'perladetersivi' ), 'scheda-lady-perla-lavatrice-cicli-brevi.pdf', '200160' ),
+			array( __( 'Lavatrice Bianco Latte', 'perladetersivi' ), 'scheda-lavatrice-bianco-latte.pdf', '007523' ),
+			array( __( 'Lavatrice Soffice Dolcezza', 'perladetersivi' ), 'scheda-lavatrice-soffice-dolcezza.pdf', '000043' ),
+		),
+		__( 'Pavimenti', 'perladetersivi' )       => array(
+			array( __( 'Pavimenti Agrumi di Costiera', 'perladetersivi' ), 'scheda-pavimenti-agrumi-di-costiera.pdf', array( '302017', '900015' ) ),
+			array( __( 'Pavimenti Lavanda di Provenza', 'perladetersivi' ), 'scheda-pavimenti-lavanda-di-provenza.pdf', array( '302031', '000456' ) ),
+			// Il PDF riporta il codice 090020, il listino 302093 / 000005.
+			array( __( 'Pavimenti Tramonto Rosso', 'perladetersivi' ), 'scheda-pavimenti-tramonto-rosso.pdf', array( '302093', '000005', '090020' ) ),
+			// Il PDF riporta il codice 090044, il listino 302024.
+			array( __( 'Form Pavimenti Igienizzante', 'perladetersivi' ), 'scheda-pavimenti-form.pdf', array( '302024', '090044' ) ),
 		),
 		__( 'Spray multiuso', 'perladetersivi' )  => array(
 			array( __( 'Sgrassatore Marsiglia', 'perladetersivi' ), 'scheda-sgrassatore-marsiglia.pdf', '015085' ),
